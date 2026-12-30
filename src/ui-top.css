@@ -1,0 +1,32 @@
+/* ---------- header ---------- */
+header.top {
+  position: absolute; top: 0; left: 0; right: 0; padding: 26px 34px 0;
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 20px;
+  z-index: 20; transition: opacity 0.5s ease;
+}
+.brand { display: flex; flex-direction: column; gap: 5px; text-shadow: 0 1px 14px rgba(0,0,0,0.45); }
+.brand b { font-family: var(--serif); font-weight: 500; font-size: 19px; letter-spacing: 0.14em; }
+.brand span { font-size: 10.5px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-dim); }
+
+nav.pills {
+  display: flex; align-items: center; gap: 4px; padding: 5px;
+  background: var(--glass); border: 1px solid var(--line); border-radius: 999px;
+  backdrop-filter: blur(18px) saturate(1.2); -webkit-backdrop-filter: blur(18px) saturate(1.2);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+nav.pills button {
+  border: 0; background: transparent; padding: 9px 20px; border-radius: 999px;
+  font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--ink-dim); transition: all 0.25s ease;
+}
+nav.pills button:hover { color: var(--ink); }
+nav.pills button.active { background: var(--ink); color: #16130f; }
+
+button.cta {
+  border: 0; border-radius: 999px; padding: 12px 22px; background: var(--ink); color: #16130f;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25); transition: transform 0.2s ease, background 0.2s;
+}
+button.cta:hover { transform: translateY(-1px); background: #fffaf0; }
+
+.caption { position: absolute; right: 36px; bottom: 26px; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(244,238,227,0.55); text-shadow: 0 1px 10px rgba(0,0,0,0.6); z-index: 15; }

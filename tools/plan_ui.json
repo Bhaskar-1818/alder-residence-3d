@@ -1,0 +1,15 @@
+{
+  "url": "http://localhost:5173/",
+  "w": 1600, "h": 1000,
+  "out": "C:\\Users\\dwada\\AppData\\Local\\Temp\\opencode\\final",
+  "steps": [
+    {"name": "bath2_capture", "js": "window.__actions.setTime(18.8); window.__actions.openRoom('bath2'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3000, "page": false},
+    {"name": "plan_capture", "js": "window.__actions.setMode('plan','plan'); return 'ok';", "wait": 3000, "page": false},
+    {"name": "ui_gallery", "js": "document.querySelector('#nav button[data-tab=rooms]').click(); return 'gallery cards: ' + document.querySelectorAll('#gallery .card').length + ' imgs loaded: ' + [...document.querySelectorAll('#gallery img')].filter(i => i.complete && i.naturalWidth > 0).length;", "wait": 1800, "canvas": false},
+    {"name": "ui_booking", "js": "document.querySelector('#gallery').classList.add('hidden'); document.querySelector('#nav button[data-tab=exterior]').click(); setTimeout(() => document.querySelector('#cta-book').click(), 50); return 'ok';", "wait": 1500, "canvas": false},
+    {"name": "ui_booked", "js": "const f=document.querySelector('#book-form'); f.name.value='Alex Morgan'; f.email.value='alex@example.com'; f.day.value=f.day.options[0].value; f.time.value=f.time.options[0].value; f.querySelector('button[type=submit]').click(); return 'submitted';", "wait": 800, "canvas": false},
+    {"name": "ui_slider", "js": "const ok=document.querySelector('#book .done .cta'); if(ok) ok.click(); const r=document.querySelector('#time-range'); r.value='21.2'; r.dispatchEvent(new Event('input',{bubbles:true})); return {time: window.__app.S.time, pill: document.querySelector('#time-pill').textContent};", "wait": 1200, "canvas": false},
+    {"name": "ui_plan", "js": "document.querySelector('#nav button[data-tab=plan]').click(); return 'ok';", "wait": 2800, "canvas": false},
+    {"name": "ui_doll", "js": "document.querySelector('#nav button[data-tab=interior]').click(); window.__actions.setTime(19.1); return 'ok';", "wait": 2800, "canvas": false}
+  ]
+}

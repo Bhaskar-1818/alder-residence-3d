@@ -1,0 +1,10 @@
+{
+  "url": "http://localhost:5173/",
+  "w": 1280, "h": 800,
+  "steps": [
+    {"name": "s4_bed1", "js": "window.__actions.openRoom('bed1'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3200},
+    {"name": "s4_bath1", "js": "window.__actions.openRoom('bath1'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3000},
+    {"name": "s4_dining", "js": "window.__actions.openRoom('dining'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3000},
+    {"name": "s4_living", "js": "window.__actions.openRoom('living'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3000}
+  ]
+}

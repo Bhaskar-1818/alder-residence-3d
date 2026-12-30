@@ -1,0 +1,25 @@
+@import '@fontsource-variable/fraunces/index.css';
+@import '@fontsource-variable/manrope/index.css';
+
+:root {
+  --ink: #f4eee3;
+  --ink-dim: rgba(244, 238, 227, 0.62);
+  --ink-faint: rgba(244, 238, 227, 0.38);
+  --dark: #0e0d0c;
+  --glass: rgba(16, 14, 12, 0.52);
+  --glass-strong: rgba(14, 12, 11, 0.78);
+  --line: rgba(244, 238, 227, 0.16);
+  --accent: #e7b98a;
+  --brass: #c9a15a;
+  --serif: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+  --sans: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0c0b0a; color: var(--ink); font-family: var(--sans); overflow: hidden; -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; cursor: pointer; }
+#app { position: fixed; inset: 0; }
+#gl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; outline: none; }
+#ui { position: absolute; inset: 0; pointer-events: none; user-select: none; }
+#ui > * { pointer-events: auto; }
+.hidden { opacity: 0 !important; pointer-events: none !important; }

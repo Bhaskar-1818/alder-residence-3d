@@ -1,0 +1,13 @@
+{
+  "url": "http://localhost:5173/",
+  "w": 1280, "h": 800,
+  "steps": [
+    {"name": "s2_doll", "js": "window.__actions.setMode('dollhouse','dollhouse'); return 'ok';", "wait": 3000},
+    {"name": "s2_plan", "js": "window.__actions.setMode('plan','plan'); return 'ok';", "wait": 2500},
+    {"name": "s2_living", "js": "window.__actions.openRoom('living'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3500},
+    {"name": "s2_dining", "js": "window.__actions.openRoom('dining'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3000},
+    {"name": "s2_bed1", "js": "window.__actions.openRoom('bed1'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3000},
+    {"name": "s2_bath1", "js": "window.__actions.openRoom('bath1'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3000},
+    {"name": "s2_ext_night", "js": "window.__actions.setMode('exterior','hero'); window.__app.atmo.setTime(20.9); return 'ok';", "wait": 3500}
+  ]
+}

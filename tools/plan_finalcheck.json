@@ -1,0 +1,14 @@
+{
+  "url": "http://localhost:5173/",
+  "w": 1280, "h": 800,
+  "steps": [
+    {"name": "fc_hero", "js": "window.__actions.setTime(19.05); window.__actions.setMode('exterior','hero'); return 'ok';", "wait": 2800, "page": false},
+    {"name": "fc_living", "js": "window.__actions.setTime(18.8); window.__actions.openRoom('living'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 2800, "page": false},
+    {"name": "fc_dining", "js": "window.__actions.openRoom('dining'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 2600, "page": false},
+    {"name": "fc_kitchen", "js": "window.__actions.openRoom('kitchen'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 2600, "page": false},
+    {"name": "fc_bed2", "js": "window.__actions.openRoom('bed2'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 2600, "page": false},
+    {"name": "fc_bath1", "js": "window.__actions.openRoom('bath1'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 2600, "page": false},
+    {"name": "fc_night", "js": "window.__actions.setMode('exterior','hero'); window.__actions.setTime(21.0); return 'ok';", "wait": 2800, "page": false},
+    {"name": "fc_doll", "js": "window.__actions.setTime(19.05); window.__actions.setMode('dollhouse','dollhouse'); return 'ok';", "wait": 3000, "page": false}
+  ]
+}

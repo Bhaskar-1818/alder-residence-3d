@@ -1,0 +1,15 @@
+{
+  "url": "http://localhost:5173/",
+  "w": 1280, "h": 800,
+  "steps": [
+    {"name": "s3_hero", "js": "return 'ok';", "wait": 2500},
+    {"name": "s3_night", "js": "window.__actions.setTime(21.0); return 'ok';", "wait": 2800},
+    {"name": "s3_noon", "js": "window.__actions.setTime(12.5); return 'ok';", "wait": 2800},
+    {"name": "s3_doll", "js": "window.__actions.setTime(19.1); window.__actions.setMode('dollhouse','dollhouse'); return 'ok';", "wait": 3200},
+    {"name": "s3_living", "js": "window.__actions.openRoom('living'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 3200},
+    {"name": "s3_dining", "js": "window.__actions.openRoom('dining'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 2800},
+    {"name": "s3_bed1", "js": "window.__actions.openRoom('bed1'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 2800},
+    {"name": "s3_bath1", "js": "window.__actions.openRoom('bath1'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 2800},
+    {"name": "s3_kitchen", "js": "window.__actions.openRoom('kitchen'); window.__app.S.tween.t = 0.999; return 'ok';", "wait": 2800}
+  ]
+}

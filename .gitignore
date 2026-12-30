@@ -1,0 +1,15 @@
+# dependencies and build output
+node_modules/
+dist/
+*.log
+
+# third-party skill repos kept in quarantine for the audit only (cloned upstream repos, not our code)
+# their audit reports and provenance live in audit/ and docs/skills-audit.md
+skills-quarantine/
+
+# local tooling caches
+.vite/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
