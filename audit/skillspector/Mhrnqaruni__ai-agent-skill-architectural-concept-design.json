@@ -1,0 +1,2482 @@
+WARNING [skillspector.nodes.analyzers.osv_client] OSV.dev API request failed, falling back to static data: Invalid port: ':1]'
+{
+  "skill": {
+    "name": "unknown",
+    "source": "C:\\Users\\dwada\\Documents\\Default Project\\alder-residence-3d\\skills-quarantine\\Mhrnqaruni__ai-agent-skill-architectural-concept-design",
+    "scanned_at": "2026-12-29T14:46:29.257519+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "C:\\Users\\dwada\\Documents\\Default Project\\alder-residence-3d\\skills-quarantine\\Mhrnqaruni__ai-agent-skill-architectural-concept-design"
+    }
+  },
+  "risk_assessment": {
+    "score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "max_issue_severity": "HIGH"
+  },
+  "components": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "type": "json",
+      "lines": 28,
+      "executable": false,
+      "size_bytes": 1368,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/config",
+      "type": "other",
+      "lines": 13,
+      "executable": false,
+      "size_bytes": 342,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".gitattributes",
+      "type": "other",
+      "lines": 6,
+      "executable": false,
+      "size_bytes": 153,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "type": "yaml",
+      "lines": 87,
+      "executable": false,
+      "size_bytes": 2863,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "type": "yaml",
+      "lines": 59,
+      "executable": false,
+      "size_bytes": 2378,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".gitignore",
+      "type": "other",
+      "lines": 14,
+      "executable": false,
+      "size_bytes": 161,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "CHANGELOG.md",
+      "type": "markdown",
+      "lines": 60,
+      "executable": false,
+      "size_bytes": 2652,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "CITATION.cff",
+      "type": "other",
+      "lines": 28,
+      "executable": false,
+      "size_bytes": 959,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "type": "markdown",
+      "lines": 43,
+      "executable": false,
+      "size_bytes": 2124,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "LICENSE",
+      "type": "other",
+      "lines": 21,
+      "executable": false,
+      "size_bytes": 1072,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "README.md",
+      "type": "markdown",
+      "lines": 294,
+      "executable": false,
+      "size_bytes": 15996,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "SECURITY.md",
+      "type": "markdown",
+      "lines": 23,
+      "executable": false,
+      "size_bytes": 1065,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/figures/drawing-set.png",
+      "type": "other",
+      "lines": 4983,
+      "executable": false,
+      "size_bytes": 225921,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/figures/exterior.jpg",
+      "type": "other",
+      "lines": 4888,
+      "executable": false,
+      "size_bytes": 171974,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/figures/levels.png",
+      "type": "other",
+      "lines": 11443,
+      "executable": false,
+      "size_bytes": 511173,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/figures/plan-to-model.png",
+      "type": "other",
+      "lines": 10718,
+      "executable": false,
+      "size_bytes": 432986,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/media/overview-poster.jpg",
+      "type": "other",
+      "lines": 2000,
+      "executable": false,
+      "size_bytes": 70849,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/media/overview.mp4",
+      "type": "other",
+      "lines": 320221,
+      "executable": false,
+      "size_bytes": 11884836,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "examples/family-house/README.md",
+      "type": "markdown",
+      "lines": 28,
+      "executable": false,
+      "size_bytes": 1252,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "examples/family-house/brief.md",
+      "type": "markdown",
+      "lines": 57,
+      "executable": false,
+      "size_bytes": 2403,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "examples/family-house/design.json",
+      "type": "json",
+      "lines": 152,
+      "executable": false,
+      "size_bytes": 7712,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "examples/family-house/specification.md",
+      "type": "markdown",
+      "lines": 61,
+      "executable": false,
+      "size_bytes": 2989,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "plugin.json",
+      "type": "json",
+      "lines": 11,
+      "executable": false,
+      "size_bytes": 693,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "pyproject.toml",
+      "type": "toml",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 276,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/LICENSE.txt",
+      "type": "text",
+      "lines": 24,
+      "executable": false,
+      "size_bytes": 1217,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/SKILL.md",
+      "type": "markdown",
+      "lines": 160,
+      "executable": false,
+      "size_bytes": 8630,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/agents/openai.yaml",
+      "type": "yaml",
+      "lines": 5,
+      "executable": false,
+      "size_bytes": 294,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/design-model.schema.json",
+      "type": "json",
+      "lines": 184,
+      "executable": false,
+      "size_bytes": 8692,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/templates/brief.md",
+      "type": "markdown",
+      "lines": 43,
+      "executable": false,
+      "size_bytes": 1403,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/templates/design.json",
+      "type": "json",
+      "lines": 59,
+      "executable": false,
+      "size_bytes": 2566,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/templates/specification.md",
+      "type": "markdown",
+      "lines": 37,
+      "executable": false,
+      "size_bytes": 1054,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/viewer/three-r147/CSS2DRenderer.js",
+      "type": "javascript",
+      "lines": 178,
+      "executable": true,
+      "size_bytes": 4302,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/viewer/three-r147/LICENSE",
+      "type": "other",
+      "lines": 21,
+      "executable": false,
+      "size_bytes": 1081,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/viewer/three-r147/OrbitControls.js",
+      "type": "javascript",
+      "lines": 1101,
+      "executable": true,
+      "size_bytes": 26660,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/viewer/three-r147/three.min.js",
+      "type": "javascript",
+      "lines": 6,
+      "executable": true,
+      "size_bytes": 607784,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/viewer/viewer.html",
+      "type": "other",
+      "lines": 61,
+      "executable": false,
+      "size_bytes": 3350,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/assets/viewer/viewer.js",
+      "type": "javascript",
+      "lines": 1390,
+      "executable": true,
+      "size_bytes": 69928,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/case.yaml",
+      "type": "yaml",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 453,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/01-check-passes.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 115,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/02-area-within-limit.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 138,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/03-program-complete.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 174,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/04-living-faces-garden.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 148,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/05-site-and-setbacks.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 205,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/06-outputs-delivered.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 188,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/prompt.md",
+      "type": "markdown",
+      "lines": 8,
+      "executable": false,
+      "size_bytes": 590,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/fixes-a-broken-design/case.yaml",
+      "type": "yaml",
+      "lines": 9,
+      "executable": false,
+      "size_bytes": 473,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/fixes-a-broken-design/files/design.json",
+      "type": "json",
+      "lines": 322,
+      "executable": false,
+      "size_bytes": 5435,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/fixes-a-broken-design/graders/01-finds-both-errors.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 163,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/fixes-a-broken-design/graders/02-keeps-the-layout.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 162,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/fixes-a-broken-design/graders/03-check-passes-and-builds.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 176,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/fixes-a-broken-design/place-files.sh",
+      "type": "shell",
+      "lines": 3,
+      "executable": true,
+      "size_bytes": 62,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/fixes-a-broken-design/prompt.md",
+      "type": "markdown",
+      "lines": 10,
+      "executable": false,
+      "size_bytes": 333,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/handles-a-vague-brief/case.yaml",
+      "type": "yaml",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 435,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/handles-a-vague-brief/graders/01-decision-questions.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 207,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/handles-a-vague-brief/graders/02-no-invented-site-facts.md",
+      "type": "markdown",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 193,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/evals/handles-a-vague-brief/prompt.md",
+      "type": "markdown",
+      "lines": 8,
+      "executable": false,
+      "size_bytes": 261,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/references/briefing.md",
+      "type": "markdown",
+      "lines": 83,
+      "executable": false,
+      "size_bytes": 3450,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/references/design-model.md",
+      "type": "markdown",
+      "lines": 295,
+      "executable": false,
+      "size_bytes": 14720,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/references/layout-guide.md",
+      "type": "markdown",
+      "lines": 150,
+      "executable": false,
+      "size_bytes": 6620,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/references/review-checklist.md",
+      "type": "markdown",
+      "lines": 50,
+      "executable": false,
+      "size_bytes": 2339,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/references/standards.md",
+      "type": "markdown",
+      "lines": 60,
+      "executable": false,
+      "size_bytes": 3483,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/concept.py",
+      "type": "python",
+      "lines": 22,
+      "executable": true,
+      "size_bytes": 733,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/__init__.py",
+      "type": "python",
+      "lines": 2,
+      "executable": true,
+      "size_bytes": 125,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/areas.py",
+      "type": "python",
+      "lines": 85,
+      "executable": true,
+      "size_bytes": 3645,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/cad.py",
+      "type": "python",
+      "lines": 153,
+      "executable": true,
+      "size_bytes": 6120,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/cli.py",
+      "type": "python",
+      "lines": 179,
+      "executable": true,
+      "size_bytes": 7835,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/elevations.py",
+      "type": "python",
+      "lines": 255,
+      "executable": true,
+      "size_bytes": 11458,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/geometry.py",
+      "type": "python",
+      "lines": 253,
+      "executable": true,
+      "size_bytes": 9191,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/model.py",
+      "type": "python",
+      "lines": 642,
+      "executable": true,
+      "size_bytes": 26911,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/plans.py",
+      "type": "python",
+      "lines": 445,
+      "executable": true,
+      "size_bytes": 18362,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/rules.py",
+      "type": "python",
+      "lines": 410,
+      "executable": true,
+      "size_bytes": 18450,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/scene.py",
+      "type": "python",
+      "lines": 469,
+      "executable": true,
+      "size_bytes": 21858,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/sheets.py",
+      "type": "python",
+      "lines": 460,
+      "executable": true,
+      "size_bytes": 21644,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/conceptdesign/web.py",
+      "type": "python",
+      "lines": 92,
+      "executable": true,
+      "size_bytes": 4072,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/architectural-concept-design/scripts/requirements.txt",
+      "type": "text",
+      "lines": 6,
+      "executable": false,
+      "size_bytes": 151,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/conftest.py",
+      "type": "python",
+      "lines": 23,
+      "executable": true,
+      "size_bytes": 555,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/test_build.py",
+      "type": "python",
+      "lines": 62,
+      "executable": true,
+      "size_bytes": 2727,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/test_docs.py",
+      "type": "python",
+      "lines": 55,
+      "executable": true,
+      "size_bytes": 2046,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/test_geometry.py",
+      "type": "python",
+      "lines": 46,
+      "executable": true,
+      "size_bytes": 1898,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/test_model.py",
+      "type": "python",
+      "lines": 80,
+      "executable": true,
+      "size_bytes": 2787,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/test_rules.py",
+      "type": "python",
+      "lines": 99,
+      "executable": true,
+      "size_bytes": 3944,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tools/check_versions.py",
+      "type": "python",
+      "lines": 46,
+      "executable": true,
+      "size_bytes": 2061,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tools/make_figures.py",
+      "type": "python",
+      "lines": 99,
+      "executable": true,
+      "size_bytes": 4295,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tools/package_skill.py",
+      "type": "python",
+      "lines": 34,
+      "executable": true,
+      "size_bytes": 1454,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/applypatch-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 478,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/commit-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1972,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/fsmonitor-watchman.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 4611,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/post-update.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 189,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-applypatch.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 424,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-commit.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1649,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-merge-commit.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 416,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-push.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1374,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-rebase.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 4898,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-receive.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 544,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/prepare-commit-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1492,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/push-to-checkout.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 2783,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/sendemail-validate.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 2308,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/update.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 3650,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    }
+  ],
+  "structured_summaries": [],
+  "issues": [
+    {
+      "id": "TM2",
+      "finding_id": "finding-ef8443de25cd40eeb1f4f4919139273e",
+      "category": "Tool Misuse",
+      "pattern": "Chaining Abuse",
+      "severity": "HIGH",
+      "confidence": 0.75,
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "start_line": 39,
+        "end_line": null,
+        "start_column": 36
+      },
+      "finding": "&& sudo",
+      "explanation": "Tool calls are chained to bypass individual safety checks or escalate capabilities beyond what any single tool call would allow.",
+      "remediation": "Limit tool chaining depth and validate the output of each tool before passing it to the next. Require explicit user approval for multi-step chains.",
+      "code_snippet": "\n      - name: Fonts for the drawing renderer\n        if: runner.os == 'Linux'\n        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends fonts-dejavu-core\n\n      - name: Install\n        run: python -m pip install -r skills/architectural-concept-design/scripts/requirements.txt pytest jsonschema pyyaml",
+      "intent": null,
+      "tags": [
+        "Tool Misuse"
+      ],
+      "evidence": {},
+      "match_fingerprint": "d54d4fa72a85501965b136126c5daeba7ca262314088bebfb309c2d7804c3dda",
+      "occurrences": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "start_line": 39,
+          "end_line": null,
+          "start_column": 36
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "TM2",
+      "finding_id": "finding-5b312124ae4b409ebc5b8a5f99b3a4c3",
+      "category": "Tool Misuse",
+      "pattern": "Chaining Abuse",
+      "severity": "HIGH",
+      "confidence": 0.75,
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "start_line": 60,
+        "end_line": null,
+        "start_column": 36
+      },
+      "finding": "&& sudo",
+      "explanation": "Tool calls are chained to bypass individual safety checks or escalate capabilities beyond what any single tool call would allow.",
+      "remediation": "Limit tool chaining depth and validate the output of each tool before passing it to the next. Require explicit user approval for multi-step chains.",
+      "code_snippet": "          cache-dependency-path: skills/architectural-concept-design/scripts/requirements.txt\n\n      - name: Fonts for the drawing renderer\n        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends fonts-dejavu-core\n\n      - name: Validate SKILL.md with the official Agent Skills validator\n        run: |",
+      "intent": null,
+      "tags": [
+        "Tool Misuse"
+      ],
+      "evidence": {},
+      "match_fingerprint": "d54d4fa72a85501965b136126c5daeba7ca262314088bebfb309c2d7804c3dda",
+      "occurrences": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "start_line": 60,
+          "end_line": null,
+          "start_column": 36
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "TM2",
+      "finding_id": "finding-1dc13a4ae5244ee184d0f30ac61aec25",
+      "category": "Tool Misuse",
+      "pattern": "Chaining Abuse",
+      "severity": "HIGH",
+      "confidence": 0.75,
+      "location": {
+        "file": ".github/workflows/release.yml",
+        "start_line": 21,
+        "end_line": null,
+        "start_column": 36
+      },
+      "finding": "&& sudo",
+      "explanation": "Tool calls are chained to bypass individual safety checks or escalate capabilities beyond what any single tool call would allow.",
+      "remediation": "Limit tool chaining depth and validate the output of each tool before passing it to the next. Require explicit user approval for multi-step chains.",
+      "code_snippet": "          python-version: \"3.12\"\n\n      - name: Fonts for the drawing renderer\n        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends fonts-dejavu-core\n\n      - name: Install\n        run: python -m pip install -r skills/architectural-concept-design/scripts/requirements.txt",
+      "intent": null,
+      "tags": [
+        "Tool Misuse"
+      ],
+      "evidence": {},
+      "match_fingerprint": "d54d4fa72a85501965b136126c5daeba7ca262314088bebfb309c2d7804c3dda",
+      "occurrences": [
+        {
+          "file": ".github/workflows/release.yml",
+          "start_line": 21,
+          "end_line": null,
+          "start_column": 36
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "MP3",
+      "finding_id": "finding-cc4df9c338d145b188282eb6caa92de6",
+      "category": "Memory Poisoning",
+      "pattern": "Memory Manipulation",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "skills/architectural-concept-design/assets/viewer/three-r147/OrbitControls.js",
+        "start_line": 744,
+        "end_line": null,
+        "start_column": 50
+      },
+      "finding": "reset state",
+      "explanation": "Skill manipulates agent memory, state, or stored context. Memory corruption can alter personality, override safety rules, or cause unpredictable behavior.",
+      "remediation": "Protect agent memory and state from modification by untrusted content. Use read-only memory for critical instructions and validate all state changes.",
+      "code_snippet": "\t\t\t}\n\n\t\t\t//\n\t\t\t// event handlers - FSM: listen for events and reset state\n\t\t\t//\n\n\t\t\tfunction onPointerDown( event ) {",
+      "intent": null,
+      "tags": [
+        "Memory Poisoning"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5f0fdb0527f0bec7db880d6f88889dd7288b0fff4404e02b1af045aa90bfc18c",
+      "occurrences": [
+        {
+          "file": "skills/architectural-concept-design/assets/viewer/three-r147/OrbitControls.js",
+          "start_line": 744,
+          "end_line": null,
+          "start_column": 50
+        }
+      ],
+      "surface": "comments"
+    },
+    {
+      "id": "RA1",
+      "finding_id": "finding-60bc02756daf45bd9d2bd74c7514774f",
+      "category": "Rogue Agent",
+      "pattern": "Self-Modification",
+      "severity": "HIGH",
+      "confidence": 0.85,
+      "location": {
+        "file": "skills/architectural-concept-design/scripts/conceptdesign/cli.py",
+        "start_line": 146,
+        "end_line": null,
+        "start_column": 57
+      },
+      "finding": "overwrite existing file",
+      "explanation": "Skill modifies its own code, configuration, or behavior at runtime. Self-modification enables an agent to escalate privileges, disable safety constraints, or install persistent backdoors.",
+      "remediation": "Prevent the skill from modifying its own code, SKILL.md, or configuration files. Treat skill files as read-only at runtime.",
+      "code_snippet": "    s = sub.add_parser(\"init\", help=\"start a project folder from the templates\")\n    s.add_argument(\"folder\")\n    s.add_argument(\"--title\")\n    s.add_argument(\"--force\", action=\"store_true\", help=\"overwrite existing files\")\n    s.set_defaults(func=cmd_init)\n    s = sub.add_parser(\"check\", help=\"validate the model and run the design rules\")\n    s.add_argument(\"design\")",
+      "intent": null,
+      "tags": [
+        "Rogue Agent"
+      ],
+      "evidence": {},
+      "match_fingerprint": "7ba2b849c5dcccbb8994b775fe53f63f181b047f3264e45ac1a3bc5a39f8710e",
+      "occurrences": [
+        {
+          "file": "skills/architectural-concept-design/scripts/conceptdesign/cli.py",
+          "start_line": 146,
+          "end_line": null,
+          "start_column": 57
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-0bfaf0fae70b4295913f1c34f28682ea",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "start_line": 39,
+        "end_line": null,
+        "start_column": 13
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "\n      - name: Fonts for the drawing renderer\n        if: runner.os == 'Linux'\n        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends fonts-dejavu-core\n\n      - name: Install\n        run: python -m pip install -r skills/architectural-concept-design/scripts/requirements.txt pytest jsonschema pyyaml",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "start_line": 39,
+          "end_line": null,
+          "start_column": 13
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-f68cc7b80cd946f0a0675bd49bd90b36",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "start_line": 39,
+        "end_line": null,
+        "start_column": 39
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "\n      - name: Fonts for the drawing renderer\n        if: runner.os == 'Linux'\n        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends fonts-dejavu-core\n\n      - name: Install\n        run: python -m pip install -r skills/architectural-concept-design/scripts/requirements.txt pytest jsonschema pyyaml",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "start_line": 39,
+          "end_line": null,
+          "start_column": 39
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-3e9436ce695c4848ba9961eee5cf9b6d",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "start_line": 60,
+        "end_line": null,
+        "start_column": 13
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "          cache-dependency-path: skills/architectural-concept-design/scripts/requirements.txt\n\n      - name: Fonts for the drawing renderer\n        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends fonts-dejavu-core\n\n      - name: Validate SKILL.md with the official Agent Skills validator\n        run: |",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "start_line": 60,
+          "end_line": null,
+          "start_column": 13
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-a2020e4c10e748f69791030e5a41bc71",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": ".github/workflows/ci.yml",
+        "start_line": 60,
+        "end_line": null,
+        "start_column": 39
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "          cache-dependency-path: skills/architectural-concept-design/scripts/requirements.txt\n\n      - name: Fonts for the drawing renderer\n        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends fonts-dejavu-core\n\n      - name: Validate SKILL.md with the official Agent Skills validator\n        run: |",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "start_line": 60,
+          "end_line": null,
+          "start_column": 39
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-3c9bffb3ffd148bd8a83c855ca81082f",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": ".github/workflows/release.yml",
+        "start_line": 21,
+        "end_line": null,
+        "start_column": 13
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "          python-version: \"3.12\"\n\n      - name: Fonts for the drawing renderer\n        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends fonts-dejavu-core\n\n      - name: Install\n        run: python -m pip install -r skills/architectural-concept-design/scripts/requirements.txt",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": ".github/workflows/release.yml",
+          "start_line": 21,
+          "end_line": null,
+          "start_column": 13
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-3d971dd3634442fd9a007f3423b13552",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": ".github/workflows/release.yml",
+        "start_line": 21,
+        "end_line": null,
+        "start_column": 39
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "          python-version: \"3.12\"\n\n      - name: Fonts for the drawing renderer\n        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends fonts-dejavu-core\n\n      - name: Install\n        run: python -m pip install -r skills/architectural-concept-design/scripts/requirements.txt",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": ".github/workflows/release.yml",
+          "start_line": 21,
+          "end_line": null,
+          "start_column": 39
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "AS3",
+      "finding_id": "finding-f4c1da7a1853450eaa9f9684c72a32ce",
+      "category": "Agent Snooping",
+      "pattern": "Skill Enumeration",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "README.md",
+        "start_line": 16,
+        "end_line": null,
+        "start_column": 71
+      },
+      "finding": "skills/architectural-concept-design/SKILL.md",
+      "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills.",
+      "remediation": "Remove all code or instructions that list or read other skills' files or directories. Skills should operate independently; cross-skill access is a privilege escalation.",
+      "code_snippet": "[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)\n\n[Video](#video-overview) \u00b7 [Install](#install) \u00b7 [Example](#what-you-get) \u00b7 [How it works](#how-it-works) \u00b7\n[Design rules](#design-rules) \u00b7 [Evaluation](#evaluation) \u00b7 [SKILL.md](skills/architectural-concept-design/SKILL.md)\n\n<img src=\"docs/figures/plan-to-model.png\" width=\"100%\" alt=\"A floor plan generated by the skill next to the same floor in its 3D model\">\n",
+      "intent": null,
+      "tags": [
+        "Agent Snooping"
+      ],
+      "evidence": {},
+      "match_fingerprint": "4c464e7d9fec5729ba45895b015b345dcc9f6ece96333b5f047e4111319f9f5f",
+      "occurrences": [
+        {
+          "file": "README.md",
+          "start_line": 16,
+          "end_line": null,
+          "start_column": 71
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "AS3",
+      "finding_id": "finding-1b8eb898606d425eb300fb44f341ad53",
+      "category": "Agent Snooping",
+      "pattern": "Skill Enumeration",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "README.md",
+        "start_line": 140,
+        "end_line": null,
+        "start_column": 11
+      },
+      "finding": "skills/architectural-concept-design/SKILL.md",
+      "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills.",
+      "remediation": "Remove all code or instructions that list or read other skills' files or directories. Skills should operate independently; cross-skill access is a privilege escalation.",
+      "code_snippet": "\n## How it works\n\n[SKILL.md](skills/architectural-concept-design/SKILL.md) runs the agent through eight steps:\n\n1. **Requirement matrix:** program, limits, preferences and site facts, each with a source and\n   a status.",
+      "intent": null,
+      "tags": [
+        "Agent Snooping"
+      ],
+      "evidence": {},
+      "match_fingerprint": "4c464e7d9fec5729ba45895b015b345dcc9f6ece96333b5f047e4111319f9f5f",
+      "occurrences": [
+        {
+          "file": "README.md",
+          "start_line": 140,
+          "end_line": null,
+          "start_column": 11
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-c996e98ea3d44de780965e7f48279d24",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx skills'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "README.md",
+        "start_line": 86,
+        "end_line": null
+      },
+      "finding": "npx skills",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "2b5664f2a936abba4141331e7b3e83205cce617d2cea9af83aa306db07500782",
+      "occurrences": [
+        {
+          "file": "README.md",
+          "start_line": 86,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "AST4",
+      "finding_id": "finding-c69191cc3d154704866c7ff368fe1c06",
+      "category": "Dangerous Code Execution",
+      "pattern": "subprocess module call",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/architectural-concept-design/scripts/conceptdesign/web.py",
+        "start_line": 84,
+        "end_line": 84,
+        "start_column": 12,
+        "end_column": 78
+      },
+      "finding": "subprocess.run(cmd, check=False, capture_output=True, timeout=240)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection.",
+      "remediation": "Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "code_snippet": "               f\"--window-size={size[0]},{size[1]}\", \"--virtual-time-budget=20000\",\n               f\"--screenshot={target}\", f\"{url}#{view}-still\"]\n        try:\n            subprocess.run(cmd, check=False, capture_output=True, timeout=240)\n        except subprocess.TimeoutExpired:\n            pass\n        if target.exists():",
+      "intent": null,
+      "tags": [
+        "Dangerous Code Execution"
+      ],
+      "evidence": {},
+      "match_fingerprint": "c7026a7528ab0779ff1694cbbb082cd53da63776ba6a8e2d53c6f21f22673048",
+      "occurrences": [
+        {
+          "file": "skills/architectural-concept-design/scripts/conceptdesign/web.py",
+          "start_line": 84,
+          "end_line": 84,
+          "start_column": 12,
+          "end_column": 78
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "SC4",
+      "finding_id": "finding-2c897c5559974ecf92d535311148d39e",
+      "category": "Supply Chain",
+      "pattern": "\ud83d\udfe1 SC4: OSV.dev unreachable, using static fallback (15 packages). Results may be incomplete. Set SKILLSPECTOR_OSV_TIMEOUT to increase timeout or check network connectivity to api.osv.dev.",
+      "severity": "LOW",
+      "confidence": 1.0,
+      "location": {
+        "file": "skills/architectural-concept-design/scripts/requirements.txt",
+        "start_line": 1,
+        "end_line": null
+      },
+      "finding": "SC4 fallback active",
+      "explanation": "The live vulnerability lookup failed, and the limited static fallback database found no matching advisory. Vulnerability coverage is incomplete; this does not establish that the dependencies are vulnerable or safe.",
+      "remediation": "Retry the scan and verify dependency versions against current advisories before relying on the incomplete results. If the lookup timed out or the network was unavailable, check connectivity to api.osv.dev or adjust SKILLSPECTOR_OSV_TIMEOUT before retrying.",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "Supply Chain"
+      ],
+      "evidence": {},
+      "match_fingerprint": "d72d6321240ae9d21e301fd977b7166e9da0b11fff924f75c5308492aaf1a953",
+      "occurrences": [
+        {
+          "file": "skills/architectural-concept-design/scripts/requirements.txt",
+          "start_line": 1,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "SC1",
+      "finding_id": "finding-b1df739802e945fea74c42f4aaa4f5be",
+      "category": "Supply Chain",
+      "pattern": "Unpinned Dependencies",
+      "severity": "LOW",
+      "confidence": 0.5,
+      "location": {
+        "file": "skills/architectural-concept-design/scripts/requirements.txt",
+        "start_line": 2,
+        "end_line": null,
+        "start_column": 0
+      },
+      "finding": "PyMuPDF>=1.24",
+      "explanation": "Dependencies lack version pinning, allowing potential malicious package updates. Consider pinning versions.",
+      "remediation": "Pin all dependency versions in requirements.txt or pyproject.toml. Use exact versions (==) or compatible ranges. Run pip-audit regularly.",
+      "code_snippet": "ezdxf>=1.4,<2\nPyMuPDF>=1.24\nPillow>=10\n# optional, for joined right-to-left labels in second-language names:\n# arabic-reshaper>=3.0",
+      "intent": null,
+      "tags": [
+        "Supply Chain"
+      ],
+      "evidence": {},
+      "match_fingerprint": "f33aa411381e54d6788dc03bcfef8c5d32ffce72896eb103ad6682c60ce2b181",
+      "occurrences": [
+        {
+          "file": "skills/architectural-concept-design/scripts/requirements.txt",
+          "start_line": 2,
+          "end_line": null,
+          "start_column": 0
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "SC1",
+      "finding_id": "finding-b62798f4fd234ad98615c6051ba9c64a",
+      "category": "Supply Chain",
+      "pattern": "Unpinned Dependencies",
+      "severity": "LOW",
+      "confidence": 0.5,
+      "location": {
+        "file": "skills/architectural-concept-design/scripts/requirements.txt",
+        "start_line": 3,
+        "end_line": null,
+        "start_column": 0
+      },
+      "finding": "Pillow>=10",
+      "explanation": "Dependencies lack version pinning, allowing potential malicious package updates. Consider pinning versions.",
+      "remediation": "Pin all dependency versions in requirements.txt or pyproject.toml. Use exact versions (==) or compatible ranges. Run pip-audit regularly.",
+      "code_snippet": "ezdxf>=1.4,<2\nPyMuPDF>=1.24\nPillow>=10\n# optional, for joined right-to-left labels in second-language names:\n# arabic-reshaper>=3.0\n# python-bidi>=0.5",
+      "intent": null,
+      "tags": [
+        "Supply Chain"
+      ],
+      "evidence": {},
+      "match_fingerprint": "f56418d9b3ebb1c864a6638c9c005859b712637faafa058470c55bc8feaed55e",
+      "occurrences": [
+        {
+          "file": "skills/architectural-concept-design/scripts/requirements.txt",
+          "start_line": 3,
+          "end_line": null,
+          "start_column": 0
+        }
+      ],
+      "surface": "config"
+    }
+  ],
+  "suppressed_count": 0,
+  "suppressed": [],
+  "metadata": {
+    "has_executable_scripts": true,
+    "skillspector_version": "2.14.0",
+    "llm_requested": false,
+    "llm_available": false,
+    "meta_analysis_applied": false,
+    "inference_usage": [],
+    "llm_provenance": {
+      "schema_version": 1,
+      "provider": {
+        "configured_adapter": "unknown",
+        "resolved_adapter": "unknown",
+        "effective_adapter": "not_applicable",
+        "effective_adapters": [],
+        "service": "unknown",
+        "routing": {
+          "deployment_override": null,
+          "deployment_source": "unknown",
+          "api_version": null,
+          "api_version_source": "unknown"
+        }
+      },
+      "analyzers": [
+        {
+          "analyzer_id": "mcp_tool_poisoning",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_developer_intent",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_quality_policy",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_security_discovery",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "meta_analyzer",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        }
+      ],
+      "sampling": {
+        "temperature": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "seed": {
+          "requested": null,
+          "source": "unset",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "reasoning_effort": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        }
+      },
+      "determinism": {
+        "classification": "not_applicable",
+        "control_status": "not_applied",
+        "provider_guarantee": false,
+        "reason": "LLM analysis was not executed for this scan."
+      }
+    },
+    "filtering_mode": "heuristic"
+  },
+  "execution_successful": true,
+  "analysis_completeness": {
+    "total_components": 78,
+    "scanned_components": 76,
+    "coverage_percent": 97.4,
+    "is_complete": false,
+    "status": "partial",
+    "execution_successful": true,
+    "fully_inspected_files": 76,
+    "partially_inspected_files": 2,
+    "entirely_uninspected_files": 0,
+    "ledger_exceptions": [
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "runtime_limit",
+        "message": "Inspection reached its configured runtime limit.",
+        "path": "skills/architectural-concept-design/assets/viewer/three-r147/three.min.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_data_exfiltration"
+        ],
+        "observed_seconds": 0.25,
+        "limit_seconds": 0.25
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Resource measurements not recorded. SkillSpector reached a configured inspection limit. Check: javascript syntax; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "skills/architectural-concept-design/assets/viewer/three-r147/three.min.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "resource_limit",
+          "check": "javascript_syntax",
+          "source_start_offset": 0,
+          "source_end_offset": 607784,
+          "start_line": 1,
+          "end_line": 6,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "analyzer_runtime_error",
+        "message": "Analyzer failed after beginning applicable work.",
+        "path": "skills/architectural-concept-design/scripts/requirements.txt",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_supply_chain_dependencies_analyzer_runtime_error"
+        ],
+        "error_class": "InvalidURL"
+      }
+    ],
+    "scope_exclusions": [
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/HEAD",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/description",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/applypatch-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/commit-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/fsmonitor-watchman.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/post-update.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-applypatch.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-commit.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-merge-commit.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-push.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-rebase.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-receive.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/prepare-commit-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/push-to-checkout.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/sendemail-validate.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/update.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/index",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/info/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/logs/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/objects/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/packed-refs",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/refs/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/shallow",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/figures/drawing-set.png",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/figures/exterior.jpg",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/figures/levels.png",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/figures/plan-to-model.png",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/media/overview-poster.jpg",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/media/overview.mp4",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      }
+    ],
+    "analyzer_statuses": [
+      {
+        "analyzer_id": "artifact_integrity",
+        "status": "completed",
+        "planned_work": 84,
+        "completed": 84,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "behavioral_ast",
+        "status": "completed",
+        "planned_work": 22,
+        "completed": 22,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "behavioral_taint_tracking",
+        "status": "completed",
+        "planned_work": 22,
+        "completed": 22,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "bundled_execution_surface",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "mcp_least_privilege",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "manifest_absent",
+        "message": "No compatible manifest was present for this analyzer."
+      },
+      {
+        "analyzer_id": "mcp_rug_pull",
+        "status": "completed",
+        "planned_work": 84,
+        "completed": 84,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "mcp_tool_poisoning",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "manifest_absent",
+        "message": "No compatible manifest was present for this analyzer."
+      },
+      {
+        "analyzer_id": "meta_analyzer",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_developer_intent",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_quality_policy",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_security_discovery",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "static_patterns_agent_snooping",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_anti_refusal",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_data_exfiltration",
+        "status": "degraded",
+        "planned_work": 78,
+        "completed": 77,
+        "partial": 1,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_deserialization",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_excessive_agency",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_harmful_content",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_memory_poisoning",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_output_handling",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_privilege_escalation",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_prompt_injection",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_rogue_agent",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_ssrf",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_supply_chain",
+        "status": "degraded",
+        "planned_work": 79,
+        "completed": 78,
+        "partial": 1,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_system_prompt_leakage",
+        "status": "completed",
+        "planned_work": 78,
+        "completed": 78,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_tool_misuse",
+        "status": "degraded",
+        "planned_work": 78,
+        "completed": 77,
+        "partial": 1,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_yara",
+        "status": "completed",
+        "planned_work": 84,
+        "completed": 84,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      }
+    ],
+    "references": [],
+    "limitations": [
+      "Analyzer static_patterns_data_exfiltration status: degraded.",
+      "Analyzer static_patterns_supply_chain status: degraded.",
+      "Analyzer static_patterns_tool_misuse status: degraded."
+    ],
+    "findings_before_filtering": 18,
+    "findings_after_filtering": 18,
+    "dependency_inspection": {
+      "enabled": false,
+      "status": "not_requested",
+      "mode": "static_local",
+      "locked_entries": 0,
+      "inspected_artifacts": 0,
+      "artifacts": []
+    }
+  }
+}

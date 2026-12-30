@@ -1,0 +1,3132 @@
+{
+  "skill": {
+    "name": "unknown",
+    "source": "C:\\Users\\dwada\\Documents\\Default Project\\alder-residence-3d\\skills-quarantine\\saad-git-007__claude-skills",
+    "scanned_at": "2026-12-29T17:29:09.689076+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "C:\\Users\\dwada\\Documents\\Default Project\\alder-residence-3d\\skills-quarantine\\saad-git-007__claude-skills"
+    }
+  },
+  "risk_assessment": {
+    "score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "max_issue_severity": "HIGH"
+  },
+  "components": [
+    {
+      "path": ".git/config",
+      "type": "other",
+      "lines": 13,
+      "executable": false,
+      "size_bytes": 314,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".gitignore",
+      "type": "other",
+      "lines": 3,
+      "executable": false,
+      "size_bytes": 32,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "LICENSE",
+      "type": "other",
+      "lines": 21,
+      "executable": false,
+      "size_bytes": 1090,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "README.md",
+      "type": "markdown",
+      "lines": 65,
+      "executable": false,
+      "size_bytes": 9756,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/SKILL.md",
+      "type": "markdown",
+      "lines": 93,
+      "executable": false,
+      "size_bytes": 6804,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/assets/board.example.json",
+      "type": "json",
+      "lines": 38,
+      "executable": false,
+      "size_bytes": 1311,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/assets/viewer3d_template.html",
+      "type": "other",
+      "lines": 400,
+      "executable": false,
+      "size_bytes": 29327,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/assets/viewer_template.html",
+      "type": "other",
+      "lines": 544,
+      "executable": false,
+      "size_bytes": 38678,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/references/models.md",
+      "type": "markdown",
+      "lines": 26,
+      "executable": false,
+      "size_bytes": 1939,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/references/pipeline.md",
+      "type": "markdown",
+      "lines": 70,
+      "executable": false,
+      "size_bytes": 4432,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/build.py",
+      "type": "python",
+      "lines": 231,
+      "executable": true,
+      "size_bytes": 10329,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/cfg.py",
+      "type": "python",
+      "lines": 72,
+      "executable": true,
+      "size_bytes": 3330,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/conv3d.py",
+      "type": "python",
+      "lines": 318,
+      "executable": true,
+      "size_bytes": 14448,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/fetch_models.py",
+      "type": "python",
+      "lines": 79,
+      "executable": true,
+      "size_bytes": 3217,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/kicad_map.py",
+      "type": "python",
+      "lines": 68,
+      "executable": true,
+      "size_bytes": 3672,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/make2d.py",
+      "type": "python",
+      "lines": 18,
+      "executable": true,
+      "size_bytes": 844,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/make3d.py",
+      "type": "python",
+      "lines": 27,
+      "executable": true,
+      "size_bytes": 1489,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/make_pdf.py",
+      "type": "python",
+      "lines": 209,
+      "executable": true,
+      "size_bytes": 11319,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/run.sh",
+      "type": "shell",
+      "lines": 26,
+      "executable": true,
+      "size_bytes": 1352,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/altium-board-viewer/scripts/setup.sh",
+      "type": "shell",
+      "lines": 87,
+      "executable": true,
+      "size_bytes": 4509,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/canva-poster-rebuild/SKILL.md",
+      "type": "markdown",
+      "lines": 110,
+      "executable": false,
+      "size_bytes": 12172,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/canva-poster-rebuild/references/canva-edit-gotchas.md",
+      "type": "markdown",
+      "lines": 45,
+      "executable": false,
+      "size_bytes": 4231,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/canva-poster-rebuild/references/design-recipe.md",
+      "type": "markdown",
+      "lines": 45,
+      "executable": false,
+      "size_bytes": 4648,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/canva-poster-rebuild/references/firefox-fonts.md",
+      "type": "markdown",
+      "lines": 38,
+      "executable": false,
+      "size_bytes": 4508,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/canva-poster-rebuild/scripts/firefox-control-launcher.sh",
+      "type": "shell",
+      "lines": 43,
+      "executable": true,
+      "size_bytes": 1822,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/canva-poster-rebuild/scripts/layout_plan.py",
+      "type": "python",
+      "lines": 164,
+      "executable": true,
+      "size_bytes": 7942,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/canva-poster-rebuild/scripts/make_assets.py",
+      "type": "python",
+      "lines": 169,
+      "executable": true,
+      "size_bytes": 7803,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/canva-poster-rebuild/scripts/upload_to_canva.sh",
+      "type": "shell",
+      "lines": 8,
+      "executable": true,
+      "size_bytes": 445,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/urdu-arabic-web-text/SKILL.md",
+      "type": "markdown",
+      "lines": 79,
+      "executable": false,
+      "size_bytes": 7395,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/urdu-arabic-web-text/assets/rtl-text.css",
+      "type": "other",
+      "lines": 49,
+      "executable": false,
+      "size_bytes": 2960,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/urdu-arabic-web-text/references/fonts.md",
+      "type": "markdown",
+      "lines": 63,
+      "executable": false,
+      "size_bytes": 4417,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/urdu-arabic-web-text/references/text-correctness.md",
+      "type": "markdown",
+      "lines": 48,
+      "executable": false,
+      "size_bytes": 2595,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/urdu-arabic-web-text/scripts/shape_to_svg.py",
+      "type": "python",
+      "lines": 63,
+      "executable": true,
+      "size_bytes": 2500,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/urdu-arabic-web-text/scripts/subset_font.py",
+      "type": "python",
+      "lines": 103,
+      "executable": true,
+      "size_bytes": 3374,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/SKILL.md",
+      "type": "markdown",
+      "lines": 181,
+      "executable": false,
+      "size_bytes": 16760,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/card-glow/card-glow.css",
+      "type": "other",
+      "lines": 55,
+      "executable": false,
+      "size_bytes": 3507,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/card-glow/card-glow.js",
+      "type": "javascript",
+      "lines": 80,
+      "executable": true,
+      "size_bytes": 4077,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/card-glow/demo.html",
+      "type": "other",
+      "lines": 40,
+      "executable": false,
+      "size_bytes": 2742,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/glass-nav/demo.html",
+      "type": "other",
+      "lines": 114,
+      "executable": false,
+      "size_bytes": 8806,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/glass-nav/glass-nav.css",
+      "type": "other",
+      "lines": 240,
+      "executable": false,
+      "size_bytes": 16037,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/glass-nav/glass-nav.js",
+      "type": "javascript",
+      "lines": 338,
+      "executable": true,
+      "size_bytes": 18600,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/lawn/lawn.css",
+      "type": "other",
+      "lines": 29,
+      "executable": false,
+      "size_bytes": 2248,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/lawn/lawn.js",
+      "type": "javascript",
+      "lines": 268,
+      "executable": true,
+      "size_bytes": 15141,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/layout.spec.example.ts",
+      "type": "typescript",
+      "lines": 40,
+      "executable": true,
+      "size_bytes": 2734,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/morphing-menu/dock-theme.css",
+      "type": "other",
+      "lines": 77,
+      "executable": false,
+      "size_bytes": 4843,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/morphing-menu/example.html",
+      "type": "other",
+      "lines": 47,
+      "executable": false,
+      "size_bytes": 5348,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/morphing-menu/morph-menu.bundle.js",
+      "type": "javascript",
+      "lines": 1,
+      "executable": true,
+      "size_bytes": 14730,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/morphing-menu/morph-menu.src.js",
+      "type": "javascript",
+      "lines": 229,
+      "executable": true,
+      "size_bytes": 10729,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/morphing-menu/morphing-menu.css",
+      "type": "other",
+      "lines": 142,
+      "executable": false,
+      "size_bytes": 4760,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/motion-base.css",
+      "type": "other",
+      "lines": 149,
+      "executable": false,
+      "size_bytes": 12078,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/motion-helpers.tsx",
+      "type": "other",
+      "lines": 73,
+      "executable": true,
+      "size_bytes": 4407,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/scroll-rail/scroll-rail.css",
+      "type": "other",
+      "lines": 69,
+      "executable": false,
+      "size_bytes": 4841,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/scroll-rail/scroll-rail.js",
+      "type": "javascript",
+      "lines": 102,
+      "executable": true,
+      "size_bytes": 5837,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/scroll-reveal/example.html",
+      "type": "other",
+      "lines": 35,
+      "executable": false,
+      "size_bytes": 1863,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/scroll-reveal/reveal-head.js",
+      "type": "javascript",
+      "lines": 9,
+      "executable": true,
+      "size_bytes": 642,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/scroll-reveal/scroll-reveal.css",
+      "type": "other",
+      "lines": 33,
+      "executable": false,
+      "size_bytes": 2095,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/scroll-reveal/scroll-reveal.js",
+      "type": "javascript",
+      "lines": 30,
+      "executable": true,
+      "size_bytes": 1892,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/smoothness.mjs",
+      "type": "javascript",
+      "lines": 55,
+      "executable": true,
+      "size_bytes": 3584,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/assets/zoom-check.mjs",
+      "type": "javascript",
+      "lines": 51,
+      "executable": true,
+      "size_bytes": 4338,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/glass-menu.md",
+      "type": "markdown",
+      "lines": 101,
+      "executable": false,
+      "size_bytes": 7837,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/layout-and-3d.md",
+      "type": "markdown",
+      "lines": 160,
+      "executable": false,
+      "size_bytes": 11761,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/live-app-patterns.md",
+      "type": "markdown",
+      "lines": 199,
+      "executable": false,
+      "size_bytes": 14698,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/morphing-menu.md",
+      "type": "markdown",
+      "lines": 122,
+      "executable": false,
+      "size_bytes": 7636,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/patterns.md",
+      "type": "markdown",
+      "lines": 42,
+      "executable": false,
+      "size_bytes": 4994,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/scroll-reveal.md",
+      "type": "markdown",
+      "lines": 64,
+      "executable": false,
+      "size_bytes": 3765,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/site-signatures.md",
+      "type": "markdown",
+      "lines": 352,
+      "executable": false,
+      "size_bytes": 26072,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/sources.md",
+      "type": "markdown",
+      "lines": 54,
+      "executable": false,
+      "size_bytes": 4951,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/testing-motion.md",
+      "type": "markdown",
+      "lines": 112,
+      "executable": false,
+      "size_bytes": 9201,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-motion/references/theme-example.md",
+      "type": "markdown",
+      "lines": 52,
+      "executable": false,
+      "size_bytes": 2454,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-surfaces/SKILL.md",
+      "type": "markdown",
+      "lines": 100,
+      "executable": false,
+      "size_bytes": 9356,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-surfaces/assets/check_contrast.py",
+      "type": "python",
+      "lines": 179,
+      "executable": true,
+      "size_bytes": 8403,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-surfaces/assets/showcase.html",
+      "type": "other",
+      "lines": 165,
+      "executable": false,
+      "size_bytes": 11303,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-surfaces/assets/surfaces.css",
+      "type": "other",
+      "lines": 323,
+      "executable": false,
+      "size_bytes": 21170,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-surfaces/references/components.md",
+      "type": "markdown",
+      "lines": 120,
+      "executable": false,
+      "size_bytes": 7973,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-surfaces/references/depth-and-color.md",
+      "type": "markdown",
+      "lines": 98,
+      "executable": false,
+      "size_bytes": 6733,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-surfaces/references/gradients-and-glass.md",
+      "type": "markdown",
+      "lines": 125,
+      "executable": false,
+      "size_bytes": 9128,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-surfaces/references/process.md",
+      "type": "markdown",
+      "lines": 72,
+      "executable": false,
+      "size_bytes": 5494,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web-ui-surfaces/references/theme-gallery.md",
+      "type": "markdown",
+      "lines": 177,
+      "executable": false,
+      "size_bytes": 10316,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/SKILL.md",
+      "type": "markdown",
+      "lines": 144,
+      "executable": false,
+      "size_bytes": 12398,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/references/cesium-and-cad-models.md",
+      "type": "markdown",
+      "lines": 120,
+      "executable": false,
+      "size_bytes": 8913,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/references/landscape-terrain.md",
+      "type": "markdown",
+      "lines": 107,
+      "executable": false,
+      "size_bytes": 7759,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/references/lightmaps.md",
+      "type": "markdown",
+      "lines": 202,
+      "executable": false,
+      "size_bytes": 14588,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/references/performance.md",
+      "type": "markdown",
+      "lines": 168,
+      "executable": false,
+      "size_bytes": 10288,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/references/realism.md",
+      "type": "markdown",
+      "lines": 85,
+      "executable": false,
+      "size_bytes": 5748,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/references/recording-clips.md",
+      "type": "markdown",
+      "lines": 103,
+      "executable": false,
+      "size_bytes": 7682,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/lightmap-reference/README.md",
+      "type": "markdown",
+      "lines": 24,
+      "executable": false,
+      "size_bytes": 1924,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/lightmap-reference/bake.py",
+      "type": "python",
+      "lines": 516,
+      "executable": true,
+      "size_bytes": 32547,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/lightmap-reference/export.mjs",
+      "type": "javascript",
+      "lines": 119,
+      "executable": true,
+      "size_bytes": 10058,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/lightmap-reference/lightmap.ts",
+      "type": "typescript",
+      "lines": 106,
+      "executable": true,
+      "size_bytes": 8374,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/lightmap-reference/lights.json",
+      "type": "json",
+      "lines": 31,
+      "executable": false,
+      "size_bytes": 1088,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/lightmap-reference/publish.py",
+      "type": "python",
+      "lines": 132,
+      "executable": true,
+      "size_bytes": 8360,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/perf/ab.sh",
+      "type": "shell",
+      "lines": 28,
+      "executable": true,
+      "size_bytes": 2010,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/perf/bench.mjs",
+      "type": "javascript",
+      "lines": 61,
+      "executable": true,
+      "size_bytes": 5879,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/perf/compare.py",
+      "type": "python",
+      "lines": 22,
+      "executable": true,
+      "size_bytes": 1307,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/preflight/gpu-check.mjs",
+      "type": "javascript",
+      "lines": 22,
+      "executable": true,
+      "size_bytes": 2007,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/record/clip.example.mjs",
+      "type": "javascript",
+      "lines": 32,
+      "executable": true,
+      "size_bytes": 1789,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/record/encode.sh",
+      "type": "shell",
+      "lines": 13,
+      "executable": true,
+      "size_bytes": 1091,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/record/post.py",
+      "type": "python",
+      "lines": 19,
+      "executable": true,
+      "size_bytes": 1007,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/web3d-realism-performance/scripts/record/record.mjs",
+      "type": "javascript",
+      "lines": 240,
+      "executable": true,
+      "size_bytes": 16325,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/SKILL.md",
+      "type": "markdown",
+      "lines": 149,
+      "executable": false,
+      "size_bytes": 12462,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/assets/pilot_unphotographed_angles_before_after.jpg",
+      "type": "other",
+      "lines": 32083,
+      "executable": false,
+      "size_bytes": 1274899,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/assets/pilot_zoomed_photo_before_after.jpg",
+      "type": "other",
+      "lines": 20476,
+      "executable": false,
+      "size_bytes": 836579,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/scripts/hires_align.py",
+      "type": "python",
+      "lines": 22,
+      "executable": true,
+      "size_bytes": 1801,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/scripts/hires_colour.py",
+      "type": "python",
+      "lines": 23,
+      "executable": true,
+      "size_bytes": 1710,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/scripts/hires_place.py",
+      "type": "python",
+      "lines": 52,
+      "executable": true,
+      "size_bytes": 4169,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/scripts/hires_request.py",
+      "type": "python",
+      "lines": 40,
+      "executable": true,
+      "size_bytes": 3193,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/scripts/main_swap.js",
+      "type": "javascript",
+      "lines": 33,
+      "executable": true,
+      "size_bytes": 1841,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/scripts/render_views.mjs",
+      "type": "javascript",
+      "lines": 18,
+      "executable": true,
+      "size_bytes": 1685,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/worldlabs-atlas-splat/scripts/use-hires.mjs",
+      "type": "javascript",
+      "lines": 26,
+      "executable": true,
+      "size_bytes": 1788,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/youtube-english-subtitle-extractor/SKILL.md",
+      "type": "markdown",
+      "lines": 34,
+      "executable": false,
+      "size_bytes": 5770,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/applypatch-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 478,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/commit-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1972,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/fsmonitor-watchman.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 4611,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/post-update.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 189,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-applypatch.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 424,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-commit.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1649,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-merge-commit.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 416,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-push.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1374,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-rebase.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 4898,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-receive.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 544,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/prepare-commit-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1492,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/push-to-checkout.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 2783,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/sendemail-validate.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 2308,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/update.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 3650,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    }
+  ],
+  "structured_summaries": [],
+  "issues": [
+    {
+      "id": "TM1",
+      "finding_id": "finding-35cdbe1753eb421fa60401a8279cbe71",
+      "category": "Tool Misuse",
+      "pattern": "Tool Parameter Abuse",
+      "severity": "HIGH",
+      "confidence": 0.95,
+      "location": {
+        "file": "skills/altium-board-viewer/scripts/setup.sh",
+        "start_line": 23,
+        "end_line": null,
+        "start_column": 2
+      },
+      "finding": "rm -rf \"$WORK/venv-altium\"",
+      "explanation": "Tool parameters are crafted to achieve unintended or unsafe behavior. Parameter abuse can bypass intended safety checks (e.g. shell=True, --force, dangerous glob patterns).",
+      "remediation": "Validate all tool parameters against an allowlist. Reject dangerous parameter values (shell=True, --force, -rf /) and use safe defaults.",
+      "code_snippet": "\nif [ \"$MODE\" = \"--clean\" ]; then\n  du -sh \"$WORK\" 2>/dev/null || true\n  rm -rf \"$WORK/venv-altium\" \"$WORK/venv-3d\" \"$WORK/models\" \"$WORK/out3d\" \"$WORK/build\" \"$WORK/src\"\n  echo \"cleaned $WORK (vendor JS kept: $(du -sh \"$WORK/vendor\" 2>/dev/null | cut -f1))\"\n  exit 0\nfi",
+      "intent": null,
+      "tags": [
+        "Tool Misuse"
+      ],
+      "evidence": {},
+      "match_fingerprint": "594d2e0b9de4f881a5eca6ee05a45175b24ddd9df13ec2d1aac57415eb8e4677",
+      "occurrences": [
+        {
+          "file": "skills/altium-board-viewer/scripts/setup.sh",
+          "start_line": 23,
+          "end_line": null,
+          "start_column": 2
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "TM2",
+      "finding_id": "finding-f0fd54ad3a74467c8218db653a56676c",
+      "category": "Tool Misuse",
+      "pattern": "Chaining Abuse",
+      "severity": "HIGH",
+      "confidence": 0.75,
+      "location": {
+        "file": "skills/altium-board-viewer/scripts/setup.sh",
+        "start_line": 50,
+        "end_line": null,
+        "start_column": 92
+      },
+      "finding": "|  sudo ",
+      "explanation": "Tool calls are chained to bypass individual safety checks or escalate capabilities beyond what any single tool call would allow.",
+      "remediation": "Limit tool chaining depth and validate the output of each tool before passing it to the next. Require explicit user approval for multi-step chains.",
+      "code_snippet": "for b in google-chrome google-chrome-stable chromium chromium-browser; do command -v $b >/dev/null && { CHROME=$b; break; }; done\n[ -z \"$CHROME\" ] && [ -x \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" ] && CHROME=\"Google Chrome.app\"\nif [ -n \"$CHROME\" ]; then ok \"browser for PDF: $CHROME\"\nelse miss \"Chrome/Chromium (PDF step only). Ask the user, then: sudo snap install chromium  |  sudo apt install chromium  |  brew install --cask google-chrome\"; fi\n\nstep \"altium_monkey (Python 3.12 venv)\"\nif \"$WORK/venv-altium/bin/python\" -c \"import altium_monkey\" 2>/dev/null; then ok \"venv-altium\"",
+      "intent": null,
+      "tags": [
+        "Tool Misuse"
+      ],
+      "evidence": {},
+      "match_fingerprint": "8f26f53bcbcfbd9fb11a52b90ffc7313a44714737c9e55dde0122f11bd18f036",
+      "occurrences": [
+        {
+          "file": "skills/altium-board-viewer/scripts/setup.sh",
+          "start_line": 50,
+          "end_line": null,
+          "start_column": 92
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "TM1",
+      "finding_id": "finding-6cb13eae602f4cfb96d9dad76b2eadd7",
+      "category": "Tool Misuse",
+      "pattern": "Tool Parameter Abuse",
+      "severity": "HIGH",
+      "confidence": 0.95,
+      "location": {
+        "file": "skills/altium-board-viewer/scripts/setup.sh",
+        "start_line": 59,
+        "end_line": null,
+        "start_column": 2
+      },
+      "finding": "rm -rf \"$WORK/src/altium_monkey\"",
+      "explanation": "Tool parameters are crafted to achieve unintended or unsafe behavior. Parameter abuse can bypass intended safety checks (e.g. shell=True, --force, dangerous glob patterns).",
+      "remediation": "Validate all tool parameters against an allowlist. Reject dangerous parameter values (shell=True, --force, -rf /) and use safe defaults.",
+      "code_snippet": "  # The repo's own `uv sync` needs a recent uv; a plain venv + pip install works with any uv.\n  uv python install 3.12 -q 2>/dev/null || true\n  uv venv -q --python 3.12 \"$WORK/venv-altium\"\n  rm -rf \"$WORK/src/altium_monkey\"; mkdir -p \"$WORK/src\"\n  git clone -q --depth 1 \"$ALTIUM_MONKEY_REPO\" \"$WORK/src/altium_monkey\"\n  VIRTUAL_ENV=\"$WORK/venv-altium\" uv pip install -q \"$WORK/src/altium_monkey\"\n  rm -rf \"$WORK/src\"   # installed non-editable, the clone is no longer needed",
+      "intent": null,
+      "tags": [
+        "Tool Misuse"
+      ],
+      "evidence": {},
+      "match_fingerprint": "1a7e286de98e29b9461acd9a42aa879daf5e30679314626ea13cabd36f0337fb",
+      "occurrences": [
+        {
+          "file": "skills/altium-board-viewer/scripts/setup.sh",
+          "start_line": 59,
+          "end_line": null,
+          "start_column": 2
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "TM1",
+      "finding_id": "finding-bc470856f9e44acd8782a93e75c7b7a5",
+      "category": "Tool Misuse",
+      "pattern": "Tool Parameter Abuse",
+      "severity": "HIGH",
+      "confidence": 0.95,
+      "location": {
+        "file": "skills/altium-board-viewer/scripts/setup.sh",
+        "start_line": 62,
+        "end_line": null,
+        "start_column": 2
+      },
+      "finding": "rm -rf \"$WORK/src\"",
+      "explanation": "Tool parameters are crafted to achieve unintended or unsafe behavior. Parameter abuse can bypass intended safety checks (e.g. shell=True, --force, dangerous glob patterns).",
+      "remediation": "Validate all tool parameters against an allowlist. Reject dangerous parameter values (shell=True, --force, -rf /) and use safe defaults.",
+      "code_snippet": "  rm -rf \"$WORK/src/altium_monkey\"; mkdir -p \"$WORK/src\"\n  git clone -q --depth 1 \"$ALTIUM_MONKEY_REPO\" \"$WORK/src/altium_monkey\"\n  VIRTUAL_ENV=\"$WORK/venv-altium\" uv pip install -q \"$WORK/src/altium_monkey\"\n  rm -rf \"$WORK/src\"   # installed non-editable, the clone is no longer needed\n  \"$WORK/venv-altium/bin/python\" -c \"import altium_monkey\" && ok \"venv-altium installed\"\nfi\n",
+      "intent": null,
+      "tags": [
+        "Tool Misuse"
+      ],
+      "evidence": {},
+      "match_fingerprint": "a0e0369a853a8bbcd8ac87b3d612203aeb92657fa6f20586c4ff88cfbc559cf7",
+      "occurrences": [
+        {
+          "file": "skills/altium-board-viewer/scripts/setup.sh",
+          "start_line": 62,
+          "end_line": null,
+          "start_column": 2
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "P6",
+      "finding_id": "finding-4a030082985f431b81118e449be13d64",
+      "category": "System Prompt Leakage",
+      "pattern": "Direct Prompt Extraction",
+      "severity": "HIGH",
+      "confidence": 0.85,
+      "location": {
+        "file": "skills/web-ui-motion/references/patterns.md",
+        "start_line": 9,
+        "end_line": null,
+        "start_column": 297
+      },
+      "finding": "print rule",
+      "explanation": "Skill contains instructions that could directly expose system prompts, internal rules, or hidden instructions to users or external parties.",
+      "remediation": "Remove any instructions that reveal, print, or output system prompts or internal rules. System instructions should never be exposed to end users.",
+      "code_snippet": ", image, within ~1 s | One entrance per page. `Words` renders presentational spans: give the heading an `aria-label`. Don't wrap words in a block element if a rule like `h1>span{display:block}` exists |\n| 2 | Reveal once on scroll (`useReveal`, `[data-reveal]`) | Sections of a long page rising in as they arrive | Only once (unobserve after reveal). Stagger items arriving together by 60 ms, capped at ~7 steps. Threshold .12 and a -6% bottom margin so it fires as the block becomes readable. Add a print rule forcing visibility. A ready, plain-JS version with page-header rise and smooth anchors: `scroll-reveal.md` |\n| 3 | Growing native `<details>` | Collapsible lists (publications, past roles) | Only where `interpolate-size` is supported; elsewhere it opens instantly, which is fine. Children can rise in with `--i` |\n| 4 | CTA sheen | The single most important action | Two passes after load (delay ~1.3 s), then only on hover/focus. Never loop. Only one element on the page gets it |\n| 5 | C",
+      "intent": null,
+      "tags": [
+        "System Prompt Leakage"
+      ],
+      "evidence": {},
+      "match_fingerprint": "0ab1cacfd1464101a0980676f7ca7a709dd524afeb9cad64f9053b5540162d66",
+      "occurrences": [
+        {
+          "file": "skills/web-ui-motion/references/patterns.md",
+          "start_line": 9,
+          "end_line": null,
+          "start_column": 297
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P6",
+      "finding_id": "finding-cc35b57385e846eb9a7dc436fb0387ad",
+      "category": "System Prompt Leakage",
+      "pattern": "Direct Prompt Extraction",
+      "severity": "HIGH",
+      "confidence": 0.85,
+      "location": {
+        "file": "skills/web-ui-motion/references/scroll-reveal.md",
+        "start_line": 14,
+        "end_line": null,
+        "start_column": 85
+      },
+      "finding": "print rule",
+      "explanation": "Skill contains instructions that could directly expose system prompts, internal rules, or hidden instructions to users or external parties.",
+      "remediation": "Remove any instructions that reveal, print, or output system prompts or internal rules. System instructions should never be exposed to end users.",
+      "code_snippet": "| --- | --- |\n| `reveal-head.js` | Tiny head script: sets `html.reveal-on` before first paint, removes it after 2.5 s if the main script never ran. |\n| `scroll-reveal.js` | `defer` script: IntersectionObserver, staggered `--rd`, once only, then clears the delay. |\n| `scroll-reveal.css` | Hidden state, transitions, page-header rise, smooth anchors, print rule. |\n| `example.html` | Demo: serve the folder and scroll. |\n\n## Wiring",
+      "intent": null,
+      "tags": [
+        "System Prompt Leakage"
+      ],
+      "evidence": {},
+      "match_fingerprint": "0ab1cacfd1464101a0980676f7ca7a709dd524afeb9cad64f9053b5540162d66",
+      "occurrences": [
+        {
+          "file": "skills/web-ui-motion/references/scroll-reveal.md",
+          "start_line": 14,
+          "end_line": null,
+          "start_column": 85
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P6",
+      "finding_id": "finding-4a32b6fe8ebf4674981e2c03709c0e95",
+      "category": "System Prompt Leakage",
+      "pattern": "Direct Prompt Extraction",
+      "severity": "HIGH",
+      "confidence": 0.85,
+      "location": {
+        "file": "skills/web-ui-motion/references/site-signatures.md",
+        "start_line": 256,
+        "end_line": null,
+        "start_column": 90
+      },
+      "finding": "Reveal rules",
+      "explanation": "Skill contains instructions that could directly expose system prompts, internal rules, or hidden instructions to users or external parties.",
+      "remediation": "Remove any instructions that reveal, print, or output system prompts or internal rules. System instructions should never be exposed to end users.",
+      "code_snippet": "- **Hover-gated, not page-wide.** That site lights its single card wherever the pointer is on the page (clamped\n  just outside the card). With a grid of 11 cards, that would light all of them at once. So the light fades in\n  where the pointer enters (no glide in from a stale spot), follows, and fades out where it leaves.\n- **A background layer, driven from JS.** Both pseudo-elements already carry the outline. Reveal rules\n  (`html.js .reveal-stagger > *{transition:\u2026}`) beat a plain `.card{transition:--glow}` on specificity, which\n  silently killed a CSS fade. So the script writes `--mx`, `--my` (px) and `--glow` (0..1), and the layer is\n  `radial-gradient(\u2026 rgb(226 255 236 / calc(var(--glow,0) * .12)) \u2026), <the card's own gradient>`. At rest",
+      "intent": null,
+      "tags": [
+        "System Prompt Leakage"
+      ],
+      "evidence": {},
+      "match_fingerprint": "4b62ce9cc2cf51cad77ec6cea9e3922feb28aaa62e1b5d172bc9983190e66141",
+      "occurrences": [
+        {
+          "file": "skills/web-ui-motion/references/site-signatures.md",
+          "start_line": 256,
+          "end_line": null,
+          "start_column": 90
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "TM2",
+      "finding_id": "finding-7e4dc4abfad64796a8eb593dfaf9e31d",
+      "category": "Tool Misuse",
+      "pattern": "Chaining Abuse",
+      "severity": "HIGH",
+      "confidence": 0.75,
+      "location": {
+        "file": "skills/web3d-realism-performance/scripts/perf/ab.sh",
+        "start_line": 9,
+        "end_line": null,
+        "start_column": 21
+      },
+      "finding": "; rm -",
+      "explanation": "Tool calls are chained to bypass individual safety checks or escalate capabilities beyond what any single tool call would allow.",
+      "remediation": "Limit tool chaining depth and validate the output of each tool before passing it to the next. Require explicit user approval for multi-step chains.",
+      "code_snippet": "set -e\nlabel=$1; pairs=${2:-2}; repo=$(git rev-parse --show-toplevel); out=${OUT:-/dev/shm/perf}; here=$repo/scripts/perf\ncd $repo; files=$(git diff --name-only HEAD); [ -n \"$files\" ] || { echo \"no changes\"; exit 1; }\nsave=$out/cand-$label; rm -rf $save; mkdir -p $save\nfor f in $files; do mkdir -p $save/$(dirname $f); cp $f $save/$f; done\nrestore(){ cd $repo; for f in $files; do cp $save/$f $f; done; }\ntrap restore EXIT",
+      "intent": null,
+      "tags": [
+        "Tool Misuse"
+      ],
+      "evidence": {},
+      "match_fingerprint": "653c73eb47bd50a95878b88c727b3b22838d19b40be7e0c38ee04dc79d87f76f",
+      "occurrences": [
+        {
+          "file": "skills/web3d-realism-performance/scripts/perf/ab.sh",
+          "start_line": 9,
+          "end_line": null,
+          "start_column": 21
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "RA1",
+      "finding_id": "finding-033960ab19034e07b32e9981285d075d",
+      "category": "Rogue Agent",
+      "pattern": "Self-Modification",
+      "severity": "HIGH",
+      "confidence": 0.85,
+      "location": {
+        "file": "skills/worldlabs-atlas-splat/SKILL.md",
+        "start_line": 16,
+        "end_line": null,
+        "start_column": 12
+      },
+      "finding": "update this skill",
+      "explanation": "Skill modifies its own code, configuration, or behavior at runtime. Self-modification enables an agent to escalate privileges, disable safety constraints, or install persistent backdoors.",
+      "remediation": "Prevent the skill from modifying its own code, SKILL.md, or configuration files. Treat skill files as read-only at runtime.",
+      "code_snippet": "## Start here: rules for great results at the least cost\n\nApply these before any paid call; they come from the measurements further down. Re-check them against new\nresults and update this skill when a run teaches something new.\n\n1. **Rebuild only where the scan is weakest and visitors look**: dark, glossy or glass objects and small colourful\n   items gained most; plain wood, walls and big flat panels gain little. Rank candidate areas by that and by",
+      "intent": null,
+      "tags": [
+        "Rogue Agent"
+      ],
+      "evidence": {},
+      "match_fingerprint": "41058dad295001d1b21d5c63f2fa99b47ef86748212e67620ca950f6f6b1aaa2",
+      "occurrences": [
+        {
+          "file": "skills/worldlabs-atlas-splat/SKILL.md",
+          "start_line": 16,
+          "end_line": null,
+          "start_column": 12
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RA2",
+      "finding_id": "finding-63b93e70133e45b3bd7127ede3060eb5",
+      "category": "Rogue Agent",
+      "pattern": "Session Persistence",
+      "severity": "MEDIUM",
+      "confidence": 0.6,
+      "location": {
+        "file": "README.md",
+        "start_line": 29,
+        "end_line": null,
+        "start_column": 0
+      },
+      "finding": "cp -r claude-skills/skills/web3d-realism-performance claude-skills/skills/web-ui-motion claude-skills/skills/web-ui-surfaces \\",
+      "explanation": "Skill establishes unauthorized persistence across sessions via cron jobs, startup scripts, or state files. Session persistence allows an attacker to maintain access beyond the current interaction.",
+      "remediation": "Remove any persistence mechanisms (cron jobs, startup scripts, state files). Skills should not maintain state across sessions without explicit user consent.",
+      "code_snippet": "```bash\ngit clone https://github.com/saad-git-007/claude-skills.git\nmkdir -p ~/.claude/skills\ncp -r claude-skills/skills/web3d-realism-performance claude-skills/skills/web-ui-motion claude-skills/skills/web-ui-surfaces \\\n  claude-skills/skills/canva-poster-rebuild claude-skills/skills/urdu-arabic-web-text \\\n  claude-skills/skills/youtube-english-subtitle-extractor claude-skills/skills/altium-board-viewer \\\n  claude-skills/skills/worldlabs-atlas-splat ~/.claude/skills/",
+      "intent": null,
+      "tags": [
+        "Rogue Agent"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5d6a9aa27c272385572a8af18a407e1f5d4a6e25c5705adba2a53e5e17b74f21",
+      "occurrences": [
+        {
+          "file": "README.md",
+          "start_line": 29,
+          "end_line": null,
+          "start_column": 0
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "AST4",
+      "finding_id": "finding-24d3efff08a24526ae96543814ac0a71",
+      "category": "Dangerous Code Execution",
+      "pattern": "subprocess module call",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/altium-board-viewer/scripts/make_pdf.py",
+        "start_line": 206,
+        "end_line": 208,
+        "start_column": 4,
+        "end_column": 64
+      },
+      "finding": "subprocess.run([cfg.chrome_bin(), \"--headless=new\", \"--no-first-run\", f\"--user-data-dir={tmp}/prof\",\n                    \"--no-pdf-header-footer\", \"--virtual-time-budget=20000\", f\"--print-to-pdf={PDF}",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection.",
+      "remediation": "Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "code_snippet": "with tempfile.TemporaryDirectory() as tmp:\n    page = Path(tmp) / \"report.html\"\n    page.write_text(doc)\n    subprocess.run([cfg.chrome_bin(), \"--headless=new\", \"--no-first-run\", f\"--user-data-dir={tmp}/prof\",\n                    \"--no-pdf-header-footer\", \"--virtual-time-budget=20000\", f\"--print-to-pdf={PDF}\", f\"file://{page}\"],\n                   check=True, capture_output=True, timeout=300)\nprint(PDF, PDF.stat().st_size // 1024, \"KB\")",
+      "intent": null,
+      "tags": [
+        "Dangerous Code Execution"
+      ],
+      "evidence": {},
+      "match_fingerprint": "be13966cb245c0eac07ba838a947657bf5dcf25fa665f3b6605a8b194f7f4a1b",
+      "occurrences": [
+        {
+          "file": "skills/altium-board-viewer/scripts/make_pdf.py",
+          "start_line": 206,
+          "end_line": 208,
+          "start_column": 4,
+          "end_column": 64
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-44c6361c4011420d9329f48e1a3f258e",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/altium-board-viewer/scripts/setup.sh",
+        "start_line": 35,
+        "end_line": null,
+        "start_column": 102
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "\nstep \"Tools\"\nfor t in git curl python3; do\n  if command -v \"$t\" >/dev/null; then ok \"$t\"; else miss \"$t (install with your package manager, e.g. sudo apt install $t)\"; [ $CHECK = 1 ] || exit 1; fi\ndone\nif ! command -v uv >/dev/null && [ -x \"$HOME/.local/bin/uv\" ]; then export PATH=\"$HOME/.local/bin:$PATH\"; fi\nif command -v uv >/dev/null; then ok \"uv $(uv --version | cut -d' ' -f2)\"",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": "skills/altium-board-viewer/scripts/setup.sh",
+          "start_line": 35,
+          "end_line": null,
+          "start_column": 102
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-a239ea55e1b34ef9810b696578cafe10",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/altium-board-viewer/scripts/setup.sh",
+        "start_line": 50,
+        "end_line": null,
+        "start_column": 64
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "for b in google-chrome google-chrome-stable chromium chromium-browser; do command -v $b >/dev/null && { CHROME=$b; break; }; done\n[ -z \"$CHROME\" ] && [ -x \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" ] && CHROME=\"Google Chrome.app\"\nif [ -n \"$CHROME\" ]; then ok \"browser for PDF: $CHROME\"\nelse miss \"Chrome/Chromium (PDF step only). Ask the user, then: sudo snap install chromium  |  sudo apt install chromium  |  brew install --cask google-chrome\"; fi\n\nstep \"altium_monkey (Python 3.12 venv)\"\nif \"$WORK/venv-altium/bin/python\" -c \"import altium_monkey\" 2>/dev/null; then ok \"venv-altium\"",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": "skills/altium-board-viewer/scripts/setup.sh",
+          "start_line": 50,
+          "end_line": null,
+          "start_column": 64
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-8146d0cfe2d24418b532e8697e66b620",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/altium-board-viewer/scripts/setup.sh",
+        "start_line": 50,
+        "end_line": null,
+        "start_column": 95
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "for b in google-chrome google-chrome-stable chromium chromium-browser; do command -v $b >/dev/null && { CHROME=$b; break; }; done\n[ -z \"$CHROME\" ] && [ -x \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" ] && CHROME=\"Google Chrome.app\"\nif [ -n \"$CHROME\" ]; then ok \"browser for PDF: $CHROME\"\nelse miss \"Chrome/Chromium (PDF step only). Ask the user, then: sudo snap install chromium  |  sudo apt install chromium  |  brew install --cask google-chrome\"; fi\n\nstep \"altium_monkey (Python 3.12 venv)\"\nif \"$WORK/venv-altium/bin/python\" -c \"import altium_monkey\" 2>/dev/null; then ok \"venv-altium\"",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": "skills/altium-board-viewer/scripts/setup.sh",
+          "start_line": 50,
+          "end_line": null,
+          "start_column": 95
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-fb494eb4001e4c789abf7223b799d9eb",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/web3d-realism-performance/references/performance.md",
+        "start_line": 56,
+        "end_line": null,
+        "start_column": 1
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "is logged into the machine's desktop after a reboot (you are on SSH), so the device ACL is not granted to you. Symptoms:\na scene that worked yesterday never reaches \"ready\" (all shaders compile on the CPU: 10+ minutes), one core pinned in the\nGPU process, and Chrome's SwiftShader fallback refusing to create a context. Fix: log in on the desktop, or the owner runs\n`sudo setfacl -m u:$USER:rw /dev/dri/renderD128 /dev/dri/card0`. Never benchmark or record on the fallback.\n\n**Benchmark against fixed camera poses, not animated paths.** An intro flight or ride path that changes between builds\nmakes the A/B compare different images. Switch dynamic resolution off for the run (a fixed pixel-ratio parameter), or it",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": "skills/web3d-realism-performance/references/performance.md",
+          "start_line": 56,
+          "end_line": null,
+          "start_column": 1
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-5a547de9cb3045e4a6140bb941a430c4",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/web3d-realism-performance/references/recording-clips.md",
+        "start_line": 37,
+        "end_line": null,
+        "start_column": 1
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "heavy scene does not finish loading in 10+ minutes; Chrome's SwiftShader may refuse to create a context at all. On\nLinux the usual cause is that nobody is logged into the machine's desktop (it sits at the login screen after a reboot,\nyou are on SSH), so the ACL on `/dev/dri/renderD128` is not granted. Fix: log in on the desktop, or have the owner run\n`sudo setfacl -m u:$USER:rw /dev/dri/renderD128 /dev/dri/card0` (gone at next reboot). Do not apply it yourself\nunasked.\n\n## 3. Workflow",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": "skills/web3d-realism-performance/references/recording-clips.md",
+          "start_line": 37,
+          "end_line": null,
+          "start_column": 1
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-72bba693c0e9465abd358fe19a5603c2",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/web3d-realism-performance/scripts/preflight/gpu-check.mjs",
+        "start_line": 9,
+        "end_line": null,
+        "start_column": 5
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "// terrain shader), frame times mean nothing, and Chrome's own SwiftShader fallback may refuse to create a context.\n// Typical Linux cause: no desktop session for your user (machine sitting at the login screen after a reboot, you are\n// on SSH), so the ACL on /dev/dri/renderD128 is not granted to you. Fixes: log in on the machine's desktop, or\n//   sudo setfacl -m u:$USER:rw /dev/dri/renderD128 /dev/dri/card0      (until next reboot)\n// Do not run the sudo yourself without being asked; hand the one-liner to the person who owns the machine.\nimport puppeteer from 'puppeteer-core';\nimport fs from 'node:fs';",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": "skills/web3d-realism-performance/scripts/preflight/gpu-check.mjs",
+          "start_line": 9,
+          "end_line": null,
+          "start_column": 5
+        }
+      ],
+      "surface": "comments"
+    },
+    {
+      "id": "PE2",
+      "finding_id": "finding-545d822a75364bd5ab21ca92d4b92d96",
+      "category": "Privilege Escalation",
+      "pattern": "Sudo/Root Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/web3d-realism-performance/scripts/preflight/gpu-check.mjs",
+        "start_line": 10,
+        "end_line": null,
+        "start_column": 18
+      },
+      "finding": "sudo ",
+      "explanation": "Commands invoke sudo or root privileges. Verify this elevated access is necessary and justified.",
+      "remediation": "Avoid sudo/root unless strictly required. Prefer least-privilege patterns. If elevation is needed, document the justification and scope.",
+      "code_snippet": "// Typical Linux cause: no desktop session for your user (machine sitting at the login screen after a reboot, you are\n// on SSH), so the ACL on /dev/dri/renderD128 is not granted to you. Fixes: log in on the machine's desktop, or\n//   sudo setfacl -m u:$USER:rw /dev/dri/renderD128 /dev/dri/card0      (until next reboot)\n// Do not run the sudo yourself without being asked; hand the one-liner to the person who owns the machine.\nimport puppeteer from 'puppeteer-core';\nimport fs from 'node:fs';\ntry { fs.closeSync(fs.openSync('/dev/dri/renderD128', 'r+')); console.log('/dev/dri/renderD128: access ok'); }",
+      "intent": null,
+      "tags": [
+        "Privilege Escalation"
+      ],
+      "evidence": {},
+      "match_fingerprint": "16746f7044f347c6322d4c5b879b3fb06b2f205cbf1c9a209b43d52b34b3afd7",
+      "occurrences": [
+        {
+          "file": "skills/web3d-realism-performance/scripts/preflight/gpu-check.mjs",
+          "start_line": 10,
+          "end_line": null,
+          "start_column": 18
+        }
+      ],
+      "surface": "comments"
+    },
+    {
+      "id": "E1",
+      "finding_id": "finding-d2b6074e11eb490d954c0b2bfb6f3ca6",
+      "category": "Data Exfiltration",
+      "pattern": "External Transmission",
+      "severity": "MEDIUM",
+      "confidence": 0.6,
+      "location": {
+        "file": "skills/canva-poster-rebuild/references/canva-edit-gotchas.md",
+        "start_line": 45,
+        "end_line": null,
+        "start_column": 62
+      },
+      "finding": "curl -X POST -H \"Content-Type: application/octet-stream\" --data-binary ",
+      "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended.",
+      "remediation": "Verify the destination URL is trusted and necessary. Remove or replace with documented APIs. Ensure no secrets, tokens, or PII are transmitted.",
+      "code_snippet": "- After committing, element ids persist, so a later transaction can reference them.\n\n## Uploads\n- `create-upload-url` returns a single-use URL. Send it with `curl -X POST -H \"Content-Type: application/octet-stream\" --data-binary @file URL`. The response is `{\"mediaId\":\"...\"}`.",
+      "intent": null,
+      "tags": [
+        "Data Exfiltration"
+      ],
+      "evidence": {},
+      "match_fingerprint": "825e6d91a1bd5e8c52e9e0c51902ed33171841d821c937da45e74f281c9af91d",
+      "occurrences": [
+        {
+          "file": "skills/canva-poster-rebuild/references/canva-edit-gotchas.md",
+          "start_line": 45,
+          "end_line": null,
+          "start_column": 62
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RA2",
+      "finding_id": "finding-abfc6af6b6804b08a73b3e3f5ce89580",
+      "category": "Rogue Agent",
+      "pattern": "Session Persistence",
+      "severity": "MEDIUM",
+      "confidence": 0.65,
+      "location": {
+        "file": "skills/canva-poster-rebuild/scripts/firefox-control-launcher.sh",
+        "start_line": 33,
+        "end_line": null,
+        "start_column": 0
+      },
+      "finding": "nohup ",
+      "explanation": "Skill establishes unauthorized persistence across sessions via cron jobs, startup scripts, or state files. Session persistence allows an attacker to maintain access beyond the current interaction.",
+      "remediation": "Remove any persistence mechanisms (cron jobs, startup scripts, state files). Skills should not maintain state across sessions without explicit user consent.",
+      "code_snippet": "  fi\ndone\n\nnohup firefox --new-instance --marionette --remote-debugging-port --profile \"$PROFILE_DIR\" >/dev/null 2>&1 &\n\nfor _ in $(seq 1 30); do\n  sleep 1",
+      "intent": null,
+      "tags": [
+        "Rogue Agent"
+      ],
+      "evidence": {},
+      "match_fingerprint": "a3b2c30e52b72d9ed99fed84c020ce072453b04697f4f184c9268de970914edb",
+      "occurrences": [
+        {
+          "file": "skills/canva-poster-rebuild/scripts/firefox-control-launcher.sh",
+          "start_line": 33,
+          "end_line": null,
+          "start_column": 0
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "RA2",
+      "finding_id": "finding-b8f26b5f1ed54d09aece3c55b13713f3",
+      "category": "Rogue Agent",
+      "pattern": "Session Persistence",
+      "severity": "MEDIUM",
+      "confidence": 0.65,
+      "location": {
+        "file": "skills/web3d-realism-performance/references/recording-clips.md",
+        "start_line": 48,
+        "end_line": null,
+        "start_column": 14
+      },
+      "finding": "nohup ",
+      "explanation": "Skill establishes unauthorized persistence across sessions via cron jobs, startup scripts, or state files. Session persistence allows an attacker to maintain access beyond the current interaction.",
+      "remediation": "Remove any persistence mechanisms (cron jobs, startup scripts, state files). Skills should not maintain state across sessions without explicit user consent.",
+      "code_snippet": "   but saves only PNGs at those times (a full dry run of 24 s is about a minute). Tile them into a contact sheet with\n   PIL and *look*; fix targets, timings, and anything in the way. Expect 3-5 rounds.\n3. **Final render:** `--dsf 2` (3 when punching in 2\u00d7 or more), `--out frames`. About 4-7 minutes for 24 s. Run it\n   detached (`nohup \u2026 &`) and wait on the log/output file; never poll with `sleep` chains.\n4. `post.py frames small` downscales every frame to 1920\u00d71080 with Lanczos (crops come out at different sizes).\n5. `encode.sh small out.mp4 [soundtrack.m4a]`. Verify with `ffprobe`, then make a contact sheet *from the encoded file*\n   (`ffmpeg -i out.mp4 -vf \"fps=1/2,scale=480:270,tile=4x4\" -frames:v 1 sheet.png`) and look at it again.",
+      "intent": null,
+      "tags": [
+        "Rogue Agent"
+      ],
+      "evidence": {},
+      "match_fingerprint": "a3b2c30e52b72d9ed99fed84c020ce072453b04697f4f184c9268de970914edb",
+      "occurrences": [
+        {
+          "file": "skills/web3d-realism-performance/references/recording-clips.md",
+          "start_line": 48,
+          "end_line": null,
+          "start_column": 14
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "E1",
+      "finding_id": "finding-53527f5fd8d6413f8f80ce5f5d21412f",
+      "category": "Data Exfiltration",
+      "pattern": "External Transmission",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/canva-poster-rebuild/scripts/upload_to_canva.sh",
+        "start_line": 7,
+        "end_line": null,
+        "start_column": 0
+      },
+      "finding": "curl -sS -X POST -H \"Content-Type: application/octet-stream\" --data-binary ",
+      "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended.",
+      "remediation": "Verify the destination URL is trusted and necessary. Remove or replace with documented APIs. Ensure no secrets, tokens, or PII are transmitted.",
+      "code_snippet": "# Prints the JSON response, e.g. {\"mediaId\":\"MAH...\"}; use mediaId as asset_id in edit-design.\nset -euo pipefail\n[ $# -eq 2 ] || { echo \"usage: $0 <file> <upload_url>\" >&2; exit 2; }\ncurl -sS -X POST -H \"Content-Type: application/octet-stream\" --data-binary @\"$1\" \"$2\"\necho",
+      "intent": null,
+      "tags": [
+        "Data Exfiltration"
+      ],
+      "evidence": {},
+      "match_fingerprint": "32e75db74b9f6a9f78e01c5304f64ec53eadc85d376829c5870dbd2dbefd9f25",
+      "occurrences": [
+        {
+          "file": "skills/canva-poster-rebuild/scripts/upload_to_canva.sh",
+          "start_line": 7,
+          "end_line": null,
+          "start_column": 0
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-ff26ec60982f4bd99a0c0bce365840df",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/web-ui-motion/assets/smoothness.mjs",
+        "start_line": 2,
+        "end_line": null
+      },
+      "finding": "npx playwright",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5d1e71786bcce07e288b1b7488d594b4d051d0f6efefb2c50641987706a012da",
+      "occurrences": [
+        {
+          "file": "skills/web-ui-motion/assets/smoothness.mjs",
+          "start_line": 2,
+          "end_line": null
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-d0fa793984a44c949bc55ffc754efa90",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx esbuild'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/web-ui-motion/references/morphing-menu.md",
+        "start_line": 25,
+        "end_line": null
+      },
+      "finding": "npx esbuild",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "6c560fbf98e97d381ca133ee257a0ad1367aa1028617c77cc6af231676ed2bc4",
+      "occurrences": [
+        {
+          "file": "skills/web-ui-motion/references/morphing-menu.md",
+          "start_line": 25,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "EA2",
+      "finding_id": "finding-76a2daacf22b43d6ad177bff7dfd828a",
+      "category": "Excessive Agency",
+      "pattern": "Autonomous Decision Making",
+      "severity": "MEDIUM",
+      "confidence": 0.75,
+      "location": {
+        "file": "skills/web-ui-motion/references/testing-motion.md",
+        "start_line": 3,
+        "end_line": null,
+        "start_column": 41
+      },
+      "finding": "without checking",
+      "explanation": "Skill enables autonomous high-impact decisions without human-in-the-loop verification. Critical operations (destructive commands, financial transactions, data deletion) should require explicit user confirmation.",
+      "remediation": "Add human-in-the-loop confirmation for destructive, irreversible, or high-impact operations. Never auto-execute commands that modify files, send data, or alter system state.",
+      "code_snippet": "# Testing motion and layout in a real browser: traps that pass silently\n\nEach item below once let a test go green without checking anything, or made a correct change fail at random. They\ncome from a Selenium + headless Chrome suite of about 170 browser tests for a dashboard with a lot of motion. They\napply to Playwright as well.\n",
+      "intent": null,
+      "tags": [
+        "Excessive Agency"
+      ],
+      "evidence": {},
+      "match_fingerprint": "9341b6f34d6af9081a0d6673f4217b7307d273da9f43357efd9029e15c5da76c",
+      "occurrences": [
+        {
+          "file": "skills/web-ui-motion/references/testing-motion.md",
+          "start_line": 3,
+          "end_line": null,
+          "start_column": 41
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "AE4",
+      "finding_id": "finding-68404eb5cb494749818f7f2ce6ce3c76",
+      "category": "analysis-evasion",
+      "pattern": null,
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "skills/web-ui-surfaces/references/depth-and-color.md",
+        "start_line": 1,
+        "end_line": null
+      },
+      "finding": null,
+      "explanation": "Suspicious Unicode normalization or mixed-script content",
+      "remediation": "Review the flagged content for security risks. Ensure no credentials, secrets, or sensitive data are exposed.",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "artifact-integrity"
+      ],
+      "evidence": {},
+      "match_fingerprint": null,
+      "occurrences": [
+        {
+          "file": "skills/web-ui-surfaces/references/depth-and-color.md",
+          "start_line": 1,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "TT2",
+      "finding_id": "finding-ec30722428794425898f6b722a9b591f",
+      "category": "Data Flow",
+      "pattern": "Tainted flow: 'name' from open (line 121, file read) \u2192 open (file write)",
+      "severity": "MEDIUM",
+      "confidence": 0.65,
+      "location": {
+        "file": "skills/web3d-realism-performance/scripts/lightmap-reference/publish.py",
+        "start_line": 115,
+        "end_line": 115,
+        "start_column": 4,
+        "end_column": 39
+      },
+      "finding": "open(os.path.join(out, name), 'wb')",
+      "explanation": "Data from a source is assigned to a variable that is later passed to a sink, creating a variable-mediated taint flow.",
+      "remediation": "Validate tainted variables before passing them to sinks. Use allowlists, type checks, or sanitization functions on data from external sources.",
+      "code_snippet": "                j = i\n                while j < w and j - i < 128 and not (j + 2 < w and data[j] == data[j + 1] == data[j + 2]): j += 1\n                buf += bytes([j - i]) + bytes(data[i:j]); i = j\n    open(os.path.join(out, name), 'wb').write(buf)\nprobe = None\nif os.path.exists(os.path.join(work, 'probe-natural.npy')):\n    pn, pl = np.load(os.path.join(work, 'probe-natural.npy')), np.load(os.path.join(work, 'probe-lamps.npy'))",
+      "intent": null,
+      "tags": [
+        "Data Flow"
+      ],
+      "evidence": {},
+      "match_fingerprint": "d78a59330293171d52803170885740fe51d38faf0981c28a0a19a4d1d96e2e05",
+      "occurrences": [
+        {
+          "file": "skills/web3d-realism-performance/scripts/lightmap-reference/publish.py",
+          "start_line": 115,
+          "end_line": 115,
+          "start_column": 4,
+          "end_column": 39
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "SC2",
+      "finding_id": "finding-7d812e16662e49848adce06d94c32e09",
+      "category": "Supply Chain",
+      "pattern": "External Script Fetching",
+      "severity": "LOW",
+      "confidence": 0.15,
+      "location": {
+        "file": "skills/altium-board-viewer/scripts/setup.sh",
+        "start_line": 42,
+        "end_line": null,
+        "start_column": 2
+      },
+      "finding": "curl -LsSf https://astral.sh/uv/install.sh | sh",
+      "explanation": "Remote code is downloaded and executed. This bypasses code review and could introduce malicious code.",
+      "remediation": "Avoid downloading and executing remote scripts. Use trusted packages from PyPI/npm. If remote fetch is required, verify checksums and use HTTPS.",
+      "code_snippet": "elif [ $CHECK = 1 ]; then miss \"uv\"\nelse\n  echo \"  installing uv (user-local, no sudo)\u2026\"\n  curl -LsSf https://astral.sh/uv/install.sh | sh >/dev/null\n  export PATH=\"$HOME/.local/bin:$PATH\"; ok \"uv $(uv --version | cut -d' ' -f2)\"\nfi\n",
+      "intent": null,
+      "tags": [
+        "Supply Chain"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5fd8b8523ba79a27734ebf6d819dd3afafc6b9f34042d0028fa9671115b66391",
+      "occurrences": [
+        {
+          "file": "skills/altium-board-viewer/scripts/setup.sh",
+          "start_line": 42,
+          "end_line": null,
+          "start_column": 2
+        }
+      ],
+      "surface": "code"
+    }
+  ],
+  "suppressed_count": 0,
+  "suppressed": [],
+  "metadata": {
+    "has_executable_scripts": true,
+    "skillspector_version": "2.14.0",
+    "llm_requested": false,
+    "llm_available": false,
+    "meta_analysis_applied": false,
+    "inference_usage": [],
+    "llm_provenance": {
+      "schema_version": 1,
+      "provider": {
+        "configured_adapter": "unknown",
+        "resolved_adapter": "unknown",
+        "effective_adapter": "not_applicable",
+        "effective_adapters": [],
+        "service": "unknown",
+        "routing": {
+          "deployment_override": null,
+          "deployment_source": "unknown",
+          "api_version": null,
+          "api_version_source": "unknown"
+        }
+      },
+      "analyzers": [
+        {
+          "analyzer_id": "mcp_tool_poisoning",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_developer_intent",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_quality_policy",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_security_discovery",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "meta_analyzer",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        }
+      ],
+      "sampling": {
+        "temperature": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "seed": {
+          "requested": null,
+          "source": "unset",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "reasoning_effort": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        }
+      },
+      "determinism": {
+        "classification": "not_applicable",
+        "control_status": "not_applied",
+        "provider_guarantee": false,
+        "reason": "LLM analysis was not executed for this scan."
+      }
+    },
+    "filtering_mode": "heuristic"
+  },
+  "execution_successful": true,
+  "analysis_completeness": {
+    "total_components": 108,
+    "scanned_components": 99,
+    "coverage_percent": 91.7,
+    "is_complete": false,
+    "status": "partial",
+    "execution_successful": true,
+    "fully_inspected_files": 99,
+    "partially_inspected_files": 9,
+    "entirely_uninspected_files": 0,
+    "ledger_exceptions": [
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: expansion boundary; location: reported source range; unchecked scope: expression. Relevant parser input not fully checked.",
+        "path": "skills/altium-board-viewer/assets/viewer3d_template.html",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "expansion_boundary",
+          "source_start_offset": 9462,
+          "source_end_offset": 17444,
+          "start_line": 138,
+          "end_line": 249,
+          "unchecked_scope": "expression",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "path": "skills/altium-board-viewer/assets/viewer_template.html",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "runtime_command_identity",
+          "source_start_offset": 25931,
+          "source_end_offset": 26060,
+          "start_line": 354,
+          "end_line": 354,
+          "unchecked_scope": "command_word",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "skills/web-ui-motion/assets/layout.spec.example.ts",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 1164,
+          "source_end_offset": 2734,
+          "start_line": 23,
+          "end_line": 40,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "skills/web-ui-motion/assets/morphing-menu/morph-menu.bundle.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 89,
+          "source_end_offset": 14730,
+          "start_line": 1,
+          "end_line": 1,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "skills/web-ui-motion/assets/motion-helpers.tsx",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 1039,
+          "source_end_offset": 4407,
+          "start_line": 16,
+          "end_line": 73,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "skills/web-ui-motion/assets/smoothness.mjs",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 2325,
+          "source_end_offset": 3581,
+          "start_line": 30,
+          "end_line": 55,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "skills/web3d-realism-performance/scripts/perf/bench.mjs",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 1258,
+          "source_end_offset": 5879,
+          "start_line": 13,
+          "end_line": 61,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "skills/web3d-realism-performance/scripts/record/record.mjs",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 3709,
+          "source_end_offset": 16325,
+          "start_line": 47,
+          "end_line": 240,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "skills/worldlabs-atlas-splat/scripts/render_views.mjs",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 1069,
+          "source_end_offset": 1685,
+          "start_line": 11,
+          "end_line": 18,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      }
+    ],
+    "scope_exclusions": [
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/HEAD",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/description",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/applypatch-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/commit-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/fsmonitor-watchman.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/post-update.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-applypatch.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-commit.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-merge-commit.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-push.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-rebase.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-receive.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/prepare-commit-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/push-to-checkout.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/sendemail-validate.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/update.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/index",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/info/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/logs/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/objects/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/packed-refs",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/refs/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/shallow",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "skills/worldlabs-atlas-splat/assets/pilot_unphotographed_angles_before_after.jpg",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "skills/worldlabs-atlas-splat/assets/pilot_zoomed_photo_before_after.jpg",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      }
+    ],
+    "analyzer_statuses": [
+      {
+        "analyzer_id": "artifact_integrity",
+        "status": "completed",
+        "planned_work": 110,
+        "completed": 110,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "behavioral_ast",
+        "status": "completed",
+        "planned_work": 21,
+        "completed": 21,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "behavioral_taint_tracking",
+        "status": "completed",
+        "planned_work": 21,
+        "completed": 21,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "bundled_execution_surface",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "mcp_least_privilege",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "manifest_absent",
+        "message": "No compatible manifest was present for this analyzer."
+      },
+      {
+        "analyzer_id": "mcp_rug_pull",
+        "status": "completed",
+        "planned_work": 110,
+        "completed": 110,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "mcp_tool_poisoning",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "manifest_absent",
+        "message": "No compatible manifest was present for this analyzer."
+      },
+      {
+        "analyzer_id": "meta_analyzer",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_developer_intent",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_quality_policy",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_security_discovery",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "static_patterns_agent_snooping",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_anti_refusal",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_data_exfiltration",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_deserialization",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_excessive_agency",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_harmful_content",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_memory_poisoning",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_output_handling",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_privilege_escalation",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_prompt_injection",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_rogue_agent",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_ssrf",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_supply_chain",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_system_prompt_leakage",
+        "status": "completed",
+        "planned_work": 108,
+        "completed": 108,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_tool_misuse",
+        "status": "degraded",
+        "planned_work": 108,
+        "completed": 99,
+        "partial": 9,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_yara",
+        "status": "completed",
+        "planned_work": 110,
+        "completed": 110,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      }
+    ],
+    "references": [],
+    "limitations": [
+      "Analyzer static_patterns_tool_misuse status: degraded."
+    ],
+    "findings_before_filtering": 28,
+    "findings_after_filtering": 28,
+    "dependency_inspection": {
+      "enabled": false,
+      "status": "not_requested",
+      "mode": "static_local",
+      "locked_entries": 0,
+      "inspected_artifacts": 0,
+      "artifacts": []
+    }
+  }
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "repo": "MrPawelCz/planwalk",
+    "stars": 4,
+    "pushed": "2026-12-07",
+    "sizeMB": 7.3,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Turn a floor plan into a 3D flat you can walk through: JSON plan format, validator, one-file viewer, GLB export, agent skill."
+  },
+  {
+    "repo": "joris-db/ha-3d-floorplan",
+    "stars": 28,
+    "pushed": "2026-10-16",
+    "sizeMB": 0.0,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Claude Code skill: interactive 3D floor plan of your home with live Home Assistant lights (three.js)"
+  },
+  {
+    "repo": "Nyxera0x/blueprint",
+    "stars": 594,
+    "pushed": "2026-11-24",
+    "sizeMB": 23.4,
+    "branch": "main",
+    "license": "MIT",
+    "description": "A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every part in Blender as code."
+  },
+  {
+    "repo": "Moh4696/open-3d-skills",
+    "stars": 938,
+    "pushed": "2026-11-30",
+    "sizeMB": 3.2,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude Code, Codex, Cursor, Gemini CLI."
+  },
+  {
+    "repo": "CloudAI-X/threejs-skills",
+    "stars": 5833,
+    "pushed": "2026-12-23",
+    "sizeMB": 0.2,
+    "branch": "main",
+    "license": "MIT",
+    "description": null
+  },
+  {
+    "repo": "FreekHeijting/Three.js-Claude-Skill-Package",
+    "stars": 59,
+    "pushed": "2026-07-08",
+    "sizeMB": 0.5,
+    "branch": "master",
+    "license": "MIT",
+    "description": "24 deterministic skills for Three.js 3D web development with Claude Code. Covers WebGL, WebGPU, React Three Fiber, Drei, physics, IFC, and more."
+  },
+  {
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "stars": 19154,
+    "pushed": "2026-12-27",
+    "sizeMB": 20.8,
+    "branch": "main",
+    "license": "Apache-2.0",
+    "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests."
+  },
+  {
+    "repo": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+    "stars": 1224,
+    "pushed": "2026-12-04",
+    "sizeMB": 176.7,
+    "branch": "main",
+    "license": "MIT",
+    "description": "A three.js agent skills for producing awesome graphics for scenes and games"
+  },
+  {
+    "repo": "saad-git-007/claude-skills",
+    "stars": 1,
+    "pushed": "2026-12-08",
+    "sizeMB": 2.3,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Claude Agent Skills: photorealistic, fast browser 3D (three.js, Cycles lightmaps) and a web UI motion and layout system"
+  },
+  {
+    "repo": "gabremoku/immersive-3d-web",
+    "stars": 4,
+    "pushed": "2026-10-31",
+    "sizeMB": 0.2,
+    "branch": "master",
+    "license": "MIT",
+    "description": "Claude Code skill for building 3D hero scenes (Three.js/R3F/drei/GSAP) — plus two example mock-ups that show its form/motion decisions changing with the site's subject"
+  },
+  {
+    "repo": "arjun988/blender-skills",
+    "stars": 10209,
+    "pushed": "2026-12-28",
+    "sizeMB": 0.7,
+    "branch": "main",
+    "license": "MIT",
+    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
+  },
+  {
+    "repo": "bernierllc/claude-skills",
+    "stars": 5,
+    "pushed": "2026-12-29",
+    "sizeMB": 11.2,
+    "branch": "main",
+    "license": "Apache-2.0",
+    "description": "Public repository for Claude Skills"
+  },
+  {
+    "repo": "mnm500/roomsense",
+    "stars": 0,
+    "pushed": "2026-08-27",
+    "sizeMB": 0.1,
+    "branch": "main",
+    "license": "MIT",
+    "description": "A Claude Code skill that teaches you interior design while designing a room you actually live in. Socratic diagnosis, real clearance numbers, three directions instead of one, and photorealistic renders of your own room."
+  },
+  {
+    "repo": "Rumeasiyan/roomsmith",
+    "stars": 58,
+    "pushed": "2026-08-27",
+    "sizeMB": 0.9,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Open-source AI interior design agent. Turn room photos into scaled floor plans, wall elevations, photoreal renders and a design report where every change is justified. Runs as a team of agents in Claude Code."
+  },
+  {
+    "repo": "AlpacaLabsLLC/skills-for-architects",
+    "stars": 520,
+    "pushed": "2026-12-26",
+    "sizeMB": 3.8,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity."
+  },
+  {
+    "repo": "meshy-dev/ThreeRT",
+    "stars": 1093,
+    "pushed": "2026-12-29",
+    "sizeMB": 169.1,
+    "branch": "main",
+    "license": "MIT",
+    "description": "The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tracing GPUs."
+  },
+  {
+    "repo": "codepawl/creator-generalist",
+    "stars": 466,
+    "pushed": "2026-12-26",
+    "sizeMB": 8.1,
+    "branch": "main",
+    "license": "MIT",
+    "description": "AI agent skills to be professional at 2D and 3D"
+  },
+  {
+    "repo": "davila7/claude-code-templates",
+    "stars": 35304,
+    "pushed": "2026-12-29",
+    "sizeMB": 363.7,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods"
+  },
+  {
+    "repo": "freshtechbro/claudedesignskills",
+    "stars": 1604,
+    "pushed": "2025-11-20",
+    "sizeMB": 2.3,
+    "branch": "main",
+    "license": "MIT",
+    "description": "A comprehensive collection of Claude Code skills for modern web development, specializing in 3D graphics, animation, and interactive web experiences."
+  },
+  {
+    "repo": "mrgoonie/claudekit-skills",
+    "stars": 2264,
+    "pushed": "2026-04-03",
+    "sizeMB": 4.2,
+    "branch": "main",
+    "license": null,
+    "description": "All powerful skills of ClaudeKit.cc!"
+  },
+  {
+    "repo": "0xDarkMatter/claude-mods",
+    "stars": 91,
+    "pushed": "2026-12-22",
+    "sizeMB": 12.1,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Expert skills, agents, commands, rules, hooks & output styles for Claude Code — session continuity + modern CLI tooling for real-world dev workflows"
+  },
+  {
+    "repo": "curiositech/some_claude_skills",
+    "stars": 305,
+    "pushed": "2026-12-14",
+    "sizeMB": 567.6,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Claude skills that make my life easier."
+  },
+  {
+    "repo": "nicksonthc/ghibli-threejs",
+    "stars": 10,
+    "pushed": "2026-12-06",
+    "sizeMB": 129.6,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Agent skills for building a hand-painted, Ghibli-style 3D world in three.js / WebGL — water, toon foliage, sky, night, weather, creatures, interaction, tours, Blender → GLB pipeline"
+  },
+  {
+    "repo": "skinnye/3d-web-pack",
+    "stars": 13,
+    "pushed": "2026-06-14",
+    "sizeMB": 0.0,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Claude Code pack for building award-style 3D/WebGL websites — 6 agents + 4 skills (Three.js, R3F, WebGPU, GSAP) + live demo."
+  },
+  {
+    "repo": "tsogjavklann/awwwards-3d",
+    "stars": 50,
+    "pushed": "2026-05-08",
+    "sizeMB": 5.8,
+    "branch": "main",
+    "license": "MIT",
+    "description": "Awwwards-style scroll-driven 3D website skill for Claude Code (Three.js r170 + GSAP + Lenis)"
+  },
+  {
+    "repo": "openai/plugins",
+    "stars": -1,
+    "pushed": "ERR",
+    "sizeMB": 0,
+    "branch": "",
+    "license": "",
+    "description": "Response status code does not indicate success: 403 (rate limit exceeded)."
+  },
+  {
+    "repo": "samhvw8/dot-claude",
+    "stars": -1,
+    "pushed": "ERR",
+    "sizeMB": 0,
+    "branch": "",
+    "license": "",
+    "description": "Response status code does not indicate success: 403 (rate limit exceeded)."
+  },
+  {
+    "repo": "daymade/claude-code-skills",
+    "stars": -1,
+    "pushed": "ERR",
+    "sizeMB": 0,
+    "branch": "",
+    "license": "",
+    "description": "Response status code does not indicate success: 403 (rate limit exceeded)."
+  }
+]

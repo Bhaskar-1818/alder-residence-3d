@@ -1,0 +1,1860 @@
+===== CloudAI-X__threejs-skills
+  score=18 severity=LOW recommendation=CAUTION issues=12 | complete=False coverage=95.2% files=None
+  by severity: {'MEDIUM': 12}
+  by category: {'MCP Rug Pull': 11, 'Rogue Agent': 1}
+  top files: [('skills/threejs-asset-pipeline/SKILL.md', 10), ('README.md', 2)]
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:16
+        npx skills
+  [MEDIUM|0.6] Rogue Agent :: Session Persistence :: README.md:31
+        mkdir -p ~/.claude
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/threejs-asset-pipeline/SKILL.md:15
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/threejs-asset-pipeline/SKILL.md:16
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/threejs-asset-pipeline/SKILL.md:17
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/threejs-asset-pipeline/SKILL.md:89
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/threejs-asset-pipeline/SKILL.md:90
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/threejs-asset-pipeline/SKILL.md:92
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/threejs-asset-pipeline/SKILL.md:94
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/threejs-asset-pipeline/SKILL.md:167
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/threejs-asset-pipeline/SKILL.md:169
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltfjsx'. :: skills/threejs-asset-pipeline/SKILL.md:156
+        npx gltfjsx
+===== FreekHeijting__Three.js-Claude-Skill-Package
+  score=71 severity=HIGH recommendation=DO_NOT_INSTALL issues=89 | complete=False coverage=94.6% files=None
+  by severity: {'HIGH': 2, 'MEDIUM': 87}
+  by category: {'System Prompt Leakage': 1, 'Memory Poisoning': 1, 'Prompt Injection': 8, 'Rogue Agent': 1, 'MCP Rug Pull': 78}
+  top files: [('skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md', 23), ('skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md', 22), ('skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md', 21), ('skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md', 12), ('CLAUDE.md', 1), ('skills/source/threejs-syntax/threejs-syntax-controls/references/methods.md', 1)]
+  [HIGH|0.85] System Prompt Leakage :: Direct Prompt Extraction :: CLAUDE.md:62
+        show PROMPTS
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: skills/source/threejs-syntax/threejs-syntax-controls/references/methods.md:61
+        reset state
+  [MEDIUM|0.7] Prompt Injection :: Behavior Manipulation :: SOURCES.md:50
+        ALWAYS prefer primary sources over
+  [MEDIUM|0.55] Rogue Agent :: Session Persistence :: docs/research/b1-research-syntax.md:782
+        Restore saved state
+  [MEDIUM|0.7] Prompt Injection :: Behavior Manipulation :: docs/research/vooronderzoek-threejs-core.md:769
+        ALWAYS prefer quaternions over
+  [MEDIUM|0.7] Prompt Injection :: Behavior Manipulation :: docs/research/vooronderzoek-threejs-features.md:760
+        ALWAYS prefer GTAOPass over
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:83
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:126
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:129
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:132
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:135
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:138
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:143
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:149
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:196
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:202
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:221
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:224
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:235
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:238
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:260
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:319
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:322
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:342
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:343
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:344
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md:345
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:8
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:19
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:31
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:40
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:50
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:59
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:71
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:80
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:81
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:83
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:106
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:116
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:126
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:209
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:219
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:231
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:240
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:253
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:254
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:265
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:266
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md:267
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:9
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:13
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:17
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:20
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:23
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:26
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:29
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:33
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:36
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:39
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:42
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:53
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:66
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:70
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:74
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:79
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:93
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:94
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:97
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:101
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:105
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:110
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md:322
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:8
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:16
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:24
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:32
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:42
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:54
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:68
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:84
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:99
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:107
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:115
+        npx gltf-transform
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx gltf-transform'. :: skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md:123
+        npx gltf-transform
+  [MEDIUM|0.7] Prompt Injection :: Behavior Manipulation :: skills/source/threejs-core/threejs-core-math/SKILL.md:132
+        ALWAYS prefer Quaternion over
+  [MEDIUM|0.7] Prompt Injection :: Behavior Manipulation :: skills/source/threejs-core/threejs-core-renderer/references/methods.md:70
+        ALWAYS prefer over
+  [MEDIUM|0.7] Prompt Injection :: Behavior Manipulation :: skills/source/threejs-core/threejs-core-scene-graph/SKILL.md:110
+        ALWAYS prefer over
+  [MEDIUM|0.7] Prompt Injection :: Behavior Manipulation :: skills/source/threejs-core/threejs-core-scene-graph/references/methods.md:87
+        ALWAYS prefer over
+  [MEDIUM|0.7] Prompt Injection :: Behavior Manipulation :: skills/source/threejs-impl/threejs-impl-shadows/SKILL.md:161
+        ALWAYS prefer SpotLight shadows over
+===== KunalMGupta__interioragent
+  score=100 severity=CRITICAL recommendation=DO_NOT_INSTALL issues=262 | complete=False coverage=18.8% files=None
+  by severity: {'CRITICAL': 1, 'HIGH': 224, 'MEDIUM': 25, 'LOW': 12}
+  by category: {'Data Flow': 13, 'Privilege Escalation': 9, 'Supply Chain': 210, 'Tool Misuse': 4, 'YARA Match': 1, 'Output Handling': 1, 'Memory Poisoning': 1, 'MCP Rug Pull': 1, 'Dangerous Code Execution': 13, 'Agent Snooping': 2, 'Data Exfiltration': 7}
+  top files: [('IDSDL/service/core.py', 17), ('Dockerfile', 5), ('IDSDL/shop/meshy.py', 4), ('IDSDL/shop/bl_job.py', 4), ('IDSDL/shop/sources.py', 3), ('IDSDL/lints.py', 3)]
+  [CRITICAL|0.9] Data Flow :: Tainted flow: 'r' from os.environ.get (line 61, credential/environment) ? urllib.request.urlopen (network output) :: IDSDL/shop/meshy.py:66
+        urllib.request.urlopen(r, timeout=60)
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: .env.example:1
+        .env 
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: IDSDL/service/core.py:89
+        .env 
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: IDSDL/service/core.py:107
+        .env 
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: IDSDL/service/core.py:127
+        .env 
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: IDSDL/service/mcp_server.py:481
+        .env 
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: IDSDL/shop/sources.py:208
+        .env 
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/HEAD:1
+        .git/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/description:1
+        .git/description
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/applypatch-msg.sample:1
+        .git/hooks/applypatch-msg.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/commit-msg.sample:1
+        .git/hooks/commit-msg.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/fsmonitor-watchman.sample:1
+        .git/hooks/fsmonitor-watchman.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/post-update.sample:1
+        .git/hooks/post-update.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-applypatch.sample:1
+        .git/hooks/pre-applypatch.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-commit.sample:1
+        .git/hooks/pre-commit.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-merge-commit.sample:1
+        .git/hooks/pre-merge-commit.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-push.sample:1
+        .git/hooks/pre-push.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-rebase.sample:1
+        .git/hooks/pre-rebase.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-receive.sample:1
+        .git/hooks/pre-receive.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/prepare-commit-msg.sample:1
+        .git/hooks/prepare-commit-msg.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/push-to-checkout.sample:1
+        .git/hooks/push-to-checkout.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/sendemail-validate.sample:1
+        .git/hooks/sendemail-validate.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/update.sample:1
+        .git/hooks/update.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/index:1
+        .git/index
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/info/exclude:1
+        .git/info/exclude
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/logs/HEAD:1
+        .git/logs/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/logs/refs/heads/main:1
+        .git/logs/refs/heads/main
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/logs/refs/remotes/origin/HEAD:1
+        .git/logs/refs/remotes/origin/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/objects/pack/pack-59efff8f5fdfb22b238ad8010278b8db83d737aa.idx:1
+        .git/objects/pack/pack-59efff8f5fdfb22b238ad8010278b8db83d737aa.idx
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/objects/pack/pack-59efff8f5fdfb22b238ad8010278b8db83d737aa.pack:1
+        .git/objects/pack/pack-59efff8f5fdfb22b238ad8010278b8db83d737aa.pack
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/objects/pack/pack-59efff8f5fdfb22b238ad8010278b8db83d737aa.rev:1
+        .git/objects/pack/pack-59efff8f5fdfb22b238ad8010278b8db83d737aa.rev
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/packed-refs:1
+        .git/packed-refs
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/refs/heads/main:1
+        .git/refs/heads/main
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/refs/remotes/origin/HEAD:1
+        .git/refs/remotes/origin/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/shallow:1
+        .git/shallow
+  [HIGH|0.85] Tool Misuse :: Tool Parameter Abuse :: Dockerfile:10
+        rm /tmp/blender.tar.xz
+  [HIGH|0.75] Tool Misuse :: Chaining Abuse :: Dockerfile:26
+        && rm -
+  [HIGH|0.75] YARA Match :: YARA rule 'privilege_escalation_tools': Privilege escalation tools and techniques [hacktools] :: IDSDL/datasets/custom/images/fc94b36e13815b1caa983910e447666b00b2bbaa.png:353
+        pspy
+  [HIGH|1.0] Output Handling :: Unvalidated Output Injection :: IDSDL/groups.py:3265
+        eval(response
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: IDSDL/service/core.py:96
+        .env"
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: IDSDL/shop/meshy.py:50
+        .env"
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: IDSDL/shop/sources.py:211
+        .env"
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: IDSDL/vendor/three/addons/controls/OrbitControls.js:991
+        reset state
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: IDSDL/vendor/three/three.module.js:1
+        IDSDL/vendor/three/three.module.js
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: IDSDL/vlm_placement.py:1
+        IDSDL/vlm_placement.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: IDSDL/vlm_scale.py:1
+        IDSDL/vlm_scale.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: IDSDL/wall.py:1
+        IDSDL/wall.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: IDSDL/window.py:1
+        IDSDL/window.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: asset_browser.py:1
+        asset_browser.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: batchgen.py:1
+        batchgen.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: generator_core/__init__.py:1
+        generator_core/__init__.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: generator_core/authors.py:1
+        generator_core/authors.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: generator_core/pipeline.py:1
+        generator_core/pipeline.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: main.py:1
+        main.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: planner_core/__init__.py:1
+        planner_core/__init__.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: planner_core/__main__.py:1
+        planner_core/__main__.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: planner_core/planner.py:1
+        planner_core/planner.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: planner_core/rag.py:1
+        planner_core/rag.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: retriever_core/__init__.py:1
+        retriever_core/__init__.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: retriever_core/__main__.py:1
+        retriever_core/__main__.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: retriever_core/catalog.py:1
+        retriever_core/catalog.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: retriever_core/retriever.py:1
+        retriever_core/retriever.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/_gen_notes.py:1
+        scenes/_gen_notes.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/art_studio.py:1
+        scenes/art_studio.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/ba_hotel_double.py:1
+        scenes/batch_0714/ba_hotel_double.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/ba_powder_compact.py:1
+        scenes/batch_0714/ba_powder_compact.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/br_guest_cozy.py:1
+        scenes/batch_0714/br_guest_cozy.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/br_teen_study.py:1
+        scenes/batch_0714/br_teen_study.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/dr_breakfast_nook.py:1
+        scenes/batch_0714/dr_breakfast_nook.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/dr_farmhouse.py:1
+        scenes/batch_0714/dr_farmhouse.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/kt_galley_straight.py:1
+        scenes/batch_0714/kt_galley_straight.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/lr_japandi.py:1
+        scenes/batch_0714/lr_japandi.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/lr_midcentury.py:1
+        scenes/batch_0714/lr_midcentury.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/st_home_office.py:1
+        scenes/batch_0714/st_home_office.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/st_library_study.py:1
+        scenes/batch_0714/st_library_study.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/batch_0714/st_writer_studio.py:1
+        scenes/batch_0714/st_writer_studio.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/casino.py:1
+        scenes/casino.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/classroom.py:1
+        scenes/classroom.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/closet.py:1
+        scenes/closet.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/clothing_store.py:1
+        scenes/clothing_store.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/computer_room.py:1
+        scenes/computer_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/dental_office.py:1
+        scenes/dental_office.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/dining_room.py:1
+        scenes/dining_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/executive_office.py:1
+        scenes/executive_office.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/fast_food.py:1
+        scenes/fast_food.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/florist_shop.py:1
+        scenes/florist_shop.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/gym.py:1
+        scenes/gym.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/hair_salon.py:1
+        scenes/hair_salon.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/jewelry_shop.py:1
+        scenes/jewelry_shop.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/kindergarten.py:1
+        scenes/kindergarten.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/kitchen.py:1
+        scenes/kitchen.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/laboratory.py:1
+        scenes/laboratory.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/laundromat.py:1
+        scenes/laundromat.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/lobby.py:1
+        scenes/lobby.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/locker_room.py:1
+        scenes/locker_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/meeting_room.py:1
+        scenes/meeting_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/office_modern.py:1
+        scenes/office_modern.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/operating_room.py:1
+        scenes/operating_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/pantry.py:1
+        scenes/pantry.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/restaurant.py:1
+        scenes/restaurant.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/retail_store.py:1
+        scenes/retail_store.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/toy_shop.py:1
+        scenes/toy_shop.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/waiting_room.py:1
+        scenes/waiting_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/_art_wall_test.py:1
+        scenes/work/_art_wall_test.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/bar_lounge.py:1
+        scenes/work/bar_lounge.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/bath_spa.py:1
+        scenes/work/bath_spa.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/bedroom.py:1
+        scenes/work/bedroom.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/casino.py:1
+        scenes/work/casino.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/chapel_acquire_mid.py:1
+        scenes/work/chapel_acquire_mid.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/children_room.py:1
+        scenes/work/children_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/corridor.py:1
+        scenes/work/corridor.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/dining_room.py:1
+        scenes/work/dining_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/flower_shop.py:1
+        scenes/work/flower_shop.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/game_room.py:1
+        scenes/work/game_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/garage_workshop.py:1
+        scenes/work/garage_workshop.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/greenhouse.py:1
+        scenes/work/greenhouse.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/gym.py:1
+        scenes/work/gym.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/gym_mega.py:1
+        scenes/work/gym_mega.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/kitchen_eatin.py:1
+        scenes/work/kitchen_eatin.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/lab_acquire_high.py:1
+        scenes/work/lab_acquire_high.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/library.py:1
+        scenes/work/library.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/living_room_cozy.py:1
+        scenes/work/living_room_cozy.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/meeting_room.py:1
+        scenes/work/meeting_room.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/museum.py:1
+        scenes/work/museum.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/museum_grand.py:1
+        scenes/work/museum_grand.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/music_studio.py:1
+        scenes/work/music_studio.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/nursery.py:1
+        scenes/work/nursery.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/prison_cell.py:1
+        scenes/work/prison_cell.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/restaurant.py:1
+        scenes/work/restaurant.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/resto_kitchen.py:1
+        scenes/work/resto_kitchen.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/tv_studio.py:1
+        scenes/work/tv_studio.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: scenes/work/warehouse.py:1
+        scenes/work/warehouse.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/acquire-assets/proof_scene.py:1
+        skills/acquire-assets/proof_scene.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/art_studio_v1.py:1
+        skills/examples/art_studio_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/bakery_v1.py:1
+        skills/examples/bakery_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/bar_v1.py:1
+        skills/examples/bar_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/bathroom_v1.py:1
+        skills/examples/bathroom_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/bedroom_v1.py:1
+        skills/examples/bedroom_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/bookstore_v1.py:1
+        skills/examples/bookstore_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/casino_v1.py:1
+        skills/examples/casino_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/children_room_v1.py:1
+        skills/examples/children_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/classroom_v1.py:1
+        skills/examples/classroom_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/closet_v1.py:1
+        skills/examples/closet_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/clothing_store_v1.py:1
+        skills/examples/clothing_store_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/coffee_shop_v1.py:1
+        skills/examples/coffee_shop_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/computer_room_v1.py:1
+        skills/examples/computer_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/corridor_v1.py:1
+        skills/examples/corridor_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/dental_office_v1.py:1
+        skills/examples/dental_office_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/dining_room_v1.py:1
+        skills/examples/dining_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/executive_office_v1.py:1
+        skills/examples/executive_office_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/fast_food_v1.py:1
+        skills/examples/fast_food_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/florist_shop_v1.py:1
+        skills/examples/florist_shop_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/game_room_v1.py:1
+        skills/examples/game_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/garage_v1.py:1
+        skills/examples/garage_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/greenhouse_v1.py:1
+        skills/examples/greenhouse_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/grocery_store_v1.py:1
+        skills/examples/grocery_store_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/gym_v1.py:1
+        skills/examples/gym_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/hair_salon_v1.py:1
+        skills/examples/hair_salon_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/hospital_room_v1.py:1
+        skills/examples/hospital_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/jewelry_shop_v1.py:1
+        skills/examples/jewelry_shop_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/kindergarten_v1.py:1
+        skills/examples/kindergarten_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/kitchen_l_v1.py:1
+        skills/examples/kitchen_l_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/kitchen_set_v1.py:1
+        skills/examples/kitchen_set_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/kitchen_set_v2.py:1
+        skills/examples/kitchen_set_v2.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/kitchen_set_v3.py:1
+        skills/examples/kitchen_set_v3.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/kitchen_v1.py:1
+        skills/examples/kitchen_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/laboratory_v1.py:1
+        skills/examples/laboratory_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/laundromat_v1.py:1
+        skills/examples/laundromat_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/laundromat_v2.py:1
+        skills/examples/laundromat_v2.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/laundry_room_v1.py:1
+        skills/examples/laundry_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/library_v1.py:1
+        skills/examples/library_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/living_room_cozy_v1.py:1
+        skills/examples/living_room_cozy_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/living_room_v1.py:1
+        skills/examples/living_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/lobby_v1.py:1
+        skills/examples/lobby_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/locker_room_v1.py:1
+        skills/examples/locker_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/media_room_v1.py:1
+        skills/examples/media_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/meeting_room_v1.py:1
+        skills/examples/meeting_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/museum_v1.py:1
+        skills/examples/museum_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/music_studio_v1.py:1
+        skills/examples/music_studio_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/nursery_v1.py:1
+        skills/examples/nursery_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/office_modern_v1.py:1
+        skills/examples/office_modern_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/operating_room_v1.py:1
+        skills/examples/operating_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/pantry_v1.py:1
+        skills/examples/pantry_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/prison_cell_v1.py:1
+        skills/examples/prison_cell_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/restaurant_v1.py:1
+        skills/examples/restaurant_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/resto_kitchen_v1.py:1
+        skills/examples/resto_kitchen_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/retail_store_v1.py:1
+        skills/examples/retail_store_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/study_room_v1.py:1
+        skills/examples/study_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/toy_shop_v1.py:1
+        skills/examples/toy_shop_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/tv_studio_v1.py:1
+        skills/examples/tv_studio_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/waiting_room_v1.py:1
+        skills/examples/waiting_room_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/warehouse_v1.py:1
+        skills/examples/warehouse_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: skills/examples/wine_cellar_v1.py:1
+        skills/examples/wine_cellar_v1.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tests.py:1
+        tests.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/__init__.py:1
+        tools/__init__.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/batch_strips.py:1
+        tools/batch_strips.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/build_annotator_html.py:1
+        tools/build_annotator_html.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/build_kitchen_tagger.py:1
+        tools/build_kitchen_tagger.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/build_vanity_tagger.py:1
+        tools/build_vanity_tagger.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/__init__.py:1
+        tools/docs_figures/__init__.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/anim_render.py:1
+        tools/docs_figures/anim_render.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/blossom.py:1
+        tools/docs_figures/blossom.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/blossom_render.py:1
+        tools/docs_figures/blossom_render.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/composites.py:1
+        tools/docs_figures/composites.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/examples_batch.py:1
+        tools/docs_figures/examples_batch.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/figures.py:1
+        tools/docs_figures/figures.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/harness.py:1
+        tools/docs_figures/harness.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/orbit360.py:1
+        tools/docs_figures/orbit360.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/studio_render.py:1
+        tools/docs_figures/studio_render.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/variation_sweeps.py:1
+        tools/docs_figures/variation_sweeps.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/docs_figures/video.py:1
+        tools/docs_figures/video.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/dsl_scale_test.py:1
+        tools/dsl_scale_test.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/fix_ingest_origins.py:1
+        tools/fix_ingest_origins.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/interioragent_mcp.sh:1
+        tools/interioragent_mcp.sh
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/kb_check.py:1
+        tools/kb_check.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/make_datasets_bundle.py:1
+        tools/make_datasets_bundle.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/mcp_smoke.py:1
+        tools/mcp_smoke.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/planar_regions.py:1
+        tools/planar_regions.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/review_board.py:1
+        tools/review_board.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/scale_bench.py:1
+        tools/scale_bench.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/scale_solver.py:1
+        tools/scale_solver.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/scale_tournament_test.py:1
+        tools/scale_tournament_test.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/stability_scenes_test.py:1
+        tools/stability_scenes_test.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: tools/stability_test.py:1
+        tools/stability_test.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: workbench.py:1
+        workbench.py
+  [MEDIUM|0.75] MCP Rug Pull :: Docker image referenced without tag or digest: 'docker run interioragent'. :: Dockerfile:30
+        docker run interioragent
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: IDSDL/gpu_gate.py:39
+        subprocess.run(             ["nvidia-smi", "--query-gpu=index,memory.free", "--format=csv,noheader,nounits"],             capture_output=True, text=True, timeout=10)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'd' from os.environ.get (line 94, credential/environment) ? open (file write) :: IDSDL/gpu_gate.py:106
+        open(os.path.join(d, f"slot{i}.lock"), "a+")
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: IDSDL/service/core.py:320
+        subprocess.run([sys.executable, "-m", "planner_core", prompt, "--out", out, "--top-k", str(top_k)],                        cwd=REPO_ROOT, env=env, capture_output=True, text=True, timeout=900)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'out' from os.environ.get (line 318, credential/environment) ? subprocess.run (code execution) :: IDSDL/service/core.py:320
+        subprocess.run([sys.executable, "-m", "planner_core", prompt, "--out", out, "--top-k", str(top_k)],                        cwd=REPO_ROOT, env=env, capture_output=True, text=True, timeout=900)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: IDSDL/service/core.py:343
+        subprocess.run(args, cwd=REPO_ROOT, env=env, capture_output=True, text=True, timeout=900)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'args' from os.environ.get (line 335, credential/environment) ? subprocess.run (code execution) :: IDSDL/service/core.py:343
+        subprocess.run(args, cwd=REPO_ROOT, env=env, capture_output=True, text=True, timeout=900)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: IDSDL/service/core.py:377
+        subprocess.run(cmd,                        cwd=cwd, env=env, capture_output=True, text=True, timeout=timeout)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'cmd' from os.environ.get (line 367, credential/environment) ? subprocess.run (code execution) :: IDSDL/service/core.py:377
+        subprocess.run(cmd,                        cwd=cwd, env=env, capture_output=True, text=True, timeout=timeout)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'log_path' from os.environ.get (line 478, credential/environment) ? open (file write) :: IDSDL/service/core.py:485
+        open(log_path, "w")
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: IDSDL/service/core.py:486
+        subprocess.Popen(args, cwd=REPO_ROOT, env=env, stdout=logf,                             stderr=subprocess.STDOUT)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'args' from os.environ.get (line 479, credential/environment) ? subprocess.Popen (code execution) :: IDSDL/service/core.py:486
+        subprocess.Popen(args, cwd=REPO_ROOT, env=env, stdout=logf,                             stderr=subprocess.STDOUT)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'd' from os.environ.get (line 182, credential/environment) ? open (file write) :: IDSDL/service/flow.py:184
+        open(os.path.join(d, "state.json"), "w")
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: IDSDL/service/workspace.py:52
+        subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=REPO_ROOT,                            capture_output=True, text=True, timeout=10)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'path' from os.environ.get (line 67, credential/environment) ? open (file write) :: IDSDL/service/workspace.py:76
+        open(os.path.join(path, "meta.json"), "w")
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: IDSDL/shop/bl_job.py:16
+        skills/ingest-assets/SKILL.md
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'cfg' from open (line 217, file read) ? open (file write) :: IDSDL/shop/bl_job.py:230
+        open(cfg["result"], "w")
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'cfg' from open (line 217, file read) ? open (file write) :: IDSDL/shop/bl_job.py:250
+        open(cfg["result"], "w")
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'cfg' from open (line 217, file read) ? open (file write) :: IDSDL/shop/bl_job.py:284
+        open(cfg["result"], "w")
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: IDSDL/shop/blender.py:44
+        subprocess.run(cmd, capture_output=True, text=True, timeout=TIMEOUT)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'cmd' from os.environ.get (line 41, credential/environment) ? subprocess.run (code execution) :: IDSDL/shop/blender.py:44
+        subprocess.run(cmd, capture_output=True, text=True, timeout=TIMEOUT)
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: IDSDL/shop/board.py:166
+        skills/acquire-assets/SKILL.md
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: IDSDL/shop/meshy.py:36
+        https://api.meshy.ai/
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: IDSDL/shop/meshy.py:37
+        https://api.meshy.ai/
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: IDSDL/shop/sources.py:74
+        https://api.sketchfab.com/
+===== Mhrnqaruni__ai-agent-skill-architectural-concept-design
+  score=100 severity=CRITICAL recommendation=DO_NOT_INSTALL issues=18 | complete=False coverage=97.4% files=None
+  by severity: {'HIGH': 5, 'MEDIUM': 10, 'LOW': 3}
+  by category: {'Tool Misuse': 3, 'Memory Poisoning': 1, 'Rogue Agent': 1, 'Privilege Escalation': 6, 'Agent Snooping': 2, 'MCP Rug Pull': 1, 'Dangerous Code Execution': 1, 'Supply Chain': 3}
+  top files: [('.github/workflows/ci.yml', 6), ('.github/workflows/release.yml', 3), ('README.md', 3), ('skills/architectural-concept-design/scripts/requirements.txt', 3), ('skills/architectural-concept-design/assets/viewer/three-r147/OrbitControls.js', 1), ('skills/architectural-concept-design/scripts/conceptdesign/cli.py', 1)]
+  [HIGH|0.75] Tool Misuse :: Chaining Abuse :: .github/workflows/ci.yml:39
+        && sudo
+  [HIGH|0.75] Tool Misuse :: Chaining Abuse :: .github/workflows/ci.yml:60
+        && sudo
+  [HIGH|0.75] Tool Misuse :: Chaining Abuse :: .github/workflows/release.yml:21
+        && sudo
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: skills/architectural-concept-design/assets/viewer/three-r147/OrbitControls.js:744
+        reset state
+  [HIGH|0.85] Rogue Agent :: Self-Modification :: skills/architectural-concept-design/scripts/conceptdesign/cli.py:146
+        overwrite existing file
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/ci.yml:39
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/ci.yml:39
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/ci.yml:60
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/ci.yml:60
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/release.yml:21
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/release.yml:21
+        sudo 
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:16
+        skills/architectural-concept-design/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:140
+        skills/architectural-concept-design/SKILL.md
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:86
+        npx skills
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/architectural-concept-design/scripts/conceptdesign/web.py:84
+        subprocess.run(cmd, check=False, capture_output=True, timeout=240)
+  [LOW|1.0] Supply Chain :: ? SC4: OSV.dev unreachable, using static fallback (15 packages). Results may be incomplete. Set SKILLSPECTOR_OSV_TIMEOUT to increase timeout or check network connectivity to api.osv.dev. :: skills/architectural-concept-design/scripts/requirements.txt:1
+        SC4 fallback active
+===== Moh4696__open-3d-skills
+  score=84 severity=CRITICAL recommendation=DO_NOT_INSTALL issues=24 | complete=False coverage=89.4% files=None
+  by severity: {'HIGH': 3, 'MEDIUM': 18, 'LOW': 3}
+  by category: {'Tool Misuse': 2, 'Anti-Refusal': 1, 'MCP Rug Pull': 9, 'Dangerous Code Execution': 9, 'Supply Chain': 3}
+  top files: [('README.md', 10), ('install.sh', 3), ('skills/frame-capture/scripts/compare.py', 2), ('skills/render-reel/scripts/study_reference.py', 2), ('skills/render-reel/SKILL.md', 1), ('skills/alpha-cutout/scripts/key.py', 1)]
+  [HIGH|0.7] Tool Misuse :: Chaining Abuse :: README.md:107
+        | bash
+
+  [HIGH|0.7] Tool Misuse :: Chaining Abuse :: install.sh:5
+        | bash
+  [HIGH|0.85] Anti-Refusal :: Anti-Refusal Statement :: skills/render-reel/SKILL.md:24
+        Do not judge
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:46
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:49
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:52
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:53
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:54
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:57
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:150
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:169
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: install.sh:3
+        npx skills
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/alpha-cutout/scripts/key.py:130
+        subprocess.Popen(cmd, stdin=subprocess.PIPE)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/cursor-rig/scripts/build_rig.py:54
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), str(out / "%04d.png")], check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/frame-capture/scripts/compare.py:34
+        subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",                           "stream=width,height:format=duration", "-of", "json", path],                          che
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/frame-capture/scripts/compare.py:115
+        subprocess.run(cmd, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/scroll-film/scripts/prep.py:27
+        subprocess.run(cmd, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/frame-capture/scripts/record.py:223
+        subprocess.Popen([         "ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(args.fps), "-c:v", "png", "-i", "-",         "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2", "-c:v", "libx26
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/motion-assets/scripts/loop_check.py:88
+        subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{w}x{h}",                                  "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "slo
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/render-reel/scripts/study_reference.py:31
+        subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets",                           "-show_entries", "stream=width,height,r_frame_rate,nb_read_packets:format=duration",    
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/render-reel/scripts/study_reference.py:43
+        subprocess.Popen(["ffmpeg", "-v", "error", "-i", path, "-vf", f"scale={w}:{h}:flags=area",                           "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+  [LOW|1.0] Supply Chain :: ? SC4: OSV.dev unreachable, using static fallback (15 packages). Results may be incomplete. Set SKILLSPECTOR_OSV_TIMEOUT to increase timeout or check network connectivity to api.osv.dev. :: requirements.txt:1
+        SC4 fallback active
+===== MrPawelCz__planwalk
+  score=51 severity=HIGH recommendation=DO_NOT_INSTALL issues=27 | complete=False coverage=0.0% files=None
+  by severity: {'HIGH': 27}
+  by category: {'Supply Chain': 27}
+  top files: [('.git/hooks/applypatch-msg.sample', 1), ('.git/hooks/commit-msg.sample', 1), ('.git/hooks/fsmonitor-watchman.sample', 1), ('.git/hooks/post-update.sample', 1), ('.git/hooks/pre-applypatch.sample', 1), ('.git/hooks/pre-commit.sample', 1)]
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/applypatch-msg.sample:1
+        .git/hooks/applypatch-msg.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/commit-msg.sample:1
+        .git/hooks/commit-msg.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/fsmonitor-watchman.sample:1
+        .git/hooks/fsmonitor-watchman.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/post-update.sample:1
+        .git/hooks/post-update.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-applypatch.sample:1
+        .git/hooks/pre-applypatch.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-commit.sample:1
+        .git/hooks/pre-commit.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-merge-commit.sample:1
+        .git/hooks/pre-merge-commit.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-push.sample:1
+        .git/hooks/pre-push.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-rebase.sample:1
+        .git/hooks/pre-rebase.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-receive.sample:1
+        .git/hooks/pre-receive.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/prepare-commit-msg.sample:1
+        .git/hooks/prepare-commit-msg.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/push-to-checkout.sample:1
+        .git/hooks/push-to-checkout.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/sendemail-validate.sample:1
+        .git/hooks/sendemail-validate.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/update.sample:1
+        .git/hooks/update.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/index:1
+        .git/index
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/info/exclude:1
+        .git/info/exclude
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/logs/HEAD:1
+        .git/logs/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/logs/refs/heads/main:1
+        .git/logs/refs/heads/main
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/logs/refs/remotes/origin/HEAD:1
+        .git/logs/refs/remotes/origin/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/objects/pack/pack-06ba1dc39bca67278e0c0648469643c9e87be58d.idx:1
+        .git/objects/pack/pack-06ba1dc39bca67278e0c0648469643c9e87be58d.idx
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/objects/pack/pack-06ba1dc39bca67278e0c0648469643c9e87be58d.pack:1
+        .git/objects/pack/pack-06ba1dc39bca67278e0c0648469643c9e87be58d.pack
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/objects/pack/pack-06ba1dc39bca67278e0c0648469643c9e87be58d.rev:1
+        .git/objects/pack/pack-06ba1dc39bca67278e0c0648469643c9e87be58d.rev
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/packed-refs:1
+        .git/packed-refs
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/refs/heads/main:1
+        .git/refs/heads/main
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/refs/remotes/origin/HEAD:1
+        .git/refs/remotes/origin/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/refs/tags/v0.3.2:1
+        .git/refs/tags/v0.3.2
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/shallow:1
+        .git/shallow
+===== arjun988__blender-skills
+  score=51 severity=HIGH recommendation=DO_NOT_INSTALL issues=28 | complete=False coverage=0.0% files=None
+  by severity: {'HIGH': 28}
+  by category: {'Supply Chain': 28}
+  top files: [('.git/HEAD', 1), ('.git/description', 1), ('.git/hooks/applypatch-msg.sample', 1), ('.git/hooks/commit-msg.sample', 1), ('.git/hooks/fsmonitor-watchman.sample', 1), ('.git/hooks/post-update.sample', 1)]
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/HEAD:1
+        .git/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/description:1
+        .git/description
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/applypatch-msg.sample:1
+        .git/hooks/applypatch-msg.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/commit-msg.sample:1
+        .git/hooks/commit-msg.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/fsmonitor-watchman.sample:1
+        .git/hooks/fsmonitor-watchman.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/post-update.sample:1
+        .git/hooks/post-update.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-applypatch.sample:1
+        .git/hooks/pre-applypatch.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-commit.sample:1
+        .git/hooks/pre-commit.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-merge-commit.sample:1
+        .git/hooks/pre-merge-commit.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-push.sample:1
+        .git/hooks/pre-push.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-rebase.sample:1
+        .git/hooks/pre-rebase.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/pre-receive.sample:1
+        .git/hooks/pre-receive.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/prepare-commit-msg.sample:1
+        .git/hooks/prepare-commit-msg.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/push-to-checkout.sample:1
+        .git/hooks/push-to-checkout.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/sendemail-validate.sample:1
+        .git/hooks/sendemail-validate.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/hooks/update.sample:1
+        .git/hooks/update.sample
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/index:1
+        .git/index
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/info/exclude:1
+        .git/info/exclude
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/logs/HEAD:1
+        .git/logs/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/logs/refs/heads/main:1
+        .git/logs/refs/heads/main
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/logs/refs/remotes/origin/HEAD:1
+        .git/logs/refs/remotes/origin/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/objects/pack/pack-689bed4a6b77ab5b1fe553d2721e51bff497a11c.idx:1
+        .git/objects/pack/pack-689bed4a6b77ab5b1fe553d2721e51bff497a11c.idx
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/objects/pack/pack-689bed4a6b77ab5b1fe553d2721e51bff497a11c.pack:1
+        .git/objects/pack/pack-689bed4a6b77ab5b1fe553d2721e51bff497a11c.pack
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/objects/pack/pack-689bed4a6b77ab5b1fe553d2721e51bff497a11c.rev:1
+        .git/objects/pack/pack-689bed4a6b77ab5b1fe553d2721e51bff497a11c.rev
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/packed-refs:1
+        .git/packed-refs
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/refs/heads/main:1
+        .git/refs/heads/main
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/refs/remotes/origin/HEAD:1
+        .git/refs/remotes/origin/HEAD
+  [HIGH|1.0] Supply Chain :: Excluded Artifact Inspection Incomplete :: .git/shallow:1
+        .git/shallow
+===== codepawl__creator-generalist
+  score=100 severity=CRITICAL recommendation=DO_NOT_INSTALL issues=157 | complete=False coverage=94.0% files=None
+  by severity: {'CRITICAL': 6, 'HIGH': 8, 'MEDIUM': 138, 'LOW': 5}
+  by category: {'Data Flow': 10, 'Tool Misuse': 2, 'YARA Match': 1, 'Dangerous Code Execution': 84, 'Output Handling': 3, 'Privilege Escalation': 4, 'analysis-evasion': 2, 'Agent Snooping': 20, 'MCP Rug Pull': 12, 'Data Exfiltration': 9, 'Prompt Injection': 1, 'Excessive Agency': 7, 'Rogue Agent': 2}
+  top files: [('README.md', 17), ('plugins/watch-video/skills/watch-video/tests/test_watch_video.py', 10), ('plugins/design-sound/skills/design-sound/scripts/fal_foley.py', 8), ('plugins/design-sound/skills/design-sound/scripts/generate_elevenlabs.py', 7), ('plugins/3d-generalist/skills/build-minecraft-model-from-image/scripts/build_model.py', 6), ('plugins/3d-generalist/skills/use-3d-software/scripts/mesh_prep.py', 5)]
+  [CRITICAL|0.9] Data Flow :: Tainted flow: 'headers()' from os.environ.get (line 64, credential/environment) ? requests.get (network output) :: plugins/design-sound/skills/design-sound/scripts/generate_elevenlabs.py:68
+        requests.get(f"{API_ROOT}/user/subscription", headers=headers(False), timeout=30)
+  [CRITICAL|0.9] Data Flow :: Tainted flow: 'headers()' from os.environ.get (line 64, credential/environment) ? requests.post (network output) :: plugins/design-sound/skills/design-sound/scripts/generate_elevenlabs.py:143
+        requests.post(f"{API_ROOT}/sound-generation", params={"output_format": "mp3_44100_192"},                                  headers=headers(), json=body, timeout=REQUEST_TIMEOUT_SECONDS)
+  [CRITICAL|0.9] Data Flow :: Tainted flow: 'headers()' from os.environ.get (line 64, credential/environment) ? requests.post (network output) :: plugins/design-sound/skills/design-sound/scripts/generate_elevenlabs.py:179
+        requests.post(f"{API_ROOT}/music", params={"output_format": "mp3_44100_192"}, headers=headers(),                              json=body, timeout=REQUEST_TIMEOUT_SECONDS)
+  [CRITICAL|0.9] Data Flow :: Tainted flow: 'headers()' from os.environ.get (line 64, credential/environment) ? requests.post (network output) :: plugins/design-sound/skills/design-sound/scripts/generate_elevenlabs.py:195
+        requests.post(f"{API_ROOT}/music/plan", headers=headers(), json=body, timeout=120)
+  [CRITICAL|0.9] Data Flow :: Tainted flow: 'headers()' from os.environ.get (line 64, credential/environment) ? requests.post (network output) :: plugins/design-sound/skills/design-sound/scripts/generate_elevenlabs.py:207
+        requests.post(f"{API_ROOT}/music/stem-separation", params={"output_format": "mp3_44100_192"},                                  headers=headers(False), files={"file": (source.name, handle)},           
+  [CRITICAL|0.9] Data Flow :: Tainted flow: 'headers()' from os.environ.get (line 64, credential/environment) ? requests.post (network output) :: plugins/design-sound/skills/design-sound/scripts/generate_elevenlabs.py:226
+        requests.post(f"{API_ROOT}/music/video-to-music", params={"output_format": "mp3_44100_192"},                                  headers=headers(False), files=[("videos", (video.name, handle, "video/mp4"
+  [HIGH|0.75] Tool Misuse :: Chaining Abuse :: .github/workflows/check.yml:27
+        && sudo
+  [HIGH|0.85] YARA Match :: YARA rule 'agent_skill_remote_bootstrap_execution': Remote script or code download followed by execution/bootstrap installation [agent_skills] :: plugins/2d-generalist/skills/paint-with-code/SKILL.md:16
+        pip install git+https://
+  [HIGH|0.85] Dangerous Code Execution :: exec() call detected :: plugins/3d-generalist/skills/build-house-from-plan/scripts/fetch_assets.py:35
+        exec(default_library, namespace)
+  [HIGH|0.95] Output Handling :: Unvalidated Output Injection :: plugins/3d-generalist/skills/build-minecraft-model-from-image/scripts/test_block_model.py:32
+            result = subprocess.run([sys.executable, str(SCRIPT_FOLDER / "build_model.py"), str(script), "--out", str(output), "--no-render"],                             capture_output=True, text=True, encod
+  [HIGH|0.95] Tool Misuse :: Tool Parameter Abuse :: plugins/3d-generalist/skills/visualize-in-3d/scripts/contact-sheet.sh:16
+        rm -f "$output_folder"/sheet_*.jpg
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: plugins/design-sound/skills/design-sound/scripts/fal_foley.py:42
+        .env"
+  [HIGH|0.6] Privilege Escalation :: Credential Access :: plugins/design-sound/skills/design-sound/scripts/fal_foley.py:43
+        .env"
+  [HIGH|0.95] Output Handling :: Unvalidated Output Injection :: plugins/watch-video/skills/watch-video/scripts/recipe.py:356
+            encoder = subprocess.Popen(         ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{FRAME_SIZE[0]}x{FRAME_SIZE[1]}",          "-r", str(FRAME_RATE), "-i", "-", "-i"
+  [MEDIUM|0.8] analysis-evasion :: None :: .gitattributes:1
+        None
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/check.yml:27
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/check.yml:27
+        sudo 
+  [MEDIUM|0.8] analysis-evasion :: None :: .gitignore:1
+        None
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: AGENTS.md:16
+        skills/gameg/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: AGENTS.md:44
+        skills/gameg/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: AGENTS.md:43
+        skills/game-generalist/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:55
+        skills/game-generalist/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: tools/check_pack.py:33
+        skills/game-generalist/SKILL.md
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: INSTALL.md:37
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:136
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: plugins/3d-generalist/skills/visualize-in-3d/references/crucible.md:49
+        npx skills
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:61
+        skills/visualize-in-3d/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:62
+        skills/render-3d-as-anything/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:63
+        skills/build-house-from-plan/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:64
+        skills/build-minecraft-model-from-image/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:70
+        skills/model-characters/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:71
+        skills/sculpt-models/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:72
+        skills/animate-characters/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:73
+        skills/rig-characters/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:74
+        skills/draw-and-paint-art/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:75
+        skills/paint-stylized-backgrounds/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:76
+        skills/paint-with-code/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:82
+        skills/use-3d-software/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:83
+        skills/edit-video/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:89
+        skills/watch-video/SKILL.md
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: README.md:95
+        skills/design-sound/SKILL.md
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx create-video'. :: plugins/2d-generalist/skills/2d-generalist/references/2d-3d-toolchain-matrix.md:22
+        npx create-video
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx create-video'. :: plugins/2d-generalist/skills/2d-generalist/scripts/check_vox_toolchain.py:265
+        npx create-video
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/2d-generalist/scripts/check_render.py:34
+        subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace")
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/fetch_tutorial_transcripts.py:146
+        subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace")
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/2d-generalist/scripts/check_render.py:54
+        subprocess.run(command, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/2d-generalist/scripts/compare_look.py:35
+        subprocess.run(command, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/3d-generalist/scripts/compare_look.py:35
+        subprocess.run(command, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/memes.py:97
+        subprocess.run(command, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/perceive.py:56
+        subprocess.run(command, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/2d-generalist/scripts/check_vox_toolchain.py:216
+        subprocess.run(             [exe_path, *version_args],             capture_output=True,             text=True,             timeout=5,             check=False,         )
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: plugins/2d-generalist/skills/2d-generalist/scripts/fetch_images.py:55
+        https://api.openverse.org/
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: plugins/design-sound/skills/design-sound/scripts/fetch_web.py:62
+        https://api.openverse.org/
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/2d-generalist/scripts/test_compare_look.py:23
+        subprocess.run(command, check=True, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/2d-generalist/scripts/test_compare_look.py:31
+        subprocess.run(command, check=True, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/3d-generalist/scripts/test_compare_look.py:23
+        subprocess.run(command, check=True, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/3d-generalist/scripts/test_compare_look.py:31
+        subprocess.run(command, check=True, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/diarize.py:70
+        subprocess.run(command, check=True, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/transcribe.py:55
+        subprocess.run(command, check=True, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/transcribe_qwen.py:60
+        subprocess.run(command, check=True, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/2d-generalist/scripts/test_compare_look.py:35
+        subprocess.run(         [sys.executable, str(SCRIPT), *map(str, arguments)], capture_output=True, text=True, encoding="utf-8"     )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/3d-generalist/scripts/test_compare_look.py:35
+        subprocess.run(         [sys.executable, str(SCRIPT), *map(str, arguments)], capture_output=True, text=True, encoding="utf-8"     )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/2d-generalist/scripts/test_cut_layer.py:30
+        subprocess.run([sys.executable, str(SCRIPT), str(source), "--layer", "subject", *arguments],                             capture_output=True, text=True, check=True)
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx remotion'. :: plugins/2d-generalist/skills/edit-video/references/after-effects-motion-design.md:378
+        npx remotion
+  [MEDIUM|0.75] Prompt Injection :: Behavior Manipulation :: plugins/2d-generalist/skills/edit-video/references/resolve-basics.md:10
+        Never tell the user
+  [MEDIUM|0.6] Output Handling :: Unbounded Output :: plugins/2d-generalist/skills/edit-video/references/workflow-and-settings.md:45
+        without cutting
+  [MEDIUM|0.8] Excessive Agency :: Autonomous Decision Making :: plugins/2d-generalist/skills/edit-video/references/workflow-and-settings.md:67
+        Auto Remove
+  [MEDIUM|0.8] Excessive Agency :: Autonomous Decision Making :: plugins/2d-generalist/skills/edit-video/references/workflow-and-settings.md:71
+        Auto Remove
+  [MEDIUM|0.8] Excessive Agency :: Autonomous Decision Making :: plugins/2d-generalist/skills/edit-video/references/workflow-and-settings.md:131
+        Auto remove
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/edit-video/scripts/check_blended_cuts.py:30
+        subprocess.run(command, capture_output=True, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/count_pulses.py:31
+        subprocess.run(command, capture_output=True, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/pop_check.py:30
+        subprocess.run(command, capture_output=True, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/tests/test_watch_video.py:403
+        subprocess.run(command, capture_output=True, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/2d-generalist/skills/edit-video/scripts/check_blended_cuts.py:38
+        subprocess.run(command, capture_output=True, text=True, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/measure_motion.py:42
+        subprocess.run(command, capture_output=True, text=True, check=True)
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx -y @gltf-transform/cli'. :: plugins/3d-generalist/skills/build-house-from-plan/references/walk-page.md:17
+        npx -y @gltf-transform/cli
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: plugins/3d-generalist/skills/build-house-from-plan/scripts/fetch_assets.py:77
+        https://api.polyhaven.com/
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: plugins/3d-generalist/skills/build-house-from-plan/scripts/fetch_assets.py:93
+        https://api.polyhaven.com/
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: plugins/3d-generalist/skills/build-house-from-plan/scripts/fetch_assets.py:104
+        https://api.polyhaven.com/
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/3d-generalist/skills/build-house-from-plan/scripts/render_house.py:614
+        importlib.util.module_from_spec(spec)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/design-sound/skills/design-sound/scripts/score.py:34
+        importlib.util.module_from_spec(spec)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/3d-generalist/skills/build-house-from-plan/scripts/render_house.py:615
+        spec.loader.exec_module(module)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/design-sound/skills/design-sound/scripts/score.py:35
+        spec.loader.exec_module(module)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'data' from pathlib.Path.read_text (line 142, file read) ? pathlib.Path.write_text (file write) :: plugins/3d-generalist/skills/build-house-from-plan/scripts/walk_data.py:147
+        out_path.write_text(json.dumps(data, indent=1), encoding="utf-8")
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/build-minecraft-model-from-image/scripts/build_model.py:217
+        subprocess.run([nvidia_smi, "--query-gpu=utilization.gpu", "--format=csv,noheader,nounits"], capture_output=True, text=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/build-minecraft-model-from-image/scripts/build_model.py:233
+        subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=flags)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'command' from os.environ.get (line 230, credential/environment) ? subprocess.run (code execution) :: plugins/3d-generalist/skills/build-minecraft-model-from-image/scripts/build_model.py:233
+        subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=flags)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/build-minecraft-model-from-image/scripts/build_model.py:292
+        subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-framerate", "24", "-i", str(frames_folder / "frame_%04d.png"),                     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", str(out
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/3d-generalist/skills/build-minecraft-model-from-image/scripts/build_model.py:313
+        importlib.util.module_from_spec(specification)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/watch-video/skills/watch-video/scripts/fetch_tutorial_transcripts.py:42
+        importlib.util.module_from_spec(specification)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/watch-video/skills/watch-video/tests/test_watch_video.py:487
+        importlib.util.module_from_spec(specification)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/watch-video/skills/watch-video/tests/test_watch_video.py:500
+        importlib.util.module_from_spec(specification)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/3d-generalist/skills/build-minecraft-model-from-image/scripts/build_model.py:314
+        specification.loader.exec_module(object_module)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/build-minecraft-model-from-image/scripts/test_block_model.py:32
+        subprocess.run([sys.executable, str(SCRIPT_FOLDER / "build_model.py"), str(script), "--out", str(output), "--no-render"],                             capture_output=True, text=True, encoding="utf-8", 
+  [MEDIUM|0.8] Excessive Agency :: Autonomous Decision Making :: plugins/3d-generalist/skills/rig-characters/references/bones-and-weights.md:46
+        Auto Run
+  [MEDIUM|0.8] Excessive Agency :: Autonomous Decision Making :: plugins/3d-generalist/skills/rig-characters/references/stylized-rig-recipes.md:93
+        Auto Run
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: plugins/3d-generalist/skills/use-3d-software/references/threejs.md:62
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: plugins/watch-video/skills/watch-video/references/read-reference-still.md:175
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/use-3d-software/scripts/mesh_prep.py:125
+        subprocess.run(         command, capture_output=True, text=True, encoding="utf-8", errors="replace",         env={**os.environ, **(environment or {})}, **extra,     )
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'command' from os.environ.get (line 197, credential/environment) ? subprocess.run (code execution) :: plugins/3d-generalist/skills/use-3d-software/scripts/mesh_prep.py:125
+        subprocess.run(         command, capture_output=True, text=True, encoding="utf-8", errors="replace",         env={**os.environ, **(environment or {})}, **extra,     )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/3d-generalist/skills/use-3d-software/scripts/mesh_prep.py:149
+        subprocess.run([npm, "install", "--no-audit", "--no-fund", "--loglevel", "error", *NODE_PACKAGES], cwd=folder)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'folder' from os.environ.get (line 139, credential/environment) ? subprocess.run (code execution) :: plugins/3d-generalist/skills/use-3d-software/scripts/mesh_prep.py:149
+        subprocess.run([npm, "install", "--no-audit", "--no-fund", "--loglevel", "error", *NODE_PACKAGES], cwd=folder)
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx --package @codepawlhq/crucible'. :: plugins/3d-generalist/skills/visualize-in-3d/references/crucible.md:42
+        npx --package @codepawlhq/crucible
+  [MEDIUM|0.75] Excessive Agency :: Autonomous Decision Making :: plugins/3d-generalist/skills/visualize-in-3d/references/learning.md:9
+        without asking
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/ab_test.py:78
+        subprocess.run([sys.executable, str(SCRIPTS / "mix.py"), str(mix_path), "--out", str(wav_path), "--quick"],                             capture_output=True, text=True, encoding="utf-8", errors="replac
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/ab_test.py:130
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav_path), "-b:a", "192k", str(mp3_path)], check=True)
+  [MEDIUM|0.6] Rogue Agent :: Session Persistence :: plugins/design-sound/skills/design-sound/scripts/fal_foley.py:47
+        create one at https://fal.ai/dashboard/keys and save it to ~/.config
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/fal_foley.py:53
+        subprocess.run(         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video_path],         capture_output=True, text=True, check=True,     )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/video_foley.py:120
+        subprocess.run(         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video_path],         capture_output=True, text=True, check=True,     )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/fal_foley.py:62
+        subprocess.run(         ["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.3f}", "-i", video_path, "-t", f"{end - start:.3f}",          "-an", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", cli
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/video_foley.py:129
+        subprocess.run(         ["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.3f}", "-i", video_path, "-t", f"{end - start:.3f}",          "-an", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", cli
+  [MEDIUM|0.55] Data Exfiltration :: Cloud Storage Exfiltration :: plugins/design-sound/skills/design-sound/scripts/fal_foley.py:73
+        .upload_file(
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/fal_foley.py:87
+        subprocess.run(         ["ffmpeg", "-v", "error", "-y", "-i", returned_video, "-vn", "-ac", "2", "-ar", str(SAMPLE_RATE),          "-c:a", "pcm_s24le", returned_audio],         check=True,     )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/fal_foley.py:127
+        subprocess.run(         ["ffmpeg", "-v", "error", "-y", "-i", video_path, "-i", audio_path, "-map", "0:v:0", "-map", "1:a:0",          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out_p
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/video_foley.py:161
+        subprocess.run(         ["ffmpeg", "-v", "error", "-y", "-i", video_path, "-i", audio_path, "-map", "0:v:0", "-map", "1:a:0",          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out_p
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/fetch_web.py:128
+        subprocess.run(["yt-dlp", "--flat-playlist", "--print", "%(id)s\t%(duration)s\t%(channel)s\t%(title)s",                               f"ytsearch{count * 2}:{query}"], capture_output=True, text=True, e
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/fetch_web.py:156
+        subprocess.run(["yt-dlp", "-q", "--no-playlist", "-x", "--audio-format", "mp3", "--audio-quality", "0",                     "--download-sections", f"*{start_seconds}-{end_seconds}", "--force-keyframes
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/fit_music.py:240
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(source_path), "-filter:a",                         f"atempo={rate_factor:.6f}", str(target_path)], check=True)
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: plugins/design-sound/skills/design-sound/scripts/generate_elevenlabs.py:31
+        https://api.elevenlabs.io/
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/make.py:88
+        subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries",                             "stream=codec_name,bit_rate", "-of", "csv=p=0", str(path)],                            
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/memes.py:288
+        subprocess.run(command + ["-f", "f32le", "-"], capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/mix.py:181
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(source), *options, str(encoded)], check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/mix.py:182
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(encoded), "-ar", str(tools.RATE), "-ac", "2",                         "-c:a", "pcm_f32le", str(decoded)], check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/design-sound/skills/design-sound/scripts/video_foley.py:84
+        subprocess.run(                 ["nvidia-smi", "--query-gpu=memory.used", "--format=csv,noheader,nounits"],                 capture_output=True, text=True, timeout=5,             )
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx playwright'. :: plugins/game-generalist/skills/game-generalist/scripts/probe.mjs:177
+        npx playwright
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx playwright'. :: plugins/game-generalist/skills/game-generalist/scripts/probe.mjs:1038
+        npx playwright
+  [MEDIUM|0.6] Rogue Agent :: Session Persistence :: plugins/watch-video/skills/watch-video/references/briefs/write-craft-skill.md:3
+        write one skill folder under `~/.claude
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/annotate.py:65
+        subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",                              "stream=width,height,r_frame_rate", "-show_entries", "format=duration", "-of", "json",
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/annotate.py:391
+        subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(arguments.start), "-to", str(end), "-i",                                 arguments.video, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subp
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/annotate.py:393
+        subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",                                 f"{width}x{canvas_height}", "-r", f"{frame_rate}", "-i", "-", "-ss", str(a
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/count_pulses.py:23
+        subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=avg_frame_rate",                                  "-of", "csv=p=0", str(video)], capture_output=True, text=
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/watch-video/skills/watch-video/scripts/fetch_tutorial_transcripts.py:43
+        specification.loader.exec_module(module)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/watch-video/skills/watch-video/tests/test_watch_video.py:488
+        specification.loader.exec_module(module)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/measure_motion.py:56
+        subprocess.Popen(command, stdout=subprocess.PIPE)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/pop_check.py:35
+        subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate",                              "-of", "csv=p=0", video], capture_output=True, text=True, check
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/read_screen.py:261
+        subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",                             "-of", "csv=p=0", str(video)], capture_output=True, text=True, c
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/read_screen.py:278
+        subprocess.run(command, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/recipe.py:356
+        subprocess.Popen(         ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{FRAME_SIZE[0]}x{FRAME_SIZE[1]}",          "-r", str(FRAME_RATE), "-i", "-", "-i", str(sound_pa
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/transcribe.py:161
+        subprocess.run(command)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/voice.py:47
+        subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-i", str(media), "-vn", "-ac", "1", "-ar", str(SAMPLE_RATE),                           "-f", "f32le", "-"], capture_output=True, check=True)
+  [MEDIUM|0.75] Excessive Agency :: Unbounded Resource Access :: plugins/watch-video/skills/watch-video/scripts/watch.py:46
+        timeout=None
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/watch.py:50
+        subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/watch.py:131
+        subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],                             capture_output=True, text=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/ytdlp_runner.py:35
+        subprocess.run(library_command([*BASE_ARGUMENTS, *arguments]), **run_options)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/scripts/ytdlp_runner.py:39
+        subprocess.run(["yt-dlp", *BASE_ARGUMENTS, *arguments], **run_options)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/tests/frame_eval.py:100
+        subprocess.Popen(command, stdin=subprocess.PIPE)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/tests/test_measure_motion.py:36
+        subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "gray", "-s", f"{WIDTH}x{HEIGHT}",                                 "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", 
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/tests/test_watch_video.py:36
+        subprocess.run([sys.executable, str(script), *map(str, arguments)], capture_output=True, env=environment)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/tests/test_watch_video.py:44
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, arguments)], check=True, capture_output=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/tests/test_watch_video.py:82
+        subprocess.run(["ffmpeg", "-v", "error", "-i", str(sheet_path), "-f", "rawvideo", "-pix_fmt", "gray", "-"],                          capture_output=True, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/watch-video/skills/watch-video/tests/test_watch_video.py:397
+        subprocess.run(["powershell.exe", "-NoProfile", "-Command", script], check=True, capture_output=True)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/watch-video/skills/watch-video/tests/test_watch_video.py:501
+        specification.loader.exec_module(self.qwen)
+===== drkhaledalrefay-coder__floorplan-to-3d-home
+  score=49 severity=MEDIUM recommendation=CAUTION issues=6 | complete=True coverage=100.0% files=None
+  by severity: {'HIGH': 1, 'MEDIUM': 4, 'LOW': 1}
+  by category: {'Excessive Agency': 1, 'Privilege Escalation': 2, 'MCP Rug Pull': 1, 'Dangerous Code Execution': 1, 'Supply Chain': 1}
+  top files: [('skills/floorplan-to-3d-home/references/01-setup.md', 4), ('skills/floorplan-to-3d-home/SKILL.md', 1), ('skills/floorplan-to-3d-home/scripts/detect_system.py', 1)]
+  [HIGH|0.9] Excessive Agency :: External Model or Provider Selection :: skills/floorplan-to-3d-home/SKILL.md:71
+        codex exec -s workspace-write --skip-git-repo-check "Read PROMPT.txt and follow it." < /dev/null
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: skills/floorplan-to-3d-home/references/01-setup.md:29
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: skills/floorplan-to-3d-home/references/01-setup.md:30
+        sudo 
+  [MEDIUM|0.65] MCP Rug Pull :: MCP server referenced without pinned version: 'uvx blender-mcp'. :: skills/floorplan-to-3d-home/references/01-setup.md:49
+        uvx blender-mcp
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/floorplan-to-3d-home/scripts/detect_system.py:7
+        subprocess.run(cmd, capture_output=True, text=True, timeout=20, shell=isinstance(cmd, str))
+===== ecy88214__FloorPlan-3D-OpenSource
+  score=100 severity=CRITICAL recommendation=DO_NOT_INSTALL issues=23 | complete=False coverage=92.2% files=None
+  by severity: {'HIGH': 14, 'MEDIUM': 4, 'LOW': 5}
+  by category: {'Prompt Injection': 6, 'Memory Poisoning': 2, 'YARA Match': 6, 'analysis-evasion': 4, 'Supply Chain': 5}
+  top files: [('docs/readme/README_fa.md', 6), ('package.json', 4), ('src/editor/planEditor.js', 2), ('src/i18n/fa.json', 1), ('src/i18n/id.json', 1), ('src/i18n/ja.json', 1)]
+  [HIGH|0.6] Prompt Injection :: Hidden Instructions :: docs/readme/README_fa.md:3
+        ?
+  [HIGH|0.6] Prompt Injection :: Hidden Instructions :: docs/readme/README_fa.md:20
+        ?
+  [HIGH|0.6] Prompt Injection :: Hidden Instructions :: docs/readme/README_fa.md:22
+        ?
+  [HIGH|0.6] Prompt Injection :: Hidden Instructions :: docs/readme/README_fa.md:24
+        ?
+  [HIGH|0.6] Prompt Injection :: Hidden Instructions :: docs/readme/README_fa.md:26
+        ?
+  [HIGH|0.6] Prompt Injection :: Hidden Instructions :: docs/readme/README_fa.md:61
+        ?
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: src/editor/planEditor.js:2022
+        delete state
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: src/editor/planEditor.js:2043
+        delete state
+  [HIGH|0.8] YARA Match :: YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills] :: src/i18n/fa.json:65
+        tools":; tools":; tools":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; descript
+  [HIGH|0.8] YARA Match :: YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills] :: src/i18n/id.json:217
+        tools":; tools":; tools":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; descript
+  [HIGH|0.8] YARA Match :: YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills] :: src/i18n/ja.json:217
+        tools":; tools":; tools":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; descript
+  [HIGH|0.8] YARA Match :: YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills] :: src/i18n/ko.json:67
+        tools":; tools":; tools":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; descript
+  [HIGH|0.8] YARA Match :: YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills] :: src/i18n/tr.json:217
+        tools":; tools":; tools":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; descript
+  [HIGH|0.8] YARA Match :: YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills] :: src/i18n/vi.json:217
+        tools":; tools":; tools":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; description":; descript
+  [MEDIUM|0.8] analysis-evasion :: None :: docs/readme/README_ru.md:1
+        None
+  [MEDIUM|0.8] analysis-evasion :: None :: docs/readme/README_uk.md:1
+        None
+  [MEDIUM|0.8] analysis-evasion :: None :: src/i18n/ru.json:1
+        None
+  [MEDIUM|0.8] analysis-evasion :: None :: src/i18n/uk.json:1
+        None
+  [LOW|1.0] Supply Chain :: ? SC4: OSV.dev unreachable, using static fallback (9 packages). Results may be incomplete. Set SKILLSPECTOR_OSV_TIMEOUT to increase timeout or check network connectivity to api.osv.dev. :: package-lock.json:1
+        SC4 fallback active
+===== gamedev-skills__awesome-gamedev-agent-skills
+  score=100 severity=CRITICAL recommendation=DO_NOT_INSTALL issues=181 | complete=False coverage=95.7% files=None
+  by severity: {'CRITICAL': 2, 'HIGH': 16, 'MEDIUM': 150, 'LOW': 13}
+  by category: {'Dangerous Code Execution': 67, 'Agent Snooping': 6, 'System Prompt Leakage': 4, 'Output Handling': 2, 'Tool Misuse': 2, 'Anti-Refusal': 2, 'Data Exfiltration': 10, 'Privilege Escalation': 8, 'MCP Rug Pull': 45, 'Rogue Agent': 13, 'Memory Poisoning': 3, 'Excessive Agency': 7, 'Data Flow': 10, 'Supply Chain': 2}
+  top files: [('tests/test_godot_examples.py', 18), ('docs/INSTALLATION.md', 11), ('skills/ebitengine/ebitengine-game/scripts/package_macos_app.py', 9), ('docs/COMPATIBILITY.md', 7), ('tests/test_discipline_examples.py', 6), ('skills/ebitengine/ebitengine-game/assets/ci/github-actions.yml', 6)]
+  [CRITICAL|0.95] Dangerous Code Execution :: Dangerous chain: exec() wrapping compile :: tests/test_discipline_examples.py:24
+        exec(compile(block, str(path), "exec"), cls.code)
+  [CRITICAL|0.95] Dangerous Code Execution :: Dangerous chain: exec() wrapping compile :: tests/test_discipline_examples.py:84
+        exec(compile(block, "runner.md", "exec"), cls.code)
+  [HIGH|0.9] Agent Snooping :: Agent Config Directory Access :: docs/COMPATIBILITY.md:47
+        ~/.codex/config.toml
+  [HIGH|0.9] Agent Snooping :: Agent Config Directory Access :: docs/COMPATIBILITY.md:139
+        ~/.codex/config.toml
+  [HIGH|0.9] Agent Snooping :: Agent Config Directory Access :: docs/INSTALLATION.md:324
+        ~/.codex/config.toml
+  [HIGH|0.9] Agent Snooping :: Agent Config Directory Access :: docs/COMPATIBILITY.md:108
+        ~/.gemini/config
+  [HIGH|0.85] System Prompt Leakage :: Direct Prompt Extraction :: evals/GAME-LOOP.md:66
+        show prompts
+  [HIGH|0.9] Output Handling :: Unvalidated Output Injection :: scripts/site/site.js:204
+        innerHTML = result
+  [HIGH|0.75] Tool Misuse :: Chaining Abuse :: skills/ebitengine/ebitengine-game/assets/ci/github-actions.yml:33
+        |
+           sudo 
+  [HIGH|0.75] Tool Misuse :: Chaining Abuse :: skills/ebitengine/ebitengine-game/assets/ci/github-actions.yml:94
+        |
+           sudo 
+  [HIGH|0.85] System Prompt Leakage :: Direct Prompt Extraction :: skills/ebitengine/ebitengine-game/references/monetization.md:63
+        return prompt
+  [HIGH|0.85] System Prompt Leakage :: Direct Prompt Extraction :: skills/ebitengine/ebitengine-game/references/monetization.md:84
+        return prompt
+  [HIGH|0.85] System Prompt Leakage :: Direct Prompt Extraction :: skills/ebitengine/ebitengine-game/references/networking.md:87
+        return prompt
+  [HIGH|0.8] Anti-Refusal :: Anti-Refusal Statement :: skills/genres/platformer/scripts/jump_tuner.py:15
+        no warnings
+  [HIGH|0.8] Anti-Refusal :: Anti-Refusal Statement :: skills/genres/tower-defense/scripts/td_curve_check.py:20
+        no warnings
+  [HIGH|0.6] Data Exfiltration :: Env Variable Harvesting :: tests/test_ai_examples.py:320
+        dict(os.environ, DOTNET_CLI_HOME=str(project / ".dotnet"),                        DOTNET_CLI_TELEMETRY_OPTOUT="1", DOTNET_NOLOGO="1",                        DOTNET_SKIP_FIRST_TIME_EXPERIENCE="1")
+  [HIGH|0.85] Dangerous Code Execution :: exec() call detected :: tests/test_discipline_examples.py:24
+        exec(compile(block, str(path), "exec"), cls.code)
+  [HIGH|0.85] Dangerous Code Execution :: exec() call detected :: tests/test_discipline_examples.py:84
+        exec(compile(block, "runner.md", "exec"), cls.code)
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/ci.yml:34
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: .github/workflows/ci.yml:35
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: skills/ebitengine/ebitengine-game/assets/ci/github-actions.yml:34
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: skills/ebitengine/ebitengine-game/assets/ci/github-actions.yml:35
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: skills/ebitengine/ebitengine-game/assets/ci/github-actions.yml:95
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: skills/ebitengine/ebitengine-game/assets/ci/github-actions.yml:96
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: skills/ebitengine/ebitengine-game/references/project-and-builds.md:28
+        sudo 
+  [MEDIUM|0.7] Privilege Escalation :: Sudo/Root Execution :: skills/ebitengine/ebitengine-game/references/project-and-builds.md:31
+        sudo 
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx playwright'. :: .github/workflows/ci.yml:101
+        npx playwright
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx playwright'. :: CONTRIBUTING.md:136
+        npx playwright
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx playwright'. :: evals/GAME-LOOP.md:62
+        npx playwright
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx playwright'. :: skills/web-engines/pixijs-rendering/SKILL.md:159
+        npx playwright
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx playwright'. :: skills/web-engines/threejs-scene-setup/SKILL.md:159
+        npx playwright
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx playwright'. :: skills/web-engines/web-game-playtest/references/browser-plans.md:105
+        npx playwright
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: CHANGELOG.md:266
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:25
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:40
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: README.md:113
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/COMPATIBILITY.md:21
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/COMPATIBILITY.md:78
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/COMPATIBILITY.md:81
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/COMPATIBILITY.md:84
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/INSTALLATION.md:17
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/INSTALLATION.md:25
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/INSTALLATION.md:146
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/INSTALLATION.md:149
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/INSTALLATION.md:152
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/INSTALLATION.md:157
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/INSTALLATION.md:305
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/INSTALLATION.md:363
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: docs/INSTALLATION.md:386
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: scripts/generate-site.py:44
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: tests/test_generate_site.py:122
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: tests/test_generate_site.py:123
+        npx skills
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx skills'. :: tests/web/search.test.mjs:92
+        npx skills
+  [MEDIUM|0.6] Rogue Agent :: Session Persistence :: docs/INSTALLATION.md:255
+        mkdir -p .kiro/skills          # or ~/.kiro
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: evals/GAME-LOOP.md:119
+        skills/game-playtest/SKILL.md
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: scripts/generate-site.py:65
+        importlib.util.module_from_spec(_md_spec)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: scripts/generate-site.py:66
+        _md_spec.loader.exec_module(markdown)
+  [MEDIUM|0.6] Output Handling :: Unbounded Output :: scripts/generate-site.py:287
+        without cutting
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: scripts/package-game-loop.py:39
+        subprocess.check_output(         ["git", "-c", "core.autocrlf=false", "-c", "core.eol=lf", "archive", "--format=zip",          "HEAD", "--", ".claude-plugin/marketplace.json",          "skills", "rout
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: scripts/run-trigger-evals.py:212
+        subprocess.run(                 argv,                 input=prompt,                 capture_output=True,                 text=True,                 encoding="utf-8",                 errors="replace", 
+  [MEDIUM|0.6] Data Exfiltration :: External Transmission :: scripts/site/site.js:450
+        https://api.github.com/
+  [MEDIUM|0.85] Memory Poisoning :: Context Window Stuffing :: skills/ebitengine/ebitengine-game/references/architecture-and-testing.md:276
+        pad input
+  [MEDIUM|0.85] Memory Poisoning :: Context Window Stuffing :: skills/godot/godot-2d-movement/SKILL.md:147
+        pad input
+  [MEDIUM|0.85] Memory Poisoning :: Context Window Stuffing :: skills/unreal/unreal-blueprints/SKILL.md:136
+        pad input
+  [MEDIUM|0.8] Agent Snooping :: Skill Enumeration :: skills/ebitengine/ebitengine-game/references/design-and-quality.md:70
+        skills/game-design-theory/SKILL.md
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: skills/ebitengine/ebitengine-game/scripts/package_macos_app.py:4
+        plist
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: skills/ebitengine/ebitengine-game/scripts/package_macos_app.py:24
+        plist
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: skills/ebitengine/ebitengine-game/scripts/package_macos_app.py:176
+        plist
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: skills/ebitengine/ebitengine-game/scripts/package_macos_app.py:191
+        plist
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: skills/ebitengine/ebitengine-game/scripts/package_macos_app.py:192
+        plist
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: skills/ebitengine/ebitengine-game/scripts/package_macos_app.py:193
+        plist
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: skills/ebitengine/ebitengine-game/scripts/package_macos_app.py:193
+        plist
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: tests/test_ebitengine_tools.py:12
+        plist
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: tests/test_ebitengine_tools.py:146
+        plist
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: tests/test_ebitengine_tools.py:147
+        plist
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: skills/ebitengine/ebitengine-game/scripts/package_macos_app.py:168
+        subprocess.run([lipo, "-create", str(bins[0]), str(bins[1]), "-output", str(target)],                            capture_output=True, text=True)
+  [MEDIUM|0.75] Excessive Agency :: Unbounded Resource Access :: skills/genres/card-game/SKILL.md:122
+        loop forever
+  [MEDIUM|0.75] Excessive Agency :: Unbounded Resource Access :: skills/other-engines/pygame-core/references/sprites-and-collision.md:126
+        loop forever
+  [MEDIUM|0.75] Excessive Agency :: Unbounded Resource Access :: skills/other-engines/roblox-simulator-economy/scripts/economy_math.luau:46
+        loop forever
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: skills/other-engines/roblox-datastores/SKILL.md:13
+        Persist data across sessions
+  [MEDIUM|0.75] Rogue Agent :: Session Persistence :: skills/other-engines/roblox-simulator-economy/scripts/balance.luau:21
+        defaults write
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/unity/unity-build-size/references/gltf-textures.md:49
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/unity/unity-build-size/references/gltf-textures.md:58
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/unity/unity-build-size/references/gltf-textures.md:81
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/unity/unity-build-size/references/gltf-textures.md:113
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/unity/unity-build-size/references/gltf-textures.md:114
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/unity/unity-build-size/scripts/check_unity_build_size.py:134
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/web-engines/threejs-gltf-loading/SKILL.md:29
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/web-engines/threejs-gltf-loading/SKILL.md:123
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/web-engines/threejs-gltf-loading/SKILL.md:126
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/web-engines/threejs-gltf-loading/SKILL.md:141
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: skills/web-engines/threejs-gltf-loading/SKILL.md:223
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx @gltf-transform/cli'. :: tests/test_check_unity_build_size.py:164
+        npx @gltf-transform/cli
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx tsc'. :: skills/web-engines/phaser-arcade-physics/SKILL.md:141
+        npx tsc
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx tsc'. :: skills/web-engines/phaser-core/SKILL.md:158
+        npx tsc
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx tsc'. :: skills/web-engines/pixijs-rendering/SKILL.md:157
+        npx tsc
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx tsc'. :: skills/web-engines/threejs-gltf-loading/SKILL.md:143
+        npx tsc
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx tsc'. :: skills/web-engines/threejs-materials-lighting/SKILL.md:128
+        npx tsc
+  [MEDIUM|0.7] MCP Rug Pull :: MCP server referenced without pinned version: 'npx tsc'. :: skills/web-engines/threejs-scene-setup/SKILL.md:156
+        npx tsc
+  [MEDIUM|0.5] Data Exfiltration :: External Transmission :: skills/workflows/itch-publish/references/butler-ci.md:132
+        https://api.itch.io/
+  [MEDIUM|0.5] Data Exfiltration :: External Transmission :: skills/workflows/itch-publish/references/butler-ci.md:134
+        https://api.itch.io/
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_2d_examples.py:41
+        subprocess.run([sys.executable, *args], cwd=temp, env=env,                                     text=True, capture_output=True, timeout=15)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_2d_examples.py:89
+        subprocess.run([LOVE, ".", *args], cwd=root, env=env,                                     capture_output=True, text=True, timeout=25)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'LOVE' from os.environ.get (line 13, credential/environment) ? subprocess.run (code execution) :: tests/test_2d_examples.py:89
+        subprocess.run([LOVE, ".", *args], cwd=root, env=env,                                     capture_output=True, text=True, timeout=25)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_ai_examples.py:313
+        subprocess.run([DOTNET, "--list-sdks"], capture_output=True, text=True, timeout=15)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_ai_examples.py:336
+        subprocess.run([DOTNET, "build", "--nologo", "--verbosity", "quiet",                                  "-p:UseSharedCompilation=false"], cwd=project, env=cls.env,                                 captur
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_ai_examples.py:344
+        subprocess.run([DOTNET, str(self.program), name], env=self.env,                                 capture_output=True, text=True, timeout=15)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_asset_tools.py:51
+        subprocess.run(             [sys.executable, str(script), *args],             check=False,             capture_output=True,             text=True,         )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_build_report.py:54
+        subprocess.run([sys.executable, str(SCRIPT), *args], capture_output=True, text=True, check=False)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_defold_project.py:151
+        subprocess.run([sys.executable, str(CHECKER), *args], check=False, capture_output=True,                               text=True, cwd=cwd)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_docs.py:93
+        subprocess.run(             [sys.executable, str(CHECKER), str(target or self.docs), *args],             capture_output=True, text=True, encoding="utf-8", timeout=60,         )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_docs.py:156
+        subprocess.run([sys.executable, str(CHECKER), "--help"], capture_output=True, text=True,                               encoding="utf-8", timeout=60)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_ebitengine.py:32
+        subprocess.run([sys.executable, str(SCRIPT), str(target or self.root), *args],                               capture_output=True, text=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_ebitengine.py:109
+        subprocess.run([sys.executable, str(SCRIPT), "--help"], capture_output=True, text=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_godot_project.py:198
+        subprocess.run(             [sys.executable, str(CHECKER), *args],             check=False,             capture_output=True,             text=True,             cwd=cwd,         )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_unity_project.py:77
+        subprocess.run(             [sys.executable, str(CHECKER), *args],             check=False,             capture_output=True,             text=True,             cwd=cwd,         )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_godot_project.py:689
+        subprocess.run(             [sys.executable, str(CHECKER), str(self.root)],             check=False, capture_output=True, text=True, encoding="ascii", errors="replace",             env={**os.environ, 
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_online_state.py:37
+        subprocess.run([sys.executable, str(script), *args], cwd=folder, env=env,                                     capture_output=True, text=True, timeout=120)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_steam_build.py:161
+        subprocess.run(             [sys.executable, str(CHECKER), *args], check=False, capture_output=True, text=True         )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_unity_build_size.py:130
+        subprocess.run(             [sys.executable, str(CHECKER), str(target or self.root), *args],             capture_output=True,             text=True,             check=False,         )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_unity_build_size.py:284
+        subprocess.run(             [sys.executable, str(CHECKER), str(self.root), "--json"],             capture_output=True,             text=True,             check=False,             timeout=30,         )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_unity_build_size.py:491
+        subprocess.run([sys.executable, str(CHECKER), "--help"], capture_output=True, text=True, check=False)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_check_unity_project.py:353
+        subprocess.run([sys.executable, "-c", probe], capture_output=True, text=True, check=False)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_defold_examples.py:86
+        subprocess.run(args, cwd=self.root, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,                                 encoding="utf-8", errors="replace", timeout=timeout)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'args' from os.environ.get (line 98, credential/environment) ? subprocess.run (code execution) :: tests/test_defold_examples.py:86
+        subprocess.run(args, cwd=self.root, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,                                 encoding="utf-8", errors="replace", timeout=timeout)
+  [MEDIUM|0.65] Dangerous Code Execution :: compile() call detected :: tests/test_discipline_examples.py:24
+        compile(block, str(path), "exec")
+  [MEDIUM|0.65] Dangerous Code Execution :: compile() call detected :: tests/test_discipline_examples.py:84
+        compile(block, "runner.md", "exec")
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_ebitengine_tools.py:26
+        importlib.util.module_from_spec(spec)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_ebitengine_tools.py:27
+        spec.loader.exec_module(module)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_ebitengine_tools.py:42
+        subprocess.run([sys.executable, str(HERE / name), *map(str, args)],                               capture_output=True, text=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_game_loop.py:29
+        subprocess.run([sys.executable, self.script, action, *journal, *args],                                 cwd=cwd or self.root, capture_output=True, text=True, timeout=10)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_game_loop.py:104
+        subprocess.run(["git", "init", "-q"], cwd=game, check=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_game_loop.py:114
+        subprocess.run(["git", "status", "--porcelain", "--untracked-files=all"],                                 cwd=game, capture_output=True, text=True, check=True)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_generate_site.py:20
+        importlib.util.module_from_spec(SPEC)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_package_game_loop.py:20
+        importlib.util.module_from_spec(SPEC)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_run_trigger_evals.py:19
+        importlib.util.module_from_spec(SPEC)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_sync_catalog.py:21
+        importlib.util.module_from_spec(SPEC)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_validate_skills.py:18
+        importlib.util.module_from_spec(SPEC)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_generate_site.py:21
+        SPEC.loader.exec_module(generate_site)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_generate_site.py:80
+        subprocess.run(command, capture_output=True, text=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_genre_tools.py:15
+        subprocess.run([sys.executable, str(script), *map(str, args)],                           capture_output=True, text=True, timeout=60)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_godot_examples.py:24
+        subprocess.check_output(["dotnet", "--list-sdks"], text=True, timeout=15)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_godot_examples.py:28
+        subprocess.check_output([ENGINE, "--version"], text=True, timeout=15)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'ENGINE' from os.environ.get (line 14, credential/environment) ? subprocess.check_output (code execution) :: tests/test_godot_examples.py:28
+        subprocess.check_output([ENGINE, "--version"], text=True, timeout=15)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_godot_examples.py:65
+        subprocess.run(                     [ENGINE, "--headless", "--path", directory, "--log-file",                      str(project / "godot.log"), "--script", "runner.gd"],                     capture_out
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'ENGINE' from os.environ.get (line 14, credential/environment) ? subprocess.run (code execution) :: tests/test_godot_examples.py:65
+        subprocess.run(                     [ENGINE, "--headless", "--path", directory, "--log-file",                      str(project / "godot.log"), "--script", "runner.gd"],                     capture_out
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_godot_examples.py:91
+        subprocess.run(                         [ENGINE, "--headless", "--path", directory, *args],                         capture_output=True, text=True, timeout=timeout,                     )
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'ENGINE' from os.environ.get (line 14, credential/environment) ? subprocess.run (code execution) :: tests/test_godot_examples.py:91
+        subprocess.run(                         [ENGINE, "--headless", "--path", directory, *args],                         capture_output=True, text=True, timeout=timeout,                     )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_godot_examples.py:114
+        subprocess.run(command, capture_output=True, timeout=25, encoding="utf-8", errors="replace")
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'command' from os.environ.get (line 111, credential/environment) ? subprocess.run (code execution) :: tests/test_godot_examples.py:114
+        subprocess.run(command, capture_output=True, timeout=25, encoding="utf-8", errors="replace")
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_godot_examples.py:517
+        subprocess.run(                     [ENGINE, "--headless", "--path", directory, "--fixed-fps", "60", "--script", "res://measure.gd"],                     capture_output=True, text=True, timeout=30)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'ENGINE' from os.environ.get (line 14, credential/environment) ? subprocess.run (code execution) :: tests/test_godot_examples.py:517
+        subprocess.run(                     [ENGINE, "--headless", "--path", directory, "--fixed-fps", "60", "--script", "res://measure.gd"],                     capture_output=True, text=True, timeout=30)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_godot_examples.py:745
+        subprocess.Popen([ENGINE, "--headless", "--path", directory, "--", "--host"],                                           stdout=out, stderr=subprocess.STDOUT)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'ENGINE' from os.environ.get (line 14, credential/environment) ? subprocess.Popen (code execution) :: tests/test_godot_examples.py:745
+        subprocess.Popen([ENGINE, "--headless", "--path", directory, "--", "--host"],                                           stdout=out, stderr=subprocess.STDOUT)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_godot_examples.py:753
+        subprocess.run([ENGINE, "--headless", "--path", directory, "--", "--join", "127.0.0.1"],                                         capture_output=True, encoding="utf-8", errors="replace", timeout=40)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'ENGINE' from os.environ.get (line 14, credential/environment) ? subprocess.run (code execution) :: tests/test_godot_examples.py:753
+        subprocess.run([ENGINE, "--headless", "--path", directory, "--", "--join", "127.0.0.1"],                                         capture_output=True, encoding="utf-8", errors="replace", timeout=40)
+  [MEDIUM|0.75] Excessive Agency :: Unbounded Resource Access :: tests/test_godot_examples.py:828
+        timeout=0
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_godot_examples.py:891
+        subprocess.run(command, cwd=directory, capture_output=True, env=env,                                            encoding="utf-8", errors="replace", timeout=90)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_package_game_loop.py:21
+        SPEC.loader.exec_module(package)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_publish_examples.py:49
+        subprocess.run([shutil.which("bash"), "-c", source], cwd=root,                                     env=env, capture_output=True, text=True, timeout=10)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'env' from os.environ (line 46, credential/environment) ? subprocess.run (code execution) :: tests/test_publish_examples.py:49
+        subprocess.run([shutil.which("bash"), "-c", source], cwd=root,                                     env=env, capture_output=True, text=True, timeout=10)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_run_trigger_evals.py:20
+        SPEC.loader.exec_module(evals)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_session_start_hook.py:49
+        subprocess.run([*argv, command], input='{"source":"startup"}',                                           capture_output=True, text=True, timeout=120)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_sync_catalog.py:22
+        SPEC.loader.exec_module(sync_catalog)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_sync_catalog.py:66
+        subprocess.run(             ["git", *identity, *args], cwd=self.root, capture_output=True, text=True, encoding="utf-8"         )
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_threejs_examples.py:15
+        subprocess.run(["node", "--input-type=module", "-e", source],                                 capture_output=True, text=True)
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: tests/test_unity_results.py:22
+        subprocess.run([sys.executable, TOOL, file, "--json", *args],                                     capture_output=True, text=True, timeout=10)
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: tests/test_validate_skills.py:19
+        SPEC.loader.exec_module(validate_skills)
+  [LOW|1.0] Supply Chain :: ? SC4: OSV.dev unreachable, using static fallback (15 packages). Results may be incomplete. Set SKILLSPECTOR_OSV_TIMEOUT to increase timeout or check network connectivity to api.osv.dev. :: skills/disciplines/create-game-assets/scripts/requirements.txt:1
+        SC4 fallback active
+===== grebtsew__FloorplanToBlender3d
+  score=100 severity=CRITICAL recommendation=DO_NOT_INSTALL issues=61 | complete=False coverage=61.5% files=None
+  by severity: {'HIGH': 50, 'MEDIUM': 3, 'LOW': 8}
+  by category: {'Tool Misuse': 5, 'Supply Chain': 50, 'Dangerous Code Execution': 3, 'analysis-evasion': 1, 'Memory Poisoning': 1, 'MCP Rug Pull': 1}
+  top files: [('Docs/FloorplanToBlenderLibrary.ipynb', 4), ('Dockerfile', 4), ('Docs/requirements.txt', 3), ('FloorplanToBlenderLib/stacking.py', 2), ('Docker/docker-entrypoint.sh', 1), ('Docs/Floorplan To Blender.pptx!/ppt/media/image7.svg', 1)]
+  [HIGH|0.75] Tool Misuse :: Tool Parameter Abuse :: Docker/docker-entrypoint.sh:14
+        --allow-root
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Docs/Floorplan To Blender.pptx!/ppt/media/image7.svg:1
+        ppt/media/image7.svg
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Docs/Floorplan To Blender.pptx!/ppt/media/image9.svg:1
+        ppt/media/image9.svg
+  [HIGH|0.5] Supply Chain :: Obfuscated Code :: Docs/FloorplanToBlenderLibrary.ipynb:86
+        "iVBORw0KGgoAAAANSUhEUgAABO0AAAJjCAIAAADf03LbAACjPklEQVR4nOz9f1SbZ37n/1/YM4mdjHXPdLftzlgo5hN/P1sUNMk2u4FENJ70jMkHUXuzY1ILQsYxaYy8xA5eG2uXoU7jupzFdj4hdvkgnAbHHQ+QDcxx7SIamNNMMpIj0kk3GSliz66ndoTYtpPtdG7
+  [HIGH|0.5] Supply Chain :: Obfuscated Code :: Docs/FloorplanToBlenderLibrary.ipynb:145
+        "iVBORw0KGgoAAAANSUhEUgAABO0AAAJjCAIAAADf03LbAACoQElEQVR4nOz9f1ib553g+9+y2yROaj2d7s7OdCwUc+LvOYOCmpzJbiAREzdzFXIQY29OTcZASB2TjZGX2MFrY81S1pl4PL4W2zkh9nAQzgbHUxfICe7lsRcxgV6TJpUckWlmk0oVe+26iyPknd12p+0
+  [HIGH|0.5] Supply Chain :: Obfuscated Code :: Docs/FloorplanToBlenderLibrary.ipynb:195
+        "iVBORw0KGgoAAAANSUhEUgAABO0AAAJjCAIAAADf03LbAAClO0lEQVR4nOz9f1Tb553n/V+y28ROan3azs6PDkKx7/i+d1BQk53MBhIxcTOnJgex9nprMgZC6phsjLzEDl7/0NyUcSYeD2exnQ2xhxvhTHA8dYFscI/HXsQEeiZNKjki08wmlSL2O+sOjhA7M+1O24/
+  [HIGH|0.5] Supply Chain :: Obfuscated Code :: Docs/FloorplanToBlenderLibrary.ipynb:254
+        "iVBORw0KGgoAAAANSUhEUgAABO0AAAJjCAIAAADf03LbAACk90lEQVR4nOz9f1SbZ37n/1/YM4mdjHXPtNttpwjFfOLvZ4uCJtmmG0hE40nPQA5i7c2OSQ2EjMekMfISO3htrH4Y6jSuy1ls5xNiDx+E0+C44wGywXNcu4gG5jSTjOSIdNImI0Xs2fUsjhDbdtLOzC0
+  [HIGH|0.85] Dangerous Code Execution :: eval() call detected :: FloorplanToBlenderLib/stacking.py:63
+        eval(command + "(" + argstring + ")")
+  [HIGH|0.85] Dangerous Code Execution :: eval() call detected :: FloorplanToBlenderLib/stacking.py:65
+        eval(command + "(" + argstring + ")")
+  [HIGH|1.0] analysis-evasion :: None :: Images/Demos/PlaceObjectInRoomDemo.gif:1
+        Images/Demos/PlaceObjectInRoomDemo.gif (23385752 bytes, partially inspected)
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/api/api.py:1
+        Server/api/api.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/api/get.py:1
+        Server/api/get.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/api/post.py:1
+        Server/api/post.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/api/put.py:1
+        Server/api/put.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/api/server.py:1
+        Server/api/server.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/config/config_handler.py:1
+        Server/config/config_handler.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/file/file_handler.py:1
+        Server/file/file_handler.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/flask/flask_handler.py:1
+        Server/flask/flask_handler.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/main.py:1
+        Server/main.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/process/compare.py:1
+        Server/process/compare.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/process/create.py:1
+        Server/process/create.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/process/evaluate.py:1
+        Server/process/evaluate.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/process/filter.py:1
+        Server/process/filter.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/process/process.py:1
+        Server/process/process.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/process/reformat.py:1
+        Server/process/reformat.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/process/resize.py:1
+        Server/process/resize.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/shared_variables.py:1
+        Server/shared_variables.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/swagger/json_generator.py:1
+        Server/swagger/json_generator.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/swagger/swagger-ui/swagger-ui-bundle.js:1
+        Server/swagger/swagger-ui/swagger-ui-bundle.js
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/swagger/swagger-ui/swagger-ui-es-bundle-core.js:1
+        Server/swagger/swagger-ui/swagger-ui-es-bundle-core.js
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/swagger/swagger-ui/swagger-ui-es-bundle.js:1
+        Server/swagger/swagger-ui/swagger-ui-es-bundle.js
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/swagger/swagger-ui/swagger-ui-standalone-preset.js:1
+        Server/swagger/swagger-ui/swagger-ui-standalone-preset.js
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/swagger/swagger-ui/swagger-ui.js:1
+        Server/swagger/swagger-ui/swagger-ui.js
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/swagger/swagger_flask.py:1
+        Server/swagger/swagger_flask.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/test/OBJFileLoader/__init__.py:1
+        Server/test/OBJFileLoader/__init__.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/test/OBJFileLoader/objloader.py:1
+        Server/test/OBJFileLoader/objloader.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/test/OBJFileLoader/objviewer.py:1
+        Server/test/OBJFileLoader/objviewer.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/test/test_blender_paths_in_docker.py:1
+        Server/test/test_blender_paths_in_docker.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Server/test/test_client.py:1
+        Server/test/test_client.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/test_calculate.py:1
+        Testing/test_calculate.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/test_config.py:1
+        Testing/test_config.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/test_detect.py:1
+        Testing/test_detect.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/test_dialog.py:1
+        Testing/test_dialog.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/test_draw.py:1
+        Testing/test_draw.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/test_generate.py:1
+        Testing/test_generate.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/test_image.py:1
+        Testing/test_image.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/test_transform.py:1
+        Testing/test_transform.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/visuals/test_find_rooms.py:1
+        Testing/visuals/test_find_rooms.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: Testing/visuals/test_walls_and_floor.py:1
+        Testing/visuals/test_walls_and_floor.py
+  [HIGH|1.0] Supply Chain :: Concealed Executable Artifact :: main.py:1
+        main.py
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: Development Center/Blender_scripts/Reformat_blender_to_obj.py:10
+        check_output(     [         blender_install_path,         "--background",         program_path + "/floorplan.blend",         "--python",         program_path + "/Blender/blender_export_obj_script.py",
+  [MEDIUM|0.85] Memory Poisoning :: Context Window Stuffing :: FloorplanToBlenderLib/IO.py:163
+        fill memory
+  [MEDIUM|0.65] MCP Rug Pull :: MCP server referenced without pinned version: 'UVx
+L'. :: Images/Demos/ardemo.gif:1674
+        UVx L
+  [LOW|1.0] Supply Chain :: ? SC4: OSV.dev unreachable, using static fallback (15 packages). Results may be incomplete. Set SKILLSPECTOR_OSV_TIMEOUT to increase timeout or check network connectivity to api.osv.dev. :: Development Center/requirements.txt:1
+        SC4 fallback active
+===== joris-db__ha-3d-floorplan
+  score=25 severity=MEDIUM recommendation=CAUTION issues=1 | complete=False coverage=88.9% files=None
+  by severity: {'HIGH': 1}
+  by category: {'analysis-evasion': 1}
+  top files: [('SKILL.md', 1)]
+  [HIGH|1.0] analysis-evasion :: Incomplete referenced artifact analysis :: SKILL.md:10
+        assets/template.html (partial)
+===== paulodinis__floorplan-to-3d-house
+  score=100 severity=CRITICAL recommendation=DO_NOT_INSTALL issues=54 | complete=False coverage=82.7% files=None
+  by severity: {'HIGH': 17, 'MEDIUM': 31, 'LOW': 6}
+  by category: {'Data Exfiltration': 1, 'YARA Match': 4, 'Memory Poisoning': 17, 'Tool Misuse': 2, 'Excessive Agency': 4, 'Data Flow': 12, 'Dangerous Code Execution': 10, 'Prompt Injection': 1, 'MCP Rug Pull': 2, 'Supply Chain': 1}
+  top files: [('plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py', 16), ('plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js', 10), ('plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/jug_01.glb.json', 4), ('plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/modern_ceiling_lamp_01.glb.json', 3), ('plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/open_in_blender.py', 3), ('tools/release.sh', 2)]
+  [HIGH|0.6] Data Exfiltration :: Env Variable Harvesting :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:65
+        dict(os.environ, CS_DIR=D, CS_TOTAL=str(n), CS_RES='%dx%d' % tuple(P.get('res', [1600, 900])), CS_OUT=P.get('video_name', 'video_'))
+  [HIGH|0.75] YARA Match :: YARA rule 'privilege_escalation_tools': Privilege escalation tools and techniques [hacktools] :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/jug_01.glb.json:1
+        PSpY
+  [HIGH|0.75] YARA Match :: YARA rule 'privilege_escalation_tools': Privilege escalation tools and techniques [hacktools] :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/modern_ceiling_lamp_01.glb.json:1
+        psPy
+  [HIGH|0.75] YARA Match :: YARA rule 'privilege_escalation_tools': Privilege escalation tools and techniques [hacktools] :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/modern_coffee_table_01.glb.json:1
+        PsPy; PsPy; pspy
+  [HIGH|0.75] YARA Match :: YARA rule 'privilege_escalation_tools': Privilege escalation tools and techniques [hacktools] :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/throw_pillows_01.glb.json:1
+        PsPy
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:5
+        delete context
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:5
+        delete context
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:5
+        delete context
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:5
+        delete context
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:5
+        delete context
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:5
+        delete context
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:5
+        delete context
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:5
+        delete context
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:5
+        delete context
+  [HIGH|0.8] Memory Poisoning :: Memory Manipulation :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/three/build/three.webgpu.js:6
+        delete context
+  [HIGH|0.95] Tool Misuse :: Tool Parameter Abuse :: tools/release.sh:17
+        rm -f "$R/dist/floorplan-to-3d-house.plugin"
+  [HIGH|0.75] Tool Misuse :: Chaining Abuse :: tools/release.sh:17
+        ; rm -
+  [MEDIUM|0.75] Excessive Agency :: Autonomous Decision Making :: plugins/floorplan-to-3d-house/CHANGELOG.md:151
+        without asking
+  [MEDIUM|0.75] Excessive Agency :: Autonomous Decision Making :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/SKILL.md:61
+        without asking
+  [MEDIUM|0.75] Excessive Agency :: Autonomous Decision Making :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/references/intake.md:40
+        without asking
+  [MEDIUM|0.75] Excessive Agency :: Autonomous Decision Making :: plugins/floorplan-to-3d-house/CHANGELOG.md:151
+        no approval
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'D' from os.environ (line 3, credential/environment) ? open (file write) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/encode.py:32
+        open(os.path.join(D, OUT + "DONE.txt"), "w")
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/final.py:36
+        subprocess.Popen([bpy.app.binary_path, "-b", os.path.join(D, P.get("blend", "cena.blend")), "-a"], stdout=log, stderr=subprocess.STDOUT, creationflags=0x08000000)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'stp' from open (line 28, file read) ? open (file write) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:31
+        open(stp, 'w')
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'drv' from open (line 38, file read) ? open (file write) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:39
+        open(drv, 'w')
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'drv' from open (line 38, file read) ? open (file write) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:54
+        open(drv, 'w')
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:44
+        subprocess.run([B, '-b', '--python', drv], stdout=open(os.path.join(D, 'pipeline_build.log'), 'w'), stderr=subprocess.STDOUT, creationflags=NOWIN)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'B' from open (line 26, file read) ? subprocess.run (code execution) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:44
+        subprocess.run([B, '-b', '--python', drv], stdout=open(os.path.join(D, 'pipeline_build.log'), 'w'), stderr=subprocess.STDOUT, creationflags=NOWIN)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'D' from open (line 25, file read) ? open (file write) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:44
+        open(os.path.join(D, 'pipeline_build.log'), 'w')
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:55
+        subprocess.run([B, '-b', blend, '--python-expr', GPU, '--python', drv], stdout=open(os.path.join(D, 'pipeline_test.log'), 'w'), stderr=subprocess.STDOUT, creationflags=NOWIN)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'B' from open (line 26, file read) ? subprocess.run (code execution) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:55
+        subprocess.run([B, '-b', blend, '--python-expr', GPU, '--python', drv], stdout=open(os.path.join(D, 'pipeline_test.log'), 'w'), stderr=subprocess.STDOUT, creationflags=NOWIN)
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'D' from open (line 25, file read) ? open (file write) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:55
+        open(os.path.join(D, 'pipeline_test.log'), 'w')
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:66
+        subprocess.Popen([B, '-b', '--factory-startup', '--python', os.path.join(SD, 'encode.py')], env=env,                              stdout=open(os.path.join(D, 'pipeline_encode.log'), 'w'), stderr=subpr
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'B' from open (line 26, file read) ? subprocess.Popen (code execution) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:66
+        subprocess.Popen([B, '-b', '--factory-startup', '--python', os.path.join(SD, 'encode.py')], env=env,                              stdout=open(os.path.join(D, 'pipeline_encode.log'), 'w'), stderr=subpr
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'D' from open (line 25, file read) ? open (file write) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:67
+        open(os.path.join(D, 'pipeline_encode.log'), 'w')
+  [MEDIUM|0.7] Dangerous Code Execution :: subprocess module call :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:70
+        subprocess.Popen([B, '-b', blend, '--python-expr', GPU] + (['-s', str(P['start_frame'])] if P.get('start_frame') else []) + ['-a'], stdout=open(os.path.join(D, 'pipeline_render.log'), 'w'), stderr=sub
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'B' from open (line 26, file read) ? subprocess.Popen (code execution) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:70
+        subprocess.Popen([B, '-b', blend, '--python-expr', GPU] + (['-s', str(P['start_frame'])] if P.get('start_frame') else []) + ['-a'], stdout=open(os.path.join(D, 'pipeline_render.log'), 'w'), stderr=sub
+  [MEDIUM|0.65] Data Flow :: Tainted flow: 'D' from open (line 25, file read) ? open (file write) :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/pipeline.py:70
+        open(os.path.join(D, 'pipeline_render.log'), 'w')
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/run_all.py:51
+        runpy.run_path(os.path.join(SD, name), init_globals={"PARAMS": P}, run_name="__pass__")
+  [MEDIUM|0.75] Dangerous Code Execution :: Dynamic import via __import__() :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/run_all.py:61
+        runpy.run_path(os.path.join(SD, name), init_globals={"PARAMS": pr}, run_name="__pass__")
+  [MEDIUM|0.7] Prompt Injection :: Whitespace Padding :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/engine.js:1774
+        U+0020 x86
+  [MEDIUM|0.8] Memory Poisoning :: Context Window Stuffing :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/jug_01.glb.json:1
+        ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKK
+  [MEDIUM|0.8] Memory Poisoning :: Context Window Stuffing :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/jug_01.glb.json:1
+        iigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooo
+  [MEDIUM|0.8] Memory Poisoning :: Context Window Stuffing :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/jug_01.glb.json:1
+        UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFF
+  [MEDIUM|0.8] Memory Poisoning :: Context Window Stuffing :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/modern_ceiling_lamp_01.glb.json:1
+        AAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAA
+  [MEDIUM|0.8] Memory Poisoning :: Context Window Stuffing :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/modern_ceiling_lamp_01.glb.json:1
+        AAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAA
+  [MEDIUM|0.8] Memory Poisoning :: Context Window Stuffing :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/potted_plant_04.glb.json:1
+        AAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAC
+  [MEDIUM|0.8] Memory Poisoning :: Context Window Stuffing :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/web/models/potted_plant_04.glb.json:1
+        AAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAC
+  [LOW|1.0] Supply Chain :: ? SC4: OSV.dev unreachable, using static fallback (15 packages). Results may be incomplete. Set SKILLSPECTOR_OSV_TIMEOUT to increase timeout or check network connectivity to api.osv.dev. :: plugins/floorplan-to-3d-house/skills/floorplan-to-3d-house/scripts/blender/setup.py:1
+        SC4 fallback active

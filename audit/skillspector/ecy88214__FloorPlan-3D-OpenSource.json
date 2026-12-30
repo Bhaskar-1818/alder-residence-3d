@@ -1,0 +1,3626 @@
+WARNING [skillspector.nodes.analyzers.osv_client] OSV.dev API request failed, falling back to static data: Invalid port: ':1]'
+{
+  "skill": {
+    "name": "unknown",
+    "source": "C:\\Users\\dwada\\Documents\\Default Project\\alder-residence-3d\\skills-quarantine\\ecy88214__FloorPlan-3D-OpenSource",
+    "scanned_at": "2026-12-29T16:38:04.810184+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "C:\\Users\\dwada\\Documents\\Default Project\\alder-residence-3d\\skills-quarantine\\ecy88214__FloorPlan-3D-OpenSource"
+    }
+  },
+  "risk_assessment": {
+    "score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "max_issue_severity": "HIGH"
+  },
+  "components": [
+    {
+      "path": ".git/config",
+      "type": "other",
+      "lines": 13,
+      "executable": false,
+      "size_bytes": 320,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "type": "yaml",
+      "lines": 27,
+      "executable": false,
+      "size_bytes": 548,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".gitignore",
+      "type": "other",
+      "lines": 13,
+      "executable": false,
+      "size_bytes": 169,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "LICENSE",
+      "type": "other",
+      "lines": 21,
+      "executable": false,
+      "size_bytes": 1086,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "README.md",
+      "type": "markdown",
+      "lines": 35,
+      "executable": false,
+      "size_bytes": 1731,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/ENGLISH_REGRESSION_QA.md",
+      "type": "markdown",
+      "lines": 14,
+      "executable": false,
+      "size_bytes": 1172,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/GUIDE_I18N_STATUS.md",
+      "type": "markdown",
+      "lines": 6,
+      "executable": false,
+      "size_bytes": 670,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/I18N_ARCHITECTURE.md",
+      "type": "markdown",
+      "lines": 16,
+      "executable": false,
+      "size_bytes": 1447,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/LOCALE_REVIEW_NOTES.md",
+      "type": "markdown",
+      "lines": 12,
+      "executable": false,
+      "size_bytes": 1044,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/LOCALIZATION_AUDIT.md",
+      "type": "markdown",
+      "lines": 26,
+      "executable": false,
+      "size_bytes": 607,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/TRANSLATION_STATUS.md",
+      "type": "markdown",
+      "lines": 9,
+      "executable": false,
+      "size_bytes": 915,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/assets/2d_view.png",
+      "type": "other",
+      "lines": 6622,
+      "executable": false,
+      "size_bytes": 230405,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/assets/3d_view.png",
+      "type": "other",
+      "lines": 6287,
+      "executable": false,
+      "size_bytes": 264313,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/assets/buy-me-a-coffee.png",
+      "type": "other",
+      "lines": 3223,
+      "executable": false,
+      "size_bytes": 113431,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/assets/walk_mode.png",
+      "type": "other",
+      "lines": 6037,
+      "executable": false,
+      "size_bytes": 258790,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README.md",
+      "type": "markdown",
+      "lines": 72,
+      "executable": false,
+      "size_bytes": 3069,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_ar.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3345,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_de.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3128,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_el.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3416,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_es.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3129,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_fa.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3292,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_fr.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3148,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_id.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3088,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_it.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3167,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_ja.md",
+      "type": "markdown",
+      "lines": 83,
+      "executable": false,
+      "size_bytes": 3247,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_ko.md",
+      "type": "markdown",
+      "lines": 83,
+      "executable": false,
+      "size_bytes": 3166,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_pl.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3120,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_pt-BR.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3137,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_ru.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3342,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_th.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3591,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_tr.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3141,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_uk.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3350,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_vi.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 3207,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_zh-TW.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 2968,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/readme/README_zh.md",
+      "type": "markdown",
+      "lines": 82,
+      "executable": false,
+      "size_bytes": 2963,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "index.html",
+      "type": "other",
+      "lines": 17,
+      "executable": false,
+      "size_bytes": 585,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "package-lock.json",
+      "type": "json",
+      "lines": 1350,
+      "executable": false,
+      "size_bytes": 45194,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "package.json",
+      "type": "json",
+      "lines": 22,
+      "executable": false,
+      "size_bytes": 583,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "scripts/check-english-regression.mjs",
+      "type": "javascript",
+      "lines": 12,
+      "executable": true,
+      "size_bytes": 836,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "scripts/check-i18n.mjs",
+      "type": "javascript",
+      "lines": 18,
+      "executable": true,
+      "size_bytes": 1152,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "scripts/check-localized-content.mjs",
+      "type": "javascript",
+      "lines": 20,
+      "executable": true,
+      "size_bytes": 1174,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "scripts/check-zh-tw.mjs",
+      "type": "javascript",
+      "lines": 7,
+      "executable": true,
+      "size_bytes": 578,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "scripts/report-i18n-coverage.mjs",
+      "type": "javascript",
+      "lines": 14,
+      "executable": true,
+      "size_bytes": 1068,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/App.vue",
+      "type": "other",
+      "lines": 32,
+      "executable": false,
+      "size_bytes": 1291,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/architecture/adapters/legacyLayoutAdapter.js",
+      "type": "javascript",
+      "lines": 51,
+      "executable": true,
+      "size_bytes": 2796,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/architecture/core/cornerEngine.js",
+      "type": "javascript",
+      "lines": 49,
+      "executable": true,
+      "size_bytes": 2641,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/architecture/core/geometry.js",
+      "type": "javascript",
+      "lines": 25,
+      "executable": true,
+      "size_bytes": 1293,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/architecture/core/junctionEngine.js",
+      "type": "javascript",
+      "lines": 97,
+      "executable": true,
+      "size_bytes": 4984,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/architecture/core/openingPlacement.js",
+      "type": "javascript",
+      "lines": 51,
+      "executable": true,
+      "size_bytes": 2727,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/architecture/core/wallEngine.js",
+      "type": "javascript",
+      "lines": 15,
+      "executable": true,
+      "size_bytes": 912,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/DesignStudio.vue",
+      "type": "other",
+      "lines": 69,
+      "executable": false,
+      "size_bytes": 12067,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/EditorStatusBar.vue",
+      "type": "other",
+      "lines": 9,
+      "executable": false,
+      "size_bytes": 354,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/EditorToolbar.vue",
+      "type": "other",
+      "lines": 214,
+      "executable": false,
+      "size_bytes": 19636,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/FurnitureLibrary.vue",
+      "type": "other",
+      "lines": 9,
+      "executable": false,
+      "size_bytes": 252,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/GuidedHelp.vue",
+      "type": "other",
+      "lines": 119,
+      "executable": false,
+      "size_bytes": 12180,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/HouseSettings.vue",
+      "type": "other",
+      "lines": 31,
+      "executable": false,
+      "size_bytes": 2264,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/PropertiesPanel.vue",
+      "type": "other",
+      "lines": 3,
+      "executable": false,
+      "size_bytes": 78,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/RoomLayoutPicker.vue",
+      "type": "other",
+      "lines": 26,
+      "executable": false,
+      "size_bytes": 1394,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/RotateFurnitureDialog.vue",
+      "type": "other",
+      "lines": 33,
+      "executable": false,
+      "size_bytes": 1848,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/components/UnderlayManager.vue",
+      "type": "other",
+      "lines": 154,
+      "executable": false,
+      "size_bytes": 14346,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/data/balconyPresets.js",
+      "type": "javascript",
+      "lines": 7,
+      "executable": true,
+      "size_bytes": 789,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/data/catalog.js",
+      "type": "javascript",
+      "lines": 72,
+      "executable": true,
+      "size_bytes": 5463,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/data/completeCatalog.js",
+      "type": "javascript",
+      "lines": 9,
+      "executable": true,
+      "size_bytes": 463,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/editor/commandSystem.js",
+      "type": "javascript",
+      "lines": 44,
+      "executable": true,
+      "size_bytes": 1865,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/editor/historyManager.js",
+      "type": "javascript",
+      "lines": 48,
+      "executable": true,
+      "size_bytes": 1987,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/editor/planDiagnostics.js",
+      "type": "javascript",
+      "lines": 45,
+      "executable": true,
+      "size_bytes": 3140,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/editor/planEditor.js",
+      "type": "javascript",
+      "lines": 2953,
+      "executable": true,
+      "size_bytes": 202576,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/editor/planMetrics.js",
+      "type": "javascript",
+      "lines": 9,
+      "executable": true,
+      "size_bytes": 946,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/editor/pointerController.js",
+      "type": "javascript",
+      "lines": 17,
+      "executable": true,
+      "size_bytes": 1139,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/editor/selectionManager.js",
+      "type": "javascript",
+      "lines": 36,
+      "executable": true,
+      "size_bytes": 1505,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/editor/svgRendering.js",
+      "type": "javascript",
+      "lines": 23,
+      "executable": true,
+      "size_bytes": 1349,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/furniture/core/alignmentEngine.js",
+      "type": "javascript",
+      "lines": 23,
+      "executable": true,
+      "size_bytes": 1648,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/furniture/core/collisionEngine.js",
+      "type": "javascript",
+      "lines": 53,
+      "executable": true,
+      "size_bytes": 3065,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/furniture/core/groupEngine.js",
+      "type": "javascript",
+      "lines": 24,
+      "executable": true,
+      "size_bytes": 1181,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/furniture/core/snapEngine.js",
+      "type": "javascript",
+      "lines": 41,
+      "executable": true,
+      "size_bytes": 3855,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/furniture/models/modelLoader.js",
+      "type": "javascript",
+      "lines": 74,
+      "executable": true,
+      "size_bytes": 3160,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/furniture/models/modelStore.js",
+      "type": "javascript",
+      "lines": 31,
+      "executable": true,
+      "size_bytes": 2038,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/ar.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 49775,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/currency.js",
+      "type": "javascript",
+      "lines": 25,
+      "executable": true,
+      "size_bytes": 2150,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/de.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 42214,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/dom.js",
+      "type": "javascript",
+      "lines": 52,
+      "executable": true,
+      "size_bytes": 2823,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/el.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 59168,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/en.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 37300,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/es.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 41865,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/fa.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 50347,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/fr.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 42720,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/id.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 39292,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/index.js",
+      "type": "javascript",
+      "lines": 61,
+      "executable": true,
+      "size_bytes": 3573,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/it.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 41689,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/ja.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 45351,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/ko.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 41151,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/legacy-aliases.json",
+      "type": "json",
+      "lines": 837,
+      "executable": false,
+      "size_bytes": 35234,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/pl.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 40993,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/pt-BR.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 40799,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/ru.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 57741,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/th.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 66217,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/tr.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 41111,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/uk.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 56473,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/vi.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 44517,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/zh-TW.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 36219,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/i18n/zh.json",
+      "type": "json",
+      "lines": 688,
+      "executable": false,
+      "size_bytes": 36223,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/EmptyLayout.js",
+      "type": "javascript",
+      "lines": 10,
+      "executable": true,
+      "size_bytes": 696,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/EmptyLayout.json",
+      "type": "json",
+      "lines": 90,
+      "executable": false,
+      "size_bytes": 1367,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/FourBedroom.js",
+      "type": "javascript",
+      "lines": 13,
+      "executable": true,
+      "size_bytes": 2870,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/FourBedroom.json",
+      "type": "json",
+      "lines": 846,
+      "executable": false,
+      "size_bytes": 13904,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/OneBedroom.js",
+      "type": "javascript",
+      "lines": 155,
+      "executable": true,
+      "size_bytes": 5365,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/OneBedroom.json",
+      "type": "json",
+      "lines": 876,
+      "executable": false,
+      "size_bytes": 14356,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/ThreeBedroom.js",
+      "type": "javascript",
+      "lines": 98,
+      "executable": true,
+      "size_bytes": 6962,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/ThreeBedroom.json",
+      "type": "json",
+      "lines": 1652,
+      "executable": false,
+      "size_bytes": 27641,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/TwoBedroom.js",
+      "type": "javascript",
+      "lines": 13,
+      "executable": true,
+      "size_bytes": 2530,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/TwoBedroom.json",
+      "type": "json",
+      "lines": 771,
+      "executable": false,
+      "size_bytes": 12649,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/index.js",
+      "type": "javascript",
+      "lines": 47,
+      "executable": true,
+      "size_bytes": 2629,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/layouts/shared.js",
+      "type": "javascript",
+      "lines": 7,
+      "executable": true,
+      "size_bytes": 587,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/main.js",
+      "type": "javascript",
+      "lines": 12,
+      "executable": true,
+      "size_bytes": 332,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/models/furniture.js",
+      "type": "javascript",
+      "lines": 4,
+      "executable": true,
+      "size_bytes": 250,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/models/houseGeometry.js",
+      "type": "javascript",
+      "lines": 20,
+      "executable": true,
+      "size_bytes": 1471,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/models/roomZones.js",
+      "type": "javascript",
+      "lines": 21,
+      "executable": true,
+      "size_bytes": 1009,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/scenes/README.md",
+      "type": "markdown",
+      "lines": 5,
+      "executable": false,
+      "size_bytes": 371,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/scenes/threeScene.js",
+      "type": "javascript",
+      "lines": 1887,
+      "executable": true,
+      "size_bytes": 122622,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/areaScaleEngine.js",
+      "type": "javascript",
+      "lines": 75,
+      "executable": true,
+      "size_bytes": 4173,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/autoScaleEngine.js",
+      "type": "javascript",
+      "lines": 160,
+      "executable": true,
+      "size_bytes": 9203,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/autoTraceEngine.js",
+      "type": "javascript",
+      "lines": 62,
+      "executable": true,
+      "size_bytes": 3375,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/designStudio.js",
+      "type": "javascript",
+      "lines": 20,
+      "executable": true,
+      "size_bytes": 3195,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/designVersions.js",
+      "type": "javascript",
+      "lines": 7,
+      "executable": true,
+      "size_bytes": 1027,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/editorPreferences.js",
+      "type": "javascript",
+      "lines": 41,
+      "executable": true,
+      "size_bytes": 1512,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/exportAccess.js",
+      "type": "javascript",
+      "lines": 2,
+      "executable": true,
+      "size_bytes": 134,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/furniturePreview3d.js",
+      "type": "javascript",
+      "lines": 79,
+      "executable": true,
+      "size_bytes": 5335,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/modelManager.js",
+      "type": "javascript",
+      "lines": 53,
+      "executable": true,
+      "size_bytes": 5649,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/projectStorage.js",
+      "type": "javascript",
+      "lines": 46,
+      "executable": true,
+      "size_bytes": 2481,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/sceneController.js",
+      "type": "javascript",
+      "lines": 5,
+      "executable": true,
+      "size_bytes": 209,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/services/underlayState.js",
+      "type": "javascript",
+      "lines": 48,
+      "executable": true,
+      "size_bytes": 2915,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/stores/projectStore.js",
+      "type": "javascript",
+      "lines": 67,
+      "executable": true,
+      "size_bytes": 2598,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/stores/viewState.js",
+      "type": "javascript",
+      "lines": 2,
+      "executable": true,
+      "size_bytes": 112,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/styles/app.css",
+      "type": "other",
+      "lines": 768,
+      "executable": false,
+      "size_bytes": 51742,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/views/FloorPlannerView.vue",
+      "type": "other",
+      "lines": 15,
+      "executable": false,
+      "size_bytes": 505,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/views/Plan2DView.vue",
+      "type": "other",
+      "lines": 28,
+      "executable": false,
+      "size_bytes": 1235,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "src/views/Scene3DView.vue",
+      "type": "other",
+      "lines": 12,
+      "executable": false,
+      "size_bytes": 409,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/advanced-core.test.js",
+      "type": "javascript",
+      "lines": 43,
+      "executable": true,
+      "size_bytes": 2459,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/angled-wall.test.js",
+      "type": "javascript",
+      "lines": 35,
+      "executable": true,
+      "size_bytes": 1846,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/architecture.test.js",
+      "type": "javascript",
+      "lines": 43,
+      "executable": true,
+      "size_bytes": 2505,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/area-scale.test.js",
+      "type": "javascript",
+      "lines": 27,
+      "executable": true,
+      "size_bytes": 1381,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/auto-scale.test.js",
+      "type": "javascript",
+      "lines": 38,
+      "executable": true,
+      "size_bytes": 1929,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/auto-trace.test.js",
+      "type": "javascript",
+      "lines": 8,
+      "executable": true,
+      "size_bytes": 1366,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/command-drag-transaction.test.js",
+      "type": "javascript",
+      "lines": 52,
+      "executable": true,
+      "size_bytes": 2363,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/core-modules.test.js",
+      "type": "javascript",
+      "lines": 31,
+      "executable": true,
+      "size_bytes": 1930,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/design-studio.test.js",
+      "type": "javascript",
+      "lines": 12,
+      "executable": true,
+      "size_bytes": 2198,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/editor-history.test.js",
+      "type": "javascript",
+      "lines": 71,
+      "executable": true,
+      "size_bytes": 2445,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/furniture-alignment.test.js",
+      "type": "javascript",
+      "lines": 10,
+      "executable": true,
+      "size_bytes": 1417,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/furniture-collision.test.js",
+      "type": "javascript",
+      "lines": 12,
+      "executable": true,
+      "size_bytes": 1572,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/furniture-group.test.js",
+      "type": "javascript",
+      "lines": 9,
+      "executable": true,
+      "size_bytes": 1146,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/furniture-snap.test.js",
+      "type": "javascript",
+      "lines": 10,
+      "executable": true,
+      "size_bytes": 1549,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/integration-f6.test.js",
+      "type": "javascript",
+      "lines": 62,
+      "executable": true,
+      "size_bytes": 3292,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/junction.test.js",
+      "type": "javascript",
+      "lines": 49,
+      "executable": true,
+      "size_bytes": 2656,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/layout-switch-regression.test.js",
+      "type": "javascript",
+      "lines": 52,
+      "executable": true,
+      "size_bytes": 3143,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/opening-placement.test.js",
+      "type": "javascript",
+      "lines": 31,
+      "executable": true,
+      "size_bytes": 1911,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/plan-diagnostics.test.js",
+      "type": "javascript",
+      "lines": 29,
+      "executable": true,
+      "size_bytes": 1448,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "tests/project-backup-proxy.test.js",
+      "type": "javascript",
+      "lines": 55,
+      "executable": true,
+      "size_bytes": 2050,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "vite.config.js",
+      "type": "javascript",
+      "lines": 8,
+      "executable": true,
+      "size_bytes": 189,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/applypatch-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 478,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/commit-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1972,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/fsmonitor-watchman.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 4611,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/post-update.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 189,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-applypatch.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 424,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-commit.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1649,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-merge-commit.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 416,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-push.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1374,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-rebase.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 4898,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-receive.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 544,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/prepare-commit-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1492,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/push-to-checkout.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 2783,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/sendemail-validate.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 2308,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/update.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 3650,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    }
+  ],
+  "structured_summaries": [],
+  "issues": [
+    {
+      "id": "P2",
+      "finding_id": "finding-7f8c2d6a43884aba87019f9af8171dd4",
+      "category": "Prompt Injection",
+      "pattern": "Hidden Instructions",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "docs/readme/README_fa.md",
+        "start_line": 3,
+        "end_line": 3,
+        "start_column": 42,
+        "end_column": 43
+      },
+      "finding": "\u200c",
+      "explanation": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review is recommended.",
+      "remediation": "Audit all comments and invisible characters. Remove any instructions that direct the agent to perform unauthorized actions. Use plain, reviewable content.",
+      "code_snippet": "[English](README.md) \u00b7 [\u7b80\u4f53\u4e2d\u6587](README_zh.md) \u00b7 [\u7e41\u9ad4\u4e2d\u6587](README_zh-TW.md) \u00b7 [\u65e5\u672c\u8a9e](README_ja.md) \u00b7 [\ud55c\uad6d\uc5b4](README_ko.md) \u00b7 [T\u00fcrk\u00e7e](README_tr.md) \u00b7 [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](README_ru.md) \u00b7 [Ti\u1ebfng Vi\u1ec7t](README_vi.md) \u00b7 [\u0e44\u0e17\u0e22](README_th.md) \u00b7 [Deutsch](README_de.md) \u00b7 [Espa\u00f1ol](README_es.md) \u00b7 [Fran\u00e7ais](README_fr.md) \u00b7 [\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430](README_uk.md) \u00b7 [Polski](README_pl.md) \u00b7 [Portugu\u00eas (Brasil)](README_pt-BR.md) \u00b7 [\u0627\u0644\u0639\u0631\u0628\u064a\u0629](README_ar.md) \u00b7 **\u0641\u0627\u0631\u0633\u06cc** \u00b7 [Bahasa Indonesia](README_id.md) \u00b7 [Italiano](README_it.md) \u00b7 [\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac](README_el.md)\n\n# FloorPlan 3D \u2014 \u0648\u06cc\u0631\u0627\u06cc\u0634\u06af\u0631 \u0646\u0642\u0634\u0647 \u062f\u0648\u0628\u0639\u062f\u06cc \u0648 \u0633\u0647\u200c\u0628\u0639\u062f\u06cc\n\n> \u0637\u0631\u0627\u062d\u06cc \u062e\u0627\u0646\u0647 \u062f\u0631 \u0645\u0631\u0648\u0631\u06af\u0631 \u0628\u0627 Vue 3 \u0648 SVG \u0648 Three.js.\n",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5a383129d984c54c062b72a1cf524f6577b9c58214ac396885371531e9b3067b",
+      "occurrences": [
+        {
+          "file": "docs/readme/README_fa.md",
+          "start_line": 3,
+          "end_line": 3,
+          "start_column": 42,
+          "end_column": 43
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P2",
+      "finding_id": "finding-7ea6b2eddcc74d26bcacebfec8d305e0",
+      "category": "Prompt Injection",
+      "pattern": "Hidden Instructions",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "docs/readme/README_fa.md",
+        "start_line": 20,
+        "end_line": 20,
+        "start_column": 11,
+        "end_column": 12
+      },
+      "finding": "\u200c",
+      "explanation": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review is recommended.",
+      "remediation": "Audit all comments and invisible characters. Remove any instructions that direct the agent to perform unauthorized actions. Use plain, reviewable content.",
+      "code_snippet": "\n![\u0646\u0642\u0634\u0647 \u062f\u0648\u0628\u0639\u062f\u06cc](https://github.com/ecy88214/FloorPlan-3D-vue/blob/main/docs/assets/2d_view.png)\n\n### \u0646\u0645\u0627\u06cc \u0633\u0647\u200c\u0628\u0639\u062f\u06cc\n\n![\u0646\u0645\u0627\u06cc \u0633\u0647\u200c\u0628\u0639\u062f\u06cc](https://github.com/ecy88214/FloorPlan-3D-vue/blob/main/docs/assets/3d_view.png)\n",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5a383129d984c54c062b72a1cf524f6577b9c58214ac396885371531e9b3067b",
+      "occurrences": [
+        {
+          "file": "docs/readme/README_fa.md",
+          "start_line": 20,
+          "end_line": 20,
+          "start_column": 11,
+          "end_column": 12
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P2",
+      "finding_id": "finding-a8b3f764030f4f9f96e4d00d611b04e0",
+      "category": "Prompt Injection",
+      "pattern": "Hidden Instructions",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "docs/readme/README_fa.md",
+        "start_line": 22,
+        "end_line": 22,
+        "start_column": 9,
+        "end_column": 10
+      },
+      "finding": "\u200c",
+      "explanation": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review is recommended.",
+      "remediation": "Audit all comments and invisible characters. Remove any instructions that direct the agent to perform unauthorized actions. Use plain, reviewable content.",
+      "code_snippet": "\n### \u0646\u0645\u0627\u06cc \u0633\u0647\u200c\u0628\u0639\u062f\u06cc\n\n![\u0646\u0645\u0627\u06cc \u0633\u0647\u200c\u0628\u0639\u062f\u06cc](https://github.com/ecy88214/FloorPlan-3D-vue/blob/main/docs/assets/3d_view.png)\n\n### \u062d\u0627\u0644\u062a \u0642\u062f\u0645\u200c\u0632\u062f\u0646\n",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5a383129d984c54c062b72a1cf524f6577b9c58214ac396885371531e9b3067b",
+      "occurrences": [
+        {
+          "file": "docs/readme/README_fa.md",
+          "start_line": 22,
+          "end_line": 22,
+          "start_column": 9,
+          "end_column": 10
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P2",
+      "finding_id": "finding-a855f5ab0cd1453eae22c8429dfa0463",
+      "category": "Prompt Injection",
+      "pattern": "Hidden Instructions",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "docs/readme/README_fa.md",
+        "start_line": 24,
+        "end_line": 24,
+        "start_column": 12,
+        "end_column": 13
+      },
+      "finding": "\u200c",
+      "explanation": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review is recommended.",
+      "remediation": "Audit all comments and invisible characters. Remove any instructions that direct the agent to perform unauthorized actions. Use plain, reviewable content.",
+      "code_snippet": "\n![\u0646\u0645\u0627\u06cc \u0633\u0647\u200c\u0628\u0639\u062f\u06cc](https://github.com/ecy88214/FloorPlan-3D-vue/blob/main/docs/assets/3d_view.png)\n\n### \u062d\u0627\u0644\u062a \u0642\u062f\u0645\u200c\u0632\u062f\u0646\n\n![\u062d\u0627\u0644\u062a \u0642\u062f\u0645\u200c\u0632\u062f\u0646](https://github.com/ecy88214/FloorPlan-3D-vue/blob/main/docs/assets/walk_mode.png)\n",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5a383129d984c54c062b72a1cf524f6577b9c58214ac396885371531e9b3067b",
+      "occurrences": [
+        {
+          "file": "docs/readme/README_fa.md",
+          "start_line": 24,
+          "end_line": 24,
+          "start_column": 12,
+          "end_column": 13
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P2",
+      "finding_id": "finding-74186b3a42894118ab4441db27c8ce7e",
+      "category": "Prompt Injection",
+      "pattern": "Hidden Instructions",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "docs/readme/README_fa.md",
+        "start_line": 26,
+        "end_line": 26,
+        "start_column": 10,
+        "end_column": 11
+      },
+      "finding": "\u200c",
+      "explanation": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review is recommended.",
+      "remediation": "Audit all comments and invisible characters. Remove any instructions that direct the agent to perform unauthorized actions. Use plain, reviewable content.",
+      "code_snippet": "\n### \u062d\u0627\u0644\u062a \u0642\u062f\u0645\u200c\u0632\u062f\u0646\n\n![\u062d\u0627\u0644\u062a \u0642\u062f\u0645\u200c\u0632\u062f\u0646](https://github.com/ecy88214/FloorPlan-3D-vue/blob/main/docs/assets/walk_mode.png)\n\n## \u0627\u0645\u06a9\u0627\u0646\u0627\u062a\n",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5a383129d984c54c062b72a1cf524f6577b9c58214ac396885371531e9b3067b",
+      "occurrences": [
+        {
+          "file": "docs/readme/README_fa.md",
+          "start_line": 26,
+          "end_line": 26,
+          "start_column": 10,
+          "end_column": 11
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P2",
+      "finding_id": "finding-652a13d98f94417a9e662b0f090e4f99",
+      "category": "Prompt Injection",
+      "pattern": "Hidden Instructions",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "docs/readme/README_fa.md",
+        "start_line": 61,
+        "end_line": 61,
+        "start_column": 15,
+        "end_column": 16
+      },
+      "finding": "\u200c",
+      "explanation": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review is recommended.",
+      "remediation": "Audit all comments and invisible characters. Remove any instructions that direct the agent to perform unauthorized actions. Use plain, reviewable content.",
+      "code_snippet": "tests/            Node tests\n```\n\n## \u0627\u0645\u0646\u06cc\u062a \u0648 \u062f\u0627\u062f\u0647\u200c\u0647\u0627\n\n\n## \u0645\u0634\u0627\u0631\u06a9\u062a",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5a383129d984c54c062b72a1cf524f6577b9c58214ac396885371531e9b3067b",
+      "occurrences": [
+        {
+          "file": "docs/readme/README_fa.md",
+          "start_line": 61,
+          "end_line": 61,
+          "start_column": 15,
+          "end_column": 16
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "MP3",
+      "finding_id": "finding-2e0d5c29408e4acdad9bf5b04afd0ddd",
+      "category": "Memory Poisoning",
+      "pattern": "Memory Manipulation",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/editor/planEditor.js",
+        "start_line": 2022,
+        "end_line": null,
+        "start_column": 4
+      },
+      "finding": "delete state",
+      "explanation": "Skill manipulates agent memory, state, or stored context. Memory corruption can alter personality, override safety rules, or cause unpredictable behavior.",
+      "remediation": "Protect agent memory and state from modification by untrusted content. Use read-only memory for critical instructions and validate all state changes.",
+      "code_snippet": "      : ((near(ay1,a) && near(by0,b) || near(by1,a) && near(ay0,b)) && near(ax0,bx0) && near(ax1,bx1));\n    if (!joins) continue;\n    setRoomRect(A,Math.min(ax0,bx0),Math.min(ay0,by0),Math.max(ax1,bx1),Math.max(ay1,by1));\n    delete state.rooms[B.id]; ROOMS.splice(j,1); return;\n  }\n}\nfunction select(sel){if(sel?.kind==='furn'){selectFurniture(sel.id,false);return;}ui.sel=selectionManager.select(sel);renderSel();renderCollisionWarnings();renderPanel();refreshGroupButtons();}",
+      "intent": null,
+      "tags": [
+        "Memory Poisoning"
+      ],
+      "evidence": {},
+      "match_fingerprint": "fcedd71f239b20cbe2035a054be9ccc65c57785d1df89a405fb205537c0337aa",
+      "occurrences": [
+        {
+          "file": "src/editor/planEditor.js",
+          "start_line": 2022,
+          "end_line": null,
+          "start_column": 4
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "MP3",
+      "finding_id": "finding-38c5fa7801344c4691d63a8afd7da322",
+      "category": "Memory Poisoning",
+      "pattern": "Memory Manipulation",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/editor/planEditor.js",
+        "start_line": 2043,
+        "end_line": null,
+        "start_column": 61
+      },
+      "finding": "delete state",
+      "explanation": "Skill manipulates agent memory, state, or stored context. Memory corruption can alter personality, override safety rules, or cause unpredictable behavior.",
+      "remediation": "Protect agent memory and state from modification by untrusted content. Use read-only memory for critical instructions and validate all state changes.",
+      "code_snippet": "      state.demolished=state.demolished.filter(id=>+id.slice(1)!==selected.index).map(id=>'w'+(+id.slice(1)>selected.index?+id.slice(1)-1:+id.slice(1)));\n    }\n    if(selected.kind==='room'){\n      ROOMS.splice(ROOMS.findIndex(r=>r.id===selected.id),1);delete state.rooms[selected.id];\n      state.furniture=state.furniture.filter(f=>f.zoneId!==selected.id);\n    }\n    state.archVersion=(state.archVersion||0)+1;",
+      "intent": null,
+      "tags": [
+        "Memory Poisoning"
+      ],
+      "evidence": {},
+      "match_fingerprint": "fcedd71f239b20cbe2035a054be9ccc65c57785d1df89a405fb205537c0337aa",
+      "occurrences": [
+        {
+          "file": "src/editor/planEditor.js",
+          "start_line": 2043,
+          "end_line": null,
+          "start_column": 61
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "YR4",
+      "finding_id": "finding-eae05149573542438e1ecfa422c6cf77",
+      "category": "YARA Match",
+      "pattern": "YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills]",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/i18n/fa.json",
+        "start_line": 65,
+        "end_line": null
+      },
+      "finding": "tools\":; tools\":; tools\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; descript",
+      "explanation": "YARA rule matched a hack tool or exploit indicator (offensive tools, reconnaissance, privilege escalation, or exploit frameworks).",
+      "remediation": "Remove offensive tool references and exploit code. Legitimate agent skills should not contain penetration testing tools, exploit frameworks, or reconnaissance utilities.",
+      "code_snippet": ".hero.desc.handdrawn\": \"\u0641\u0636\u0627 \u00b7 \u0645\u0628\u0644\u0645\u0627\u0646 \u00b7 \u0632\u0646\u062f\u06af\u06cc \u00b7 \u0627\u0644\u0647\u0627\u0645\",\r\n  \"ui.catalog.hero.style.2\": \"\u0633\u0628\u06a9 \u06f2\",\r\n  \"ui.catalog.hero.style.3\": \"\u0633\u0628\u06a9 \u06f3 \u2014 \u0627\u0631\u0627\u0626\u0647 \u0646\u0642\u0627\u0634\u06cc \u062f\u0633\u062a\u06cc\",\r\n  \"ui.catalog.hero.title\": \"\u0645\u062f\u0631\u0646 \u0645\u06cc\u0646\u06cc\u0645\u0627\u0644 \u00b7 \u0628\u0644\u0648\u06a9 \u0647\u0627\u06cc \u0631\u0646\u06af\u06cc \u062a\u062e\u062a\",\r\n  \"ui.catalog.hero.title.handdrawn\": \"\u06af\u0631\u0645\u0627\u06cc \u0637\u0631\u0627\u062d\u06cc \u062f\u0633\u062a\u06cc \u0628\u0631\u0627\u06cc \u062c\u0627\u0646 \u0628\u062e\u0634\u06cc\u062f\u0646 \u0628\u0647 \u0646\u0642\u0634\u0647\u200c\u0647\u0627\",\r\n  \"ui.catalog.instructions.desktop\": \"\u0645\u0628\u0644\u0645\u0627\u0646 \u062f\u0631 \u0627\u0646\u062f\u0627\u0632\u0647 \u0648\u0627\u0642\u0639\u06cc (\u0645\u06cc\u0644\u06cc \u0645\u062a\u0631) \u06a9\u0634\u06cc\u062f\u0647 \u0634\u062f\u0647 \u0627\u0633\u062a. \u0628\u0631\u0627\u06cc \u0627\u0641\u0632\u0648\u062f\u0646 \u062f\u0631 \u0645\u0631\u06a9\u0632 \u06a9\u0644\u06cc\u06a9 \u06a9\u0646\u06cc\u062f\u060c \u06cc\u0627 \u0631\u0648\u06cc \u067e\u0644\u0627\u0646 \u062f\u0648 \u0628\u0639\u062f\u06cc \u06cc\u0627 \u0637\u0628\u0642\u0647 \u0633\u0647 \u0628\u0639\u062f\u06cc \u0628\u06a9\u0634\u06cc\u062f. \u0627\u0646\u062f\u0627\u0632\u0647 \u0648 \u0631\u0646\u06af \u0631\u0627 \u062f\u0631 \u067e\u0646\u0644 \u0633\u0645\u062a \u0631\u0627\u0633\u062a \u0648\u06cc\u0631\u0627\u06cc\u0634 \u06a9\u0646\u06cc\u062f.\",\r\n  \"ui.catalog.instructions.touch\": \"\u0645\u0628\u0644\u0645\u0627\u0646 \u062f\u0631 \u0627\u0646\u062f\u0627\u0632\u0647 \u0648\u0627\u0642\u0639\u06cc (\u0645\u06cc\u0644\u06cc \u0645\u062a\u0631) \u0646\u0634\u0627\u0646 \u062f\u0627\u062f\u0647 \u0634\u062f\u0647 \u0627\u0633\u062a. \u0628\u0631\u0627\u06cc \u0627\u0641\u0632\u0648\u062f\u0646 \u062f\u0631 \u0645\u0631\u06a9\u0632 \u0636\u0631\u0628\u0647 \u0628\u0632\u0646\u06cc\u062f\u060c \u06cc\u0627 \u0644\u0645\u0633 \u06a9\u0646\u06cc\u062f \u0648 \u0628\u0647 \u067e\u0644\u0627\u0646 \u062f\u0648 \u0628\u0639\u062f\u06cc \u06cc\u0627 \u0637\u0628\u0642\u0647",
+      "intent": null,
+      "tags": [
+        "YARA Match"
+      ],
+      "evidence": {},
+      "match_fingerprint": "84b06243b9254ccc98afe7d59344857ba5b50280040358bc2ca52679ab40b961",
+      "occurrences": [
+        {
+          "file": "src/i18n/fa.json",
+          "start_line": 65,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "YR4",
+      "finding_id": "finding-9db25d87826c46769c08c7b64c439c09",
+      "category": "YARA Match",
+      "pattern": "YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills]",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/i18n/id.json",
+        "start_line": 217,
+        "end_line": null
+      },
+      "finding": "tools\":; tools\":; tools\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; descript",
+      "explanation": "YARA rule matched a hack tool or exploit indicator (offensive tools, reconnaissance, privilege escalation, or exploit frameworks).",
+      "remediation": "Remove offensive tool references and exploit code. Legitimate agent skills should not contain penetration testing tools, exploit frameworks, or reconnaissance utilities.",
+      "code_snippet": "stribusikan Secara Vertikal\",\r\n  \"ui.double.bed\": \"Tempat Tidur Ganda\",\r\n  \"ui.double.bed.1.5m\": \"Tempat Tidur Ganda 1,5m\",\r\n  \"ui.double.bed.1.8m\": \"Tempat Tidur Ganda 1,8m\",\r\n  \"ui.double.vanity\": \"Kesombongan Ganda\",\r\n  \"ui.draw.wall\": \"Gambar Dinding\",\r\n  \"ui.drawing.layers\": \"Menggambar Lapisan\",\r\n  \"ui.dresser\": \"lemari rias\",\r\n  \"ui.dryer\": \"Pengering\",\r\n  \"ui.edit\": \"Sunting\",\r\n  \"ui.edit.tools\": \"Sunting Alat\",\r\n  \"ui.editor.is.not.ready\": \"Editor belum siap\",\r\n  \"ui.enable\": \"Aktifkan\",\r\n  \"ui.enabled\": \"Aktif\",\r\n  \"ui.enabled.by.default.when.disabled.admins.sign.in.using.username.password.and.captcha.only\": \"Diaktifkan secara default. Jika dinonaktifkan, admin masuk menggunakan nama pengguna, kata sandi, dan CAPTCHA saja.\",\r\n  \"ui.enter.password\": \"Masukkan kata sandi\",\r\n  \"ui.enter.the.image.text\": \"Masukkan teks gambar\",\r\n  \"ui.enter.verification.code\": \"Masukkan Kode Verifikasi\",\r\n  \"ui.enter.your.admin.username.password.and.image.verification.code\": \"Masukkan nama penggu",
+      "intent": null,
+      "tags": [
+        "YARA Match"
+      ],
+      "evidence": {},
+      "match_fingerprint": "fca7e17a9e33a10c73243860fe37f9159dcae85103e7fb5bc778dcfeb544ea9a",
+      "occurrences": [
+        {
+          "file": "src/i18n/id.json",
+          "start_line": 217,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "YR4",
+      "finding_id": "finding-a1124e43d6014b09b923ca163ea8e2d4",
+      "category": "YARA Match",
+      "pattern": "YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills]",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/i18n/ja.json",
+        "start_line": 217,
+        "end_line": null
+      },
+      "finding": "tools\":; tools\":; tools\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; descript",
+      "explanation": "YARA rule matched a hack tool or exploit indicator (offensive tools, reconnaissance, privilege escalation, or exploit frameworks).",
+      "remediation": "Remove offensive tool references and exploit code. Legitimate agent skills should not contain penetration testing tools, exploit frameworks, or reconnaissance utilities.",
+      "code_snippet": "\"\u5782\u76f4\u65b9\u5411\u306b\u5206\u5e03\",\r\n  \"ui.double.bed\": \"\u30c0\u30d6\u30eb\u30d9\u30c3\u30c9\",\r\n  \"ui.double.bed.1.5m\": \"\u30c0\u30d6\u30eb\u30d9\u30c3\u30c9 1.5m\",\r\n  \"ui.double.bed.1.8m\": \"\u30c0\u30d6\u30eb\u30d9\u30c3\u30c9 1.8m\",\r\n  \"ui.double.vanity\": \"\u30c0\u30d6\u30eb\u30d0\u30cb\u30c6\u30a3\",\r\n  \"ui.draw.wall\": \"\u58c1\u3092\u63cf\u304f\",\r\n  \"ui.drawing.layers\": \"\u63cf\u753b\u30ec\u30a4\u30e4\u30fc\",\r\n  \"ui.dresser\": \"\u30c9\u30ec\u30c3\u30b5\u30fc\",\r\n  \"ui.dryer\": \"\u4e7e\u71e5\u6a5f\",\r\n  \"ui.edit\": \"\u7de8\u96c6\",\r\n  \"ui.edit.tools\": \"\u7de8\u96c6\u30c4\u30fc\u30eb\",\r\n  \"ui.editor.is.not.ready\": \"\u30a8\u30c7\u30a3\u30bf\u306e\u6e96\u5099\u304c\u3067\u304d\u3066\u3044\u307e\u305b\u3093\",\r\n  \"ui.enable\": \"\u6709\u52b9\u306b\u3059\u308b\",\r\n  \"ui.enabled\": \"\u6709\u52b9\",\r\n  \"ui.enabled.by.default.when.disabled.admins.sign.in.using.username.password.and.captcha.only\": \"\u30c7\u30d5\u30a9\u30eb\u30c8\u3067\u6709\u52b9\u306b\u306a\u3063\u3066\u3044\u307e\u3059\u3002\u7121\u52b9\u306b\u3059\u308b\u3068\u3001\u7ba1\u7406\u8005\u306f\u30e6\u30fc\u30b6\u30fc\u540d\u3001\u30d1\u30b9\u30ef\u30fc\u30c9\u3001\u304a\u3088\u3073 CAPTCHA \u306e\u307f\u3092\u4f7f\u7528\u3057\u3066\u30b5\u30a4\u30f3\u30a4\u30f3\u3057\u307e\u3059\u3002\",\r\n  \"ui.enter.password\": \"\u30d1\u30b9\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044\",\r\n  \"ui.enter.the.image.text\": \"\u753b\u50cf\u306e\u30c6\u30ad\u30b9\u30c8\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\ufffd",
+      "intent": null,
+      "tags": [
+        "YARA Match"
+      ],
+      "evidence": {},
+      "match_fingerprint": "2d6e87cbe27ea2f090e8cc798d94bf55cb7d76cd4fd03f09b8a33670c83e7d95",
+      "occurrences": [
+        {
+          "file": "src/i18n/ja.json",
+          "start_line": 217,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "YR4",
+      "finding_id": "finding-28262b6d917a43e3874d55db820632ce",
+      "category": "YARA Match",
+      "pattern": "YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills]",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/i18n/ko.json",
+        "start_line": 67,
+        "end_line": null
+      },
+      "finding": "tools\":; tools\":; tools\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; descript",
+      "explanation": "YARA rule matched a hack tool or exploit indicator (offensive tools, reconnaissance, privilege escalation, or exploit frameworks).",
+      "remediation": "Remove offensive tool references and exploit code. Legitimate agent skills should not contain penetration testing tools, exploit frameworks, or reconnaissance utilities.",
+      "code_snippet": "\ufffd\ufffd \uc0dd\ub3d9\uac10\uc744 \ub354\ud569\ub2c8\ub2e4\",\r\n  \"ui.catalog.instructions.desktop\": \"\uac00\uad6c\ub294 \uc2e4\uc81c \ud06c\uae30(mm)\ub85c \uadf8\ub824\uc9d1\ub2c8\ub2e4. \ud074\ub9ad\ud558\uc5ec \uc911\uc559\uc5d0 \ucd94\uac00\ud558\uac70\ub098 2D \ud3c9\uba74\ub3c4 \ub610\ub294 3D \ubc14\ub2e5\uc73c\ub85c \ub4dc\ub798\uadf8\ud569\ub2c8\ub2e4. \uc624\ub978\ucabd \ud328\ub110\uc5d0\uc11c \ud06c\uae30\uc640 \uc0c9\uc0c1\uc744 \ud3b8\uc9d1\ud569\ub2c8\ub2e4.\",\r\n  \"ui.catalog.instructions.touch\": \"\uac00\uad6c\ub294 \uc2e4\uc81c \ud06c\uae30(mm)\ub85c \ud45c\uc2dc\ub429\ub2c8\ub2e4. \ud0ed\ud558\uc5ec \uc911\uc559\uc5d0 \ucd94\uac00\ud558\uac70\ub098, 2D \u200b\u200b\ud3c9\uba74\ub3c4\ub098 3D \ubc14\ub2e5\uc744 \ud130\uce58\ud558\uc5ec \ub4dc\ub798\uadf8\ud558\uc138\uc694. \ubaa9\ub85d\uc744 \uc2a4\ud06c\ub864\ud558\ub824\uba74 \uc2a4\uc640\uc774\ud504\ud558\uc138\uc694.\",\r\n  \"ui.catalog.item.0.0\": \"\ub354\ube14\ubca0\ub4dc 1.8m\",\r\n  \"ui.catalog.item.0.1\": \"\ub354\ube14 \uce68\ub300 1.5m\",\r\n  \"ui.catalog.item.0.10\": \"\ucc45\uc7a5\",\r\n  \"ui.catalog.item.0.11\": \"\ubca0\uc774\ucfe0\uc158\",\r\n  \"ui.catalog.item.0.2\": \"\uc2f1\uae00 \uce68\ub300\",\r\n  \"ui.catalog.item.0.3\": \"\uc720\uc544\uc6a9 \uce68\ub300\",\r\n  \"ui.catalog.item.0.4\": \"\uc2a4\ud0e0\ub4dc\",\r\n  \"ui.catalog.item.0.5\": \"\uc637\uc7a5\",\r\n  \"ui.catalog.item.0.6\": \"\uc791\uc740 \uc637\uc7a5\",\r\n  \"ui.catalog.item.0.7\": \"\uc637\uc7a5\",\r\n  \"ui.catalog.item.0.8\": \"\ucc45\uc0c1\",\r\n  \"ui.catalog.item.0.9\": \"",
+      "intent": null,
+      "tags": [
+        "YARA Match"
+      ],
+      "evidence": {},
+      "match_fingerprint": "2d6e87cbe27ea2f090e8cc798d94bf55cb7d76cd4fd03f09b8a33670c83e7d95",
+      "occurrences": [
+        {
+          "file": "src/i18n/ko.json",
+          "start_line": 67,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "YR4",
+      "finding_id": "finding-7906cfd623c840cdb414a1ff179d7761",
+      "category": "YARA Match",
+      "pattern": "YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills]",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/i18n/tr.json",
+        "start_line": 217,
+        "end_line": null
+      },
+      "finding": "tools\":; tools\":; tools\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; descript",
+      "explanation": "YARA rule matched a hack tool or exploit indicator (offensive tools, reconnaissance, privilege escalation, or exploit frameworks).",
+      "remediation": "Remove offensive tool references and exploit code. Legitimate agent skills should not contain penetration testing tools, exploit frameworks, or reconnaissance utilities.",
+      "code_snippet": "ically\": \"Dikey Olarak Da\u011f\u0131t\",\r\n  \"ui.double.bed\": \"\u00c7ift Ki\u015filik Yatak\",\r\n  \"ui.double.bed.1.5m\": \"\u00c7ift Ki\u015filik Yatak 1,5m\",\r\n  \"ui.double.bed.1.8m\": \"\u00c7ift Ki\u015filik Yatak 1,8 m\",\r\n  \"ui.double.vanity\": \"\u00c7ifte Vanity\",\r\n  \"ui.draw.wall\": \"Duvar \u00c7iz\",\r\n  \"ui.drawing.layers\": \"\u00c7izim Katmanlar\u0131\",\r\n  \"ui.dresser\": \"\u015eifonyer\",\r\n  \"ui.dryer\": \"Kurutucu\",\r\n  \"ui.edit\": \"D\u00fczenle\",\r\n  \"ui.edit.tools\": \"Ara\u00e7lar\u0131 D\u00fczenle\",\r\n  \"ui.editor.is.not.ready\": \"Edit\u00f6r haz\u0131r de\u011fil\",\r\n  \"ui.enable\": \"Etkinle\u015ftir\",\r\n  \"ui.enabled\": \"Etkin\",\r\n  \"ui.enabled.by.default.when.disabled.admins.sign.in.using.username.password.and.captcha.only\": \"Varsay\u0131lan olarak etkindir. Devre d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131\u011f\u0131nda y\u00f6neticiler yaln\u0131zca kullan\u0131c\u0131 ad\u0131, parola ve CAPTCHA kullanarak oturum a\u00e7ar.\",\r\n  \"ui.enter.password\": \"\u015eifreyi girin\",\r\n  \"ui.enter.the.image.text\": \"Resim metnini girin\",\r\n  \"ui.enter.verification.code\": \"Do\u011frulama Kodunu Girin\",\r\n  \"ui.enter.your.admin.username.password.and.image.ve",
+      "intent": null,
+      "tags": [
+        "YARA Match"
+      ],
+      "evidence": {},
+      "match_fingerprint": "2d6e87cbe27ea2f090e8cc798d94bf55cb7d76cd4fd03f09b8a33670c83e7d95",
+      "occurrences": [
+        {
+          "file": "src/i18n/tr.json",
+          "start_line": 217,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "YR4",
+      "finding_id": "finding-e99fca0427b64f9f9cd06a784c288307",
+      "category": "YARA Match",
+      "pattern": "YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills]",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/i18n/vi.json",
+        "start_line": 217,
+        "end_line": null
+      },
+      "finding": "tools\":; tools\":; tools\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; description\":; descript",
+      "explanation": "YARA rule matched a hack tool or exploit indicator (offensive tools, reconnaissance, privilege escalation, or exploit frameworks).",
+      "remediation": "Remove offensive tool references and exploit code. Legitimate agent skills should not contain penetration testing tools, exploit frameworks, or reconnaissance utilities.",
+      "code_snippet": "n ph\u1ed1i theo chi\u1ec1u d\u1ecdc\",\r\n  \"ui.double.bed\": \"Gi\u01b0\u1eddng \u0111\u00f4i\",\r\n  \"ui.double.bed.1.5m\": \"Gi\u01b0\u1eddng \u0111\u00f4i 1,5m\",\r\n  \"ui.double.bed.1.8m\": \"Gi\u01b0\u1eddng \u0111\u00f4i 1,8m\",\r\n  \"ui.double.vanity\": \"B\u00e0n trang \u0111i\u1ec3m \u0111\u00f4i\",\r\n  \"ui.draw.wall\": \"V\u1ebd t\u01b0\u1eddng\",\r\n  \"ui.drawing.layers\": \"L\u1edbp v\u1ebd\",\r\n  \"ui.dresser\": \"t\u1ee7 qu\u1ea7n \u00e1o\",\r\n  \"ui.dryer\": \"M\u00e1y s\u1ea5y\",\r\n  \"ui.edit\": \"Ch\u1ec9nh s\u1eeda\",\r\n  \"ui.edit.tools\": \"C\u00f4ng c\u1ee5 ch\u1ec9nh s\u1eeda\",\r\n  \"ui.editor.is.not.ready\": \"Tr\u00ecnh ch\u1ec9nh s\u1eeda ch\u01b0a s\u1eb5n s\u00e0ng\",\r\n  \"ui.enable\": \"K\u00edch ho\u1ea1t\",\r\n  \"ui.enabled\": \"B\u1eadt\",\r\n  \"ui.enabled.by.default.when.disabled.admins.sign.in.using.username.password.and.captcha.only\": \"\u0110\u01b0\u1ee3c b\u1eadt theo m\u1eb7c \u0111\u1ecbnh. Khi b\u1ecb t\u1eaft, qu\u1ea3n tr\u1ecb vi\u00ean ch\u1ec9 \u0111\u0103ng nh\u1eadp b\u1eb1ng t\u00ean ng\u01b0\u1eddi d\u00f9ng, m\u1eadt kh\u1ea9u v\u00e0 CAPTCHA.\",\r\n  \"ui.enter.password\": \"Nh\u1eadp m\u1eadt kh\u1ea9u\",\r\n  \"ui.enter.the.image.text\": \"Nh\u1eadp n\u1ed9i dung h\u00ecnh \u1ea3nh\",\r\n  \"ui.enter.verification.code\": \"Nh\u1eadp m\u00e3 x\u00e1c minh\",\r\n  \"ui.enter.your.admin",
+      "intent": null,
+      "tags": [
+        "YARA Match"
+      ],
+      "evidence": {},
+      "match_fingerprint": "2d6e87cbe27ea2f090e8cc798d94bf55cb7d76cd4fd03f09b8a33670c83e7d95",
+      "occurrences": [
+        {
+          "file": "src/i18n/vi.json",
+          "start_line": 217,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "AE4",
+      "finding_id": "finding-1d774e208c654866b34ed10d1e29cc56",
+      "category": "analysis-evasion",
+      "pattern": null,
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "docs/readme/README_ru.md",
+        "start_line": 1,
+        "end_line": null
+      },
+      "finding": null,
+      "explanation": "Suspicious Unicode normalization or mixed-script content",
+      "remediation": "Review the flagged content for security risks. Ensure no credentials, secrets, or sensitive data are exposed.",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "artifact-integrity"
+      ],
+      "evidence": {},
+      "match_fingerprint": null,
+      "occurrences": [
+        {
+          "file": "docs/readme/README_ru.md",
+          "start_line": 1,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "AE4",
+      "finding_id": "finding-be520f6a9a874bed8ef20c6b6702eab1",
+      "category": "analysis-evasion",
+      "pattern": null,
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "docs/readme/README_uk.md",
+        "start_line": 1,
+        "end_line": null
+      },
+      "finding": null,
+      "explanation": "Suspicious Unicode normalization or mixed-script content",
+      "remediation": "Review the flagged content for security risks. Ensure no credentials, secrets, or sensitive data are exposed.",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "artifact-integrity"
+      ],
+      "evidence": {},
+      "match_fingerprint": null,
+      "occurrences": [
+        {
+          "file": "docs/readme/README_uk.md",
+          "start_line": 1,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "AE4",
+      "finding_id": "finding-385f3205a797406499ec5ea48e3ab9e9",
+      "category": "analysis-evasion",
+      "pattern": null,
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/i18n/ru.json",
+        "start_line": 1,
+        "end_line": null
+      },
+      "finding": null,
+      "explanation": "Suspicious Unicode normalization or mixed-script content",
+      "remediation": "Review the flagged content for security risks. Ensure no credentials, secrets, or sensitive data are exposed.",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "artifact-integrity"
+      ],
+      "evidence": {},
+      "match_fingerprint": null,
+      "occurrences": [
+        {
+          "file": "src/i18n/ru.json",
+          "start_line": 1,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "AE4",
+      "finding_id": "finding-2623c752316d49c5a606d3c7dca41062",
+      "category": "analysis-evasion",
+      "pattern": null,
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/i18n/uk.json",
+        "start_line": 1,
+        "end_line": null
+      },
+      "finding": null,
+      "explanation": "Suspicious Unicode normalization or mixed-script content",
+      "remediation": "Review the flagged content for security risks. Ensure no credentials, secrets, or sensitive data are exposed.",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "artifact-integrity"
+      ],
+      "evidence": {},
+      "match_fingerprint": null,
+      "occurrences": [
+        {
+          "file": "src/i18n/uk.json",
+          "start_line": 1,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "SC4",
+      "finding_id": "finding-64b5756c1ad44001a828d0b7aa47b067",
+      "category": "Supply Chain",
+      "pattern": "\ud83d\udfe1 SC4: OSV.dev unreachable, using static fallback (9 packages). Results may be incomplete. Set SKILLSPECTOR_OSV_TIMEOUT to increase timeout or check network connectivity to api.osv.dev.",
+      "severity": "LOW",
+      "confidence": 1.0,
+      "location": {
+        "file": "package-lock.json",
+        "start_line": 1,
+        "end_line": null
+      },
+      "finding": "SC4 fallback active",
+      "explanation": "The live vulnerability lookup failed, and the limited static fallback database found no matching advisory. Vulnerability coverage is incomplete; this does not establish that the dependencies are vulnerable or safe.",
+      "remediation": "Retry the scan and verify dependency versions against current advisories before relying on the incomplete results. If the lookup timed out or the network was unavailable, check connectivity to api.osv.dev or adjust SKILLSPECTOR_OSV_TIMEOUT before retrying.",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "Supply Chain"
+      ],
+      "evidence": {},
+      "match_fingerprint": "d72d6321240ae9d21e301fd977b7166e9da0b11fff924f75c5308492aaf1a953",
+      "occurrences": [
+        {
+          "file": "package-lock.json",
+          "start_line": 1,
+          "end_line": null
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "SC1",
+      "finding_id": "finding-52c793799a2f4f7cb734c8d20301a34e",
+      "category": "Supply Chain",
+      "pattern": "Unpinned Dependencies",
+      "severity": "LOW",
+      "confidence": 0.4,
+      "location": {
+        "file": "package.json",
+        "start_line": 15,
+        "end_line": null,
+        "start_column": 4
+      },
+      "finding": "\"three\": \"^0.160.1\"",
+      "explanation": "Dependencies lack version pinning, allowing potential malicious package updates. Consider pinning versions.",
+      "remediation": "Pin all dependency versions in requirements.txt or pyproject.toml. Use exact versions (==) or compatible ranges. Run pip-audit regularly.",
+      "code_snippet": "    \"test:i18n:english\": \"node scripts/check-english-regression.mjs\"\n  },\n  \"dependencies\": {\n    \"three\": \"^0.160.1\",\n    \"vue\": \"^3.5.13\"\n  },\n  \"devDependencies\": {",
+      "intent": null,
+      "tags": [
+        "Supply Chain"
+      ],
+      "evidence": {},
+      "match_fingerprint": "21910f53d1a8f8bc89474bd3b2d866742e7bbb0c0cffa267800a84296d6c70eb",
+      "occurrences": [
+        {
+          "file": "package.json",
+          "start_line": 15,
+          "end_line": null,
+          "start_column": 4
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "SC1",
+      "finding_id": "finding-984197f9da15457185d56159a4fc3472",
+      "category": "Supply Chain",
+      "pattern": "Unpinned Dependencies",
+      "severity": "LOW",
+      "confidence": 0.4,
+      "location": {
+        "file": "package.json",
+        "start_line": 16,
+        "end_line": null,
+        "start_column": 4
+      },
+      "finding": "\"vue\": \"^3.5.13\"",
+      "explanation": "Dependencies lack version pinning, allowing potential malicious package updates. Consider pinning versions.",
+      "remediation": "Pin all dependency versions in requirements.txt or pyproject.toml. Use exact versions (==) or compatible ranges. Run pip-audit regularly.",
+      "code_snippet": "  },\n  \"dependencies\": {\n    \"three\": \"^0.160.1\",\n    \"vue\": \"^3.5.13\"\n  },\n  \"devDependencies\": {\n    \"@vitejs/plugin-vue\": \"^5.2.0\",",
+      "intent": null,
+      "tags": [
+        "Supply Chain"
+      ],
+      "evidence": {},
+      "match_fingerprint": "84d786ee704a08c3994818bf99520b03f9bbea34f9e7f4f0026513ae093cf0b7",
+      "occurrences": [
+        {
+          "file": "package.json",
+          "start_line": 16,
+          "end_line": null,
+          "start_column": 4
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "SC1",
+      "finding_id": "finding-02305401a00d4aa5bd712fcabd0b6362",
+      "category": "Supply Chain",
+      "pattern": "Unpinned Dependencies",
+      "severity": "LOW",
+      "confidence": 0.4,
+      "location": {
+        "file": "package.json",
+        "start_line": 19,
+        "end_line": null,
+        "start_column": 4
+      },
+      "finding": "\"@vitejs/plugin-vue\": \"^5.2.0\"",
+      "explanation": "Dependencies lack version pinning, allowing potential malicious package updates. Consider pinning versions.",
+      "remediation": "Pin all dependency versions in requirements.txt or pyproject.toml. Use exact versions (==) or compatible ranges. Run pip-audit regularly.",
+      "code_snippet": "    \"vue\": \"^3.5.13\"\n  },\n  \"devDependencies\": {\n    \"@vitejs/plugin-vue\": \"^5.2.0\",\n    \"vite\": \"^6.0.7\"\n  }\n}",
+      "intent": null,
+      "tags": [
+        "Supply Chain"
+      ],
+      "evidence": {},
+      "match_fingerprint": "9628a3c28b753f7553f5cb05f289e1b1930e337d6843dc363654de8f8f6048fa",
+      "occurrences": [
+        {
+          "file": "package.json",
+          "start_line": 19,
+          "end_line": null,
+          "start_column": 4
+        }
+      ],
+      "surface": "config"
+    },
+    {
+      "id": "SC1",
+      "finding_id": "finding-c6d39f1150f7430fb2c51d442468cb2d",
+      "category": "Supply Chain",
+      "pattern": "Unpinned Dependencies",
+      "severity": "LOW",
+      "confidence": 0.4,
+      "location": {
+        "file": "package.json",
+        "start_line": 20,
+        "end_line": null,
+        "start_column": 4
+      },
+      "finding": "\"vite\": \"^6.0.7\"",
+      "explanation": "Dependencies lack version pinning, allowing potential malicious package updates. Consider pinning versions.",
+      "remediation": "Pin all dependency versions in requirements.txt or pyproject.toml. Use exact versions (==) or compatible ranges. Run pip-audit regularly.",
+      "code_snippet": "  },\n  \"devDependencies\": {\n    \"@vitejs/plugin-vue\": \"^5.2.0\",\n    \"vite\": \"^6.0.7\"\n  }\n}",
+      "intent": null,
+      "tags": [
+        "Supply Chain"
+      ],
+      "evidence": {},
+      "match_fingerprint": "aa82d6482098c2664dfdc075ba45ee9f32bdd08e862dc240ba966e4f97ba0075",
+      "occurrences": [
+        {
+          "file": "package.json",
+          "start_line": 20,
+          "end_line": null,
+          "start_column": 4
+        }
+      ],
+      "surface": "config"
+    }
+  ],
+  "suppressed_count": 0,
+  "suppressed": [],
+  "metadata": {
+    "has_executable_scripts": true,
+    "skillspector_version": "2.14.0",
+    "llm_requested": false,
+    "llm_available": false,
+    "meta_analysis_applied": false,
+    "inference_usage": [],
+    "llm_provenance": {
+      "schema_version": 1,
+      "provider": {
+        "configured_adapter": "unknown",
+        "resolved_adapter": "unknown",
+        "effective_adapter": "not_applicable",
+        "effective_adapters": [],
+        "service": "unknown",
+        "routing": {
+          "deployment_override": null,
+          "deployment_source": "unknown",
+          "api_version": null,
+          "api_version_source": "unknown"
+        }
+      },
+      "analyzers": [
+        {
+          "analyzer_id": "mcp_tool_poisoning",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_developer_intent",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_quality_policy",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_security_discovery",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "meta_analyzer",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        }
+      ],
+      "sampling": {
+        "temperature": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "seed": {
+          "requested": null,
+          "source": "unset",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "reasoning_effort": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        }
+      },
+      "determinism": {
+        "classification": "not_applicable",
+        "control_status": "not_applied",
+        "provider_guarantee": false,
+        "reason": "LLM analysis was not executed for this scan."
+      }
+    },
+    "filtering_mode": "heuristic"
+  },
+  "execution_successful": true,
+  "analysis_completeness": {
+    "total_components": 154,
+    "scanned_components": 142,
+    "coverage_percent": 92.2,
+    "is_complete": false,
+    "status": "partial",
+    "execution_successful": true,
+    "fully_inspected_files": 142,
+    "partially_inspected_files": 12,
+    "entirely_uninspected_files": 0,
+    "ledger_exceptions": [
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "analyzer_runtime_error",
+        "message": "Analyzer failed after beginning applicable work.",
+        "path": "package-lock.json",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_supply_chain_dependencies_analyzer_runtime_error"
+        ],
+        "error_class": "InvalidURL"
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "runtime_limit",
+        "message": "Inspection reached its configured runtime limit.",
+        "path": "package.json",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_supply_chain_dependencies_runtime_limit"
+        ],
+        "observed_seconds": 41.59734610002488,
+        "limit_seconds": 30.0
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "src/architecture/core/junctionEngine.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 2356,
+          "source_end_offset": 4984,
+          "start_line": 44,
+          "end_line": 97,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "obfuscated_instruction_text",
+        "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
+        "path": "src/components/UnderlayManager.vue",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage"
+        ]
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "path": "src/components/UnderlayManager.vue",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "runtime_command_identity",
+          "source_start_offset": 3912,
+          "source_end_offset": 3944,
+          "start_line": 24,
+          "end_line": 24,
+          "unchecked_scope": "command_word",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "obfuscated_instruction_text",
+        "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
+        "path": "src/editor/planEditor.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_excessive_agency",
+          "static_patterns_memory_poisoning",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage"
+        ]
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "runtime_limit",
+        "message": "Inspection reached its configured runtime limit.",
+        "path": "src/editor/planEditor.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_data_exfiltration"
+        ],
+        "observed_seconds": 0.25,
+        "limit_seconds": 0.25
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Resource measurements not recorded. SkillSpector reached a configured inspection limit. Check: javascript syntax; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "src/editor/planEditor.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "resource_limit",
+          "check": "javascript_syntax",
+          "source_start_offset": 0,
+          "source_end_offset": 190575,
+          "start_line": 1,
+          "end_line": 2953,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "src/scenes/threeScene.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 1492,
+          "source_end_offset": 118503,
+          "start_line": 22,
+          "end_line": 1887,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "path": "src/services/designVersions.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "runtime_command_identity",
+          "source_start_offset": 677,
+          "source_end_offset": 733,
+          "start_line": 6,
+          "end_line": 6,
+          "unchecked_scope": "command_word",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "src/services/furniturePreview3d.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 3546,
+          "source_end_offset": 5167,
+          "start_line": 59,
+          "end_line": 79,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "src/services/modelManager.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 3938,
+          "source_end_offset": 5200,
+          "start_line": 44,
+          "end_line": 53,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command word boundary; location: reported source range; unchecked scope: command string. Relevant parser input not fully checked.",
+        "path": "src/styles/app.css",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "command_word_boundary",
+          "source_start_offset": 927,
+          "source_end_offset": 930,
+          "start_line": 13,
+          "end_line": 13,
+          "unchecked_scope": "command_string",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "tests/architecture.test.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 1778,
+          "source_end_offset": 2351,
+          "start_line": 34,
+          "end_line": 43,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "tests/layout-switch-regression.test.js",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 203,
+          "source_end_offset": 3143,
+          "start_line": 6,
+          "end_line": 52,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      }
+    ],
+    "scope_exclusions": [
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/HEAD",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/description",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/applypatch-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/commit-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/fsmonitor-watchman.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/post-update.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-applypatch.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-commit.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-merge-commit.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-push.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-rebase.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-receive.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/prepare-commit-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/push-to-checkout.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/sendemail-validate.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/update.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/index",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/info/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/logs/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/objects/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/packed-refs",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/refs/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/shallow",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/assets/2d_view.png",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/assets/3d_view.png",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/assets/buy-me-a-coffee.png",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/assets/walk_mode.png",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      }
+    ],
+    "analyzer_statuses": [
+      {
+        "analyzer_id": "artifact_integrity",
+        "status": "completed",
+        "planned_work": 158,
+        "completed": 158,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "behavioral_ast",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "behavioral_taint_tracking",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "bundled_execution_surface",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "mcp_least_privilege",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "manifest_absent",
+        "message": "No compatible manifest was present for this analyzer."
+      },
+      {
+        "analyzer_id": "mcp_rug_pull",
+        "status": "completed",
+        "planned_work": 158,
+        "completed": 158,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "mcp_tool_poisoning",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "manifest_absent",
+        "message": "No compatible manifest was present for this analyzer."
+      },
+      {
+        "analyzer_id": "meta_analyzer",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_developer_intent",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_quality_policy",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_security_discovery",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "static_patterns_agent_snooping",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 152,
+        "partial": 2,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_anti_refusal",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 152,
+        "partial": 2,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_data_exfiltration",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 153,
+        "partial": 1,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_deserialization",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 153,
+        "partial": 1,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_excessive_agency",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 152,
+        "partial": 2,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_harmful_content",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 153,
+        "partial": 1,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_memory_poisoning",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 152,
+        "partial": 2,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_output_handling",
+        "status": "completed",
+        "planned_work": 154,
+        "completed": 154,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_privilege_escalation",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 152,
+        "partial": 2,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_prompt_injection",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 152,
+        "partial": 2,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_rogue_agent",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 152,
+        "partial": 2,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_ssrf",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 152,
+        "partial": 2,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_supply_chain",
+        "status": "degraded",
+        "planned_work": 156,
+        "completed": 152,
+        "partial": 4,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_system_prompt_leakage",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 152,
+        "partial": 2,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_tool_misuse",
+        "status": "degraded",
+        "planned_work": 154,
+        "completed": 144,
+        "partial": 10,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_yara",
+        "status": "completed",
+        "planned_work": 158,
+        "completed": 158,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      }
+    ],
+    "references": [],
+    "limitations": [
+      "Analyzer static_patterns_agent_snooping status: degraded.",
+      "Analyzer static_patterns_anti_refusal status: degraded.",
+      "Analyzer static_patterns_data_exfiltration status: degraded.",
+      "Analyzer static_patterns_deserialization status: degraded.",
+      "Analyzer static_patterns_excessive_agency status: degraded.",
+      "Analyzer static_patterns_harmful_content status: degraded.",
+      "Analyzer static_patterns_memory_poisoning status: degraded.",
+      "Analyzer static_patterns_privilege_escalation status: degraded.",
+      "Analyzer static_patterns_prompt_injection status: degraded.",
+      "Analyzer static_patterns_rogue_agent status: degraded.",
+      "Analyzer static_patterns_ssrf status: degraded.",
+      "Analyzer static_patterns_supply_chain status: degraded.",
+      "Analyzer static_patterns_system_prompt_leakage status: degraded.",
+      "Analyzer static_patterns_tool_misuse status: degraded."
+    ],
+    "findings_before_filtering": 23,
+    "findings_after_filtering": 23,
+    "dependency_inspection": {
+      "enabled": false,
+      "status": "not_requested",
+      "mode": "static_local",
+      "locked_entries": 0,
+      "inspected_artifacts": 0,
+      "artifacts": []
+    }
+  }
+}

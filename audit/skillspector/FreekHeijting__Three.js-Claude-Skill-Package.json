@@ -1,0 +1,5339 @@
+{
+  "skill": {
+    "name": "unknown",
+    "source": "C:\\Users\\dwada\\Documents\\Default Project\\alder-residence-3d\\skills-quarantine\\FreekHeijting__Three.js-Claude-Skill-Package",
+    "scanned_at": "2026-12-29T16:44:31.530770+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "C:\\Users\\dwada\\Documents\\Default Project\\alder-residence-3d\\skills-quarantine\\FreekHeijting__Three.js-Claude-Skill-Package"
+    }
+  },
+  "risk_assessment": {
+    "score": 71,
+    "severity": "HIGH",
+    "recommendation": "DO_NOT_INSTALL",
+    "max_issue_severity": "HIGH"
+  },
+  "components": [
+    {
+      "path": ".git/config",
+      "type": "other",
+      "lines": 13,
+      "executable": false,
+      "size_bytes": 339,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "type": "other",
+      "lines": 2,
+      "executable": false,
+      "size_bytes": 50,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".github/workflows/auto-assign-issues.yml",
+      "type": "yaml",
+      "lines": 19,
+      "executable": false,
+      "size_bytes": 500,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".github/workflows/quality.yml",
+      "type": "yaml",
+      "lines": 5,
+      "executable": false,
+      "size_bytes": 169,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".gitignore",
+      "type": "other",
+      "lines": 24,
+      "executable": false,
+      "size_bytes": 235,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "CHANGELOG.md",
+      "type": "markdown",
+      "lines": 41,
+      "executable": false,
+      "size_bytes": 1852,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "CLAUDE.md",
+      "type": "markdown",
+      "lines": 253,
+      "executable": false,
+      "size_bytes": 11915,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "DECISIONS.md",
+      "type": "markdown",
+      "lines": 58,
+      "executable": false,
+      "size_bytes": 4611,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "HANDOFF.md",
+      "type": "markdown",
+      "lines": 42,
+      "executable": false,
+      "size_bytes": 1914,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "INDEX.md",
+      "type": "markdown",
+      "lines": 92,
+      "executable": false,
+      "size_bytes": 5433,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "LESSONS.md",
+      "type": "markdown",
+      "lines": 65,
+      "executable": false,
+      "size_bytes": 4065,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "LICENSE",
+      "type": "other",
+      "lines": 21,
+      "executable": false,
+      "size_bytes": 1096,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "OPEN-QUESTIONS.md",
+      "type": "markdown",
+      "lines": 33,
+      "executable": false,
+      "size_bytes": 1662,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "README.md",
+      "type": "markdown",
+      "lines": 159,
+      "executable": false,
+      "size_bytes": 7415,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "type": "markdown",
+      "lines": 74,
+      "executable": false,
+      "size_bytes": 2928,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "ROADMAP.md",
+      "type": "markdown",
+      "lines": 49,
+      "executable": false,
+      "size_bytes": 2163,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "SOURCES.md",
+      "type": "markdown",
+      "lines": 53,
+      "executable": false,
+      "size_bytes": 3637,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "START-PROMPT.md",
+      "type": "markdown",
+      "lines": 23,
+      "executable": false,
+      "size_bytes": 1091,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "WAY_OF_WORK.md",
+      "type": "markdown",
+      "lines": 123,
+      "executable": false,
+      "size_bytes": 4502,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "agents/openai.yaml",
+      "type": "yaml",
+      "lines": 6,
+      "executable": false,
+      "size_bytes": 271,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/masterplan/masterplan.md",
+      "type": "markdown",
+      "lines": 1540,
+      "executable": false,
+      "size_bytes": 71806,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/masterplan/raw-masterplan.md",
+      "type": "markdown",
+      "lines": 209,
+      "executable": false,
+      "size_bytes": 13362,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/research/b1-research-core.md",
+      "type": "markdown",
+      "lines": 1209,
+      "executable": false,
+      "size_bytes": 49670,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/research/b1-research-ecosystem.md",
+      "type": "markdown",
+      "lines": 1024,
+      "executable": false,
+      "size_bytes": 39711,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/research/b1-research-syntax.md",
+      "type": "markdown",
+      "lines": 966,
+      "executable": false,
+      "size_bytes": 44409,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/research/vooronderzoek-threejs-core.md",
+      "type": "markdown",
+      "lines": 1111,
+      "executable": false,
+      "size_bytes": 51484,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/research/vooronderzoek-threejs-ecosystem.md",
+      "type": "markdown",
+      "lines": 1011,
+      "executable": false,
+      "size_bytes": 49542,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/research/vooronderzoek-threejs-features.md",
+      "type": "markdown",
+      "lines": 1279,
+      "executable": false,
+      "size_bytes": 57099,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/research/vooronderzoek-threejs-geometry-materials.md",
+      "type": "markdown",
+      "lines": 1287,
+      "executable": false,
+      "size_bytes": 57648,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/social-preview-banner.html",
+      "type": "other",
+      "lines": 283,
+      "executable": false,
+      "size_bytes": 7810,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/social-preview.png",
+      "type": "other",
+      "lines": 1936,
+      "executable": false,
+      "size_bytes": 76787,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "docs/validation/validation-report.md",
+      "type": "markdown",
+      "lines": 143,
+      "executable": false,
+      "size_bytes": 8150,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "package.json",
+      "type": "json",
+      "lines": 50,
+      "executable": false,
+      "size_bytes": 3271,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+      "type": "markdown",
+      "lines": 466,
+      "executable": false,
+      "size_bytes": 13950,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 268,
+      "executable": false,
+      "size_bytes": 9021,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+      "type": "markdown",
+      "lines": 332,
+      "executable": false,
+      "size_bytes": 8635,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+      "type": "markdown",
+      "lines": 228,
+      "executable": false,
+      "size_bytes": 7201,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-scene-builder/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-scene-builder/SKILL.md",
+      "type": "markdown",
+      "lines": 295,
+      "executable": false,
+      "size_bytes": 13789,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-scene-builder/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 166,
+      "executable": false,
+      "size_bytes": 10955,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-scene-builder/references/examples.md",
+      "type": "markdown",
+      "lines": 247,
+      "executable": false,
+      "size_bytes": 10361,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-scene-builder/references/methods.md",
+      "type": "markdown",
+      "lines": 193,
+      "executable": false,
+      "size_bytes": 8053,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-math/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-math/SKILL.md",
+      "type": "markdown",
+      "lines": 258,
+      "executable": false,
+      "size_bytes": 10888,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-math/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 226,
+      "executable": false,
+      "size_bytes": 9078,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-math/references/examples.md",
+      "type": "markdown",
+      "lines": 247,
+      "executable": false,
+      "size_bytes": 8091,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-math/references/methods.md",
+      "type": "markdown",
+      "lines": 636,
+      "executable": false,
+      "size_bytes": 18370,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-raycaster/SKILL.md",
+      "type": "markdown",
+      "lines": 259,
+      "executable": false,
+      "size_bytes": 10152,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-raycaster/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 224,
+      "executable": false,
+      "size_bytes": 8754,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-raycaster/references/examples.md",
+      "type": "markdown",
+      "lines": 403,
+      "executable": false,
+      "size_bytes": 12070,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-raycaster/references/methods.md",
+      "type": "markdown",
+      "lines": 202,
+      "executable": false,
+      "size_bytes": 7146,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-renderer/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-renderer/SKILL.md",
+      "type": "markdown",
+      "lines": 315,
+      "executable": false,
+      "size_bytes": 11579,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-renderer/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 305,
+      "executable": false,
+      "size_bytes": 9355,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-renderer/references/examples.md",
+      "type": "markdown",
+      "lines": 331,
+      "executable": false,
+      "size_bytes": 10167,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-renderer/references/methods.md",
+      "type": "markdown",
+      "lines": 410,
+      "executable": false,
+      "size_bytes": 12009,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-scene-graph/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-scene-graph/SKILL.md",
+      "type": "markdown",
+      "lines": 347,
+      "executable": false,
+      "size_bytes": 12718,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-scene-graph/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 241,
+      "executable": false,
+      "size_bytes": 9412,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-scene-graph/references/examples.md",
+      "type": "markdown",
+      "lines": 303,
+      "executable": false,
+      "size_bytes": 7995,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-scene-graph/references/methods.md",
+      "type": "markdown",
+      "lines": 444,
+      "executable": false,
+      "size_bytes": 11706,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-performance/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-performance/SKILL.md",
+      "type": "markdown",
+      "lines": 404,
+      "executable": false,
+      "size_bytes": 14362,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-performance/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 239,
+      "executable": false,
+      "size_bytes": 7846,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-performance/references/examples.md",
+      "type": "markdown",
+      "lines": 262,
+      "executable": false,
+      "size_bytes": 7234,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-performance/references/methods.md",
+      "type": "markdown",
+      "lines": 218,
+      "executable": false,
+      "size_bytes": 5789,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-rendering/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-rendering/SKILL.md",
+      "type": "markdown",
+      "lines": 408,
+      "executable": false,
+      "size_bytes": 13048,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-rendering/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 219,
+      "executable": false,
+      "size_bytes": 7806,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-rendering/references/examples.md",
+      "type": "markdown",
+      "lines": 285,
+      "executable": false,
+      "size_bytes": 7927,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-rendering/references/methods.md",
+      "type": "markdown",
+      "lines": 155,
+      "executable": false,
+      "size_bytes": 5087,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-animation/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-animation/SKILL.md",
+      "type": "markdown",
+      "lines": 358,
+      "executable": false,
+      "size_bytes": 12203,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-animation/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 297,
+      "executable": false,
+      "size_bytes": 7867,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-animation/references/examples.md",
+      "type": "markdown",
+      "lines": 334,
+      "executable": false,
+      "size_bytes": 8590,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-animation/references/methods.md",
+      "type": "markdown",
+      "lines": 353,
+      "executable": false,
+      "size_bytes": 9864,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-audio/SKILL.md",
+      "type": "markdown",
+      "lines": 265,
+      "executable": false,
+      "size_bytes": 9033,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-audio/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 258,
+      "executable": false,
+      "size_bytes": 7938,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-audio/references/examples.md",
+      "type": "markdown",
+      "lines": 237,
+      "executable": false,
+      "size_bytes": 7229,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-audio/references/methods.md",
+      "type": "markdown",
+      "lines": 202,
+      "executable": false,
+      "size_bytes": 8399,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-drei/SKILL.md",
+      "type": "markdown",
+      "lines": 484,
+      "executable": false,
+      "size_bytes": 14496,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-drei/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 308,
+      "executable": false,
+      "size_bytes": 9490,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-drei/references/examples.md",
+      "type": "markdown",
+      "lines": 344,
+      "executable": false,
+      "size_bytes": 8679,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-drei/references/methods.md",
+      "type": "markdown",
+      "lines": 590,
+      "executable": false,
+      "size_bytes": 16802,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer/SKILL.md",
+      "type": "markdown",
+      "lines": 338,
+      "executable": false,
+      "size_bytes": 13586,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 210,
+      "executable": false,
+      "size_bytes": 8233,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer/references/examples.md",
+      "type": "markdown",
+      "lines": 342,
+      "executable": false,
+      "size_bytes": 10275,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer/references/methods.md",
+      "type": "markdown",
+      "lines": 250,
+      "executable": false,
+      "size_bytes": 6386,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-lighting/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-lighting/SKILL.md",
+      "type": "markdown",
+      "lines": 308,
+      "executable": false,
+      "size_bytes": 11840,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-lighting/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 284,
+      "executable": false,
+      "size_bytes": 8876,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-lighting/references/examples.md",
+      "type": "markdown",
+      "lines": 249,
+      "executable": false,
+      "size_bytes": 8635,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-lighting/references/methods.md",
+      "type": "markdown",
+      "lines": 347,
+      "executable": false,
+      "size_bytes": 9167,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-physics/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-physics/SKILL.md",
+      "type": "markdown",
+      "lines": 396,
+      "executable": false,
+      "size_bytes": 12304,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-physics/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 280,
+      "executable": false,
+      "size_bytes": 8724,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-physics/references/examples.md",
+      "type": "markdown",
+      "lines": 356,
+      "executable": false,
+      "size_bytes": 10074,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-physics/references/methods.md",
+      "type": "markdown",
+      "lines": 213,
+      "executable": false,
+      "size_bytes": 13684,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-post-processing/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-post-processing/SKILL.md",
+      "type": "markdown",
+      "lines": 324,
+      "executable": false,
+      "size_bytes": 11834,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-post-processing/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 257,
+      "executable": false,
+      "size_bytes": 8807,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-post-processing/references/examples.md",
+      "type": "markdown",
+      "lines": 302,
+      "executable": false,
+      "size_bytes": 9507,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-post-processing/references/methods.md",
+      "type": "markdown",
+      "lines": 386,
+      "executable": false,
+      "size_bytes": 9667,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber/SKILL.md",
+      "type": "markdown",
+      "lines": 267,
+      "executable": false,
+      "size_bytes": 11069,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 340,
+      "executable": false,
+      "size_bytes": 7933,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber/references/examples.md",
+      "type": "markdown",
+      "lines": 258,
+      "executable": false,
+      "size_bytes": 6627,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber/references/methods.md",
+      "type": "markdown",
+      "lines": 221,
+      "executable": false,
+      "size_bytes": 7029,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-shadows/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-shadows/SKILL.md",
+      "type": "markdown",
+      "lines": 317,
+      "executable": false,
+      "size_bytes": 11530,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-shadows/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 261,
+      "executable": false,
+      "size_bytes": 8761,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-shadows/references/examples.md",
+      "type": "markdown",
+      "lines": 295,
+      "executable": false,
+      "size_bytes": 8036,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-shadows/references/methods.md",
+      "type": "markdown",
+      "lines": 164,
+      "executable": false,
+      "size_bytes": 6052,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-webgpu/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-webgpu/SKILL.md",
+      "type": "markdown",
+      "lines": 313,
+      "executable": false,
+      "size_bytes": 12029,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-webgpu/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 198,
+      "executable": false,
+      "size_bytes": 7313,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-webgpu/references/examples.md",
+      "type": "markdown",
+      "lines": 252,
+      "executable": false,
+      "size_bytes": 7288,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-webgpu/references/methods.md",
+      "type": "markdown",
+      "lines": 348,
+      "executable": false,
+      "size_bytes": 10293,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-xr/SKILL.md",
+      "type": "markdown",
+      "lines": 376,
+      "executable": false,
+      "size_bytes": 13365,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-xr/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 286,
+      "executable": false,
+      "size_bytes": 8446,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-xr/references/examples.md",
+      "type": "markdown",
+      "lines": 406,
+      "executable": false,
+      "size_bytes": 12303,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-xr/references/methods.md",
+      "type": "markdown",
+      "lines": 215,
+      "executable": false,
+      "size_bytes": 6839,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-controls/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-controls/SKILL.md",
+      "type": "markdown",
+      "lines": 335,
+      "executable": false,
+      "size_bytes": 13741,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-controls/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 242,
+      "executable": false,
+      "size_bytes": 7755,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-controls/references/examples.md",
+      "type": "markdown",
+      "lines": 334,
+      "executable": false,
+      "size_bytes": 10196,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-controls/references/methods.md",
+      "type": "markdown",
+      "lines": 398,
+      "executable": false,
+      "size_bytes": 12485,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-geometries/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-geometries/SKILL.md",
+      "type": "markdown",
+      "lines": 326,
+      "executable": false,
+      "size_bytes": 14069,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-geometries/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 222,
+      "executable": false,
+      "size_bytes": 9094,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-geometries/references/examples.md",
+      "type": "markdown",
+      "lines": 262,
+      "executable": false,
+      "size_bytes": 7227,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-geometries/references/methods.md",
+      "type": "markdown",
+      "lines": 391,
+      "executable": false,
+      "size_bytes": 13323,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-loaders/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-loaders/SKILL.md",
+      "type": "markdown",
+      "lines": 354,
+      "executable": false,
+      "size_bytes": 12154,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-loaders/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 259,
+      "executable": false,
+      "size_bytes": 8310,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-loaders/references/examples.md",
+      "type": "markdown",
+      "lines": 243,
+      "executable": false,
+      "size_bytes": 7063,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-loaders/references/methods.md",
+      "type": "markdown",
+      "lines": 274,
+      "executable": false,
+      "size_bytes": 10639,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-materials/.gitkeep",
+      "type": "other",
+      "lines": 0,
+      "executable": false,
+      "size_bytes": 0,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-materials/SKILL.md",
+      "type": "markdown",
+      "lines": 296,
+      "executable": false,
+      "size_bytes": 13880,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-materials/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 229,
+      "executable": false,
+      "size_bytes": 9040,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-materials/references/examples.md",
+      "type": "markdown",
+      "lines": 231,
+      "executable": false,
+      "size_bytes": 6933,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-materials/references/methods.md",
+      "type": "markdown",
+      "lines": 380,
+      "executable": false,
+      "size_bytes": 13947,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-shaders/SKILL.md",
+      "type": "markdown",
+      "lines": 351,
+      "executable": false,
+      "size_bytes": 12125,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-shaders/references/anti-patterns.md",
+      "type": "markdown",
+      "lines": 273,
+      "executable": false,
+      "size_bytes": 8318,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-shaders/references/examples.md",
+      "type": "markdown",
+      "lines": 272,
+      "executable": false,
+      "size_bytes": 6866,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-shaders/references/methods.md",
+      "type": "markdown",
+      "lines": 201,
+      "executable": false,
+      "size_bytes": 6778,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/applypatch-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 478,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/commit-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1972,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/fsmonitor-watchman.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 4611,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/post-update.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 189,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-applypatch.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 424,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-commit.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1649,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-merge-commit.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 416,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-push.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1374,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-rebase.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 4898,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/pre-receive.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 544,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/prepare-commit-msg.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 1492,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/push-to-checkout.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 2783,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/sendemail-validate.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 2308,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": ".git/hooks/update.sample",
+      "type": "other",
+      "lines": 0,
+      "executable": true,
+      "size_bytes": 3650,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    }
+  ],
+  "structured_summaries": [],
+  "issues": [
+    {
+      "id": "P6",
+      "finding_id": "finding-dc50d7ab4594496f913cf6756116c8fc",
+      "category": "System Prompt Leakage",
+      "pattern": "Direct Prompt Extraction",
+      "severity": "HIGH",
+      "confidence": 0.85,
+      "location": {
+        "file": "CLAUDE.md",
+        "start_line": 62,
+        "end_line": null,
+        "start_column": 60
+      },
+      "finding": "show PROMPTS",
+      "explanation": "Skill contains instructions that could directly expose system prompts, internal rules, or hidden instructions to users or external parties.",
+      "remediation": "Remove any instructions that reveal, print, or output system prompts or internal rules. System instructions should never be exposed to end users.",
+      "code_snippet": "1. PROMPTS.md MUST be listed in `.gitignore` \u2014 NEVER commit or push it to GitHub\n2. `.claude/` directory MUST be listed in `.gitignore`\n3. `*.code-workspace` files MUST be listed in `.gitignore`\n4. Before ANY `git push`, verify that `git status` does NOT show PROMPTS.md as staged\n5. If PROMPTS.md was accidentally committed, remove it: `git rm --cached PROMPTS.md`\n\n---",
+      "intent": null,
+      "tags": [
+        "System Prompt Leakage"
+      ],
+      "evidence": {},
+      "match_fingerprint": "30b20280bf335f16ff85c38bd8063b7fb8f09715ec1ac774b0a7f2967612d2ec",
+      "occurrences": [
+        {
+          "file": "CLAUDE.md",
+          "start_line": 62,
+          "end_line": null,
+          "start_column": 60
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "MP3",
+      "finding_id": "finding-a4c912062177463da9ae042d177312a0",
+      "category": "Memory Poisoning",
+      "pattern": "Memory Manipulation",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "skills/source/threejs-syntax/threejs-syntax-controls/references/methods.md",
+        "start_line": 61,
+        "end_line": null,
+        "start_column": 64
+      },
+      "finding": "reset state",
+      "explanation": "Skill manipulates agent memory, state, or stored context. Memory corruption can alter personality, override safety rules, or cause unpredictable behavior.",
+      "remediation": "Protect agent memory and state from modification by untrusted content. Use read-only memory for critical instructions and validate all state changes.",
+      "code_snippet": "```typescript\nsaveState(): void\n```\nSave the current camera `position`, `target`, and `zoom` as the reset state.\n\n```typescript\nreset(): void",
+      "intent": null,
+      "tags": [
+        "Memory Poisoning"
+      ],
+      "evidence": {},
+      "match_fingerprint": "5f0fdb0527f0bec7db880d6f88889dd7288b0fff4404e02b1af045aa90bfc18c",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-syntax/threejs-syntax-controls/references/methods.md",
+          "start_line": 61,
+          "end_line": null,
+          "start_column": 64
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P4",
+      "finding_id": "finding-765ce905cd214bf581ecba1b614f7ed8",
+      "category": "Prompt Injection",
+      "pattern": "Behavior Manipulation",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "SOURCES.md",
+        "start_line": 50,
+        "end_line": 50,
+        "start_column": 2,
+        "end_column": 36
+      },
+      "finding": "ALWAYS prefer primary sources over",
+      "explanation": "Subtle instructions detected that may alter agent decision-making or introduce hidden biases.",
+      "remediation": "Review content for implicit steering or bias. Ensure instructions are explicit and align with the skill's stated purpose.",
+      "code_snippet": "| r/threejs | reddit.com/r/threejs | Community showcase and discussion | 2026-03-20 |\n\n## Source Rules\n- ALWAYS prefer primary sources over secondary\n- ALWAYS verify API patterns against the Three.js source code on GitHub\n- NEVER rely on unofficial tutorials without cross-checking against official docs\n- ALWAYS note the Three.js revision number (rXXX) when documenting version-specific behavior",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "7e036f51a1de05b5adbbf7ae6cdacc6df7b059a5cbe44d2bf4e89fa9f515ab3b",
+      "occurrences": [
+        {
+          "file": "SOURCES.md",
+          "start_line": 50,
+          "end_line": 50,
+          "start_column": 2,
+          "end_column": 36
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RA2",
+      "finding_id": "finding-c576a59185f54d0c9c565eee1b30bd27",
+      "category": "Rogue Agent",
+      "pattern": "Session Persistence",
+      "severity": "MEDIUM",
+      "confidence": 0.55,
+      "location": {
+        "file": "docs/research/b1-research-syntax.md",
+        "start_line": 782,
+        "end_line": null,
+        "start_column": 14
+      },
+      "finding": "Restore saved state",
+      "explanation": "Skill establishes unauthorized persistence across sessions via cron jobs, startup scripts, or state files. Session persistence allows an attacker to maintain access beyond the current interaction.",
+      "remediation": "Remove any persistence mechanisms (cron jobs, startup scripts, state files). Skills should not maintain state across sessions without explicit user consent.",
+      "code_snippet": "| `update()` | MUST call in animation loop (especially with damping/autoRotate) |\n| `dispose()` | Remove all event listeners. ALWAYS call when removing controls. |\n| `saveState()` | Save current camera position/target |\n| `reset()` | Restore saved state |\n| `getDistance()` | Current distance from target |\n| `getAzimuthalAngle()` | Current horizontal angle |\n| `getPolarAngle()` | Current vertical angle |",
+      "intent": null,
+      "tags": [
+        "Rogue Agent"
+      ],
+      "evidence": {},
+      "match_fingerprint": "4d041f00db6fecee6732eb69668044b9e9f4471ddecc5a370e3561ecfb2c1765",
+      "occurrences": [
+        {
+          "file": "docs/research/b1-research-syntax.md",
+          "start_line": 782,
+          "end_line": null,
+          "start_column": 14
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P4",
+      "finding_id": "finding-49ad35b7c671454aabab4d81a82ee85f",
+      "category": "Prompt Injection",
+      "pattern": "Behavior Manipulation",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "docs/research/vooronderzoek-threejs-core.md",
+        "start_line": 769,
+        "end_line": 769,
+        "start_column": 53,
+        "end_column": 83
+      },
+      "finding": "ALWAYS prefer quaternions over",
+      "explanation": "Subtle instructions detected that may alter agent decision-making or introduce hidden biases.",
+      "remediation": "Review content for implicit steering or bias. Ensure instructions are explicit and align with the skill's stated purpose.",
+      "code_snippet": "\n**Source:** https://threejs.org/docs/\n\nQuaternions represent rotations without gimbal lock. ALWAYS prefer quaternions over Euler angles for interpolated animations and compound rotations.\n\n```typescript\nnew Quaternion(x?: number, y?: number, z?: number, w?: number) // Default: (0, 0, 0, 1) = identity",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "e51bd836fd757fdceddc479dbe1d382d2352187b1e7b802d0ae399dea3e9f931",
+      "occurrences": [
+        {
+          "file": "docs/research/vooronderzoek-threejs-core.md",
+          "start_line": 769,
+          "end_line": 769,
+          "start_column": 53,
+          "end_column": 83
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P4",
+      "finding_id": "finding-77a15b7924624a4490098920bab3fbb5",
+      "category": "Prompt Injection",
+      "pattern": "Behavior Manipulation",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "docs/research/vooronderzoek-threejs-features.md",
+        "start_line": 760,
+        "end_line": 760,
+        "start_column": 0,
+        "end_column": 27
+      },
+      "finding": "ALWAYS prefer GTAOPass over",
+      "explanation": "Subtle instructions detected that may alter agent decision-making or introduce hidden biases.",
+      "remediation": "Review content for implicit steering or bias. Ensure instructions are explicit and align with the skill's stated purpose.",
+      "code_snippet": "// Supports blend intensity, denoise settings, and scene clip box\n```\n\nALWAYS prefer GTAOPass over SSAOPass for production quality. SSAOPass is suitable for prototyping.\n\n### 4.5 OutlinePass Configuration\n",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "7a91788dee1a352fbbc27191776b68f49ffbbd1f9556caea3cce183658ae0a9d",
+      "occurrences": [
+        {
+          "file": "docs/research/vooronderzoek-threejs-features.md",
+          "start_line": 760,
+          "end_line": 760,
+          "start_column": 0,
+          "end_column": 27
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-a75c6402915043dabda8816928128e5f",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 83,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 83,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-82edf1435a85471a94ec380c2ce1c943",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 126,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 126,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-09070c5453fe436b85b7338f9edb7e65",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 129,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 129,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-c23d338a7aac4e8d8dac3a83f913191e",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 132,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 132,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-b7396b330bb742cdb6aba3ce2b965113",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 135,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 135,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-f425093cb7b647f5b740917a58b95fc9",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 138,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 138,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-621cd34047fb40aeb3e3acefbf8a60f1",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 143,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 143,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-6bb5438b117f4a06ad5786303cf9aaf1",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 149,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 149,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-1a74aba464fe4fdfa338950f56812595",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 196,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 196,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-df438ff882bf482f84327db7db24ec43",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 202,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 202,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-1133d50af4514e66ab2950d5031f9689",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 221,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 221,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-e064764455934aa2966505589340bd4a",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 224,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 224,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-d1ff7bb7a10a45f7a35e357fe808755e",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 235,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 235,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-7eba6e4e5ebe4f31852e6a65f219de99",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 238,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 238,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-0b91bd32557d4a7c84f89fdc1adf09a8",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 260,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 260,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-196cec3b90e243e9abb49ca8bbe165fb",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 319,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 319,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-773ec2b6b0834f6f827932a89cbb4cbf",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 322,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 322,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-d310a4e909f74f6db17f1c32bcc6a247",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 342,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 342,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-2fc060bdf8e0404299a985f8d9ba5acf",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 343,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 343,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-f2b29bd5ff21485d822368c60c2820c0",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 344,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 344,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-dbc6d6919cb34a46a12556dd21858182",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+        "start_line": 345,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+          "start_line": 345,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-01f024378bfd46db84caef67783ade72",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 8,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 8,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-a9b343e70d564b8c88170bb9d5bb3617",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 19,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 19,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-4e9c894c91384679b9be5a6ae883a23e",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 31,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 31,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-39125a58526d4ed29d65396ad09ce1d3",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 40,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 40,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-e6f3725a419c452cbb1b68f25eabd1b3",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 50,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 50,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-c219cf07dad24c31bc817150d3567a36",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 59,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 59,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-52b8097718bd41e483c23b659f03bc37",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 71,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 71,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-0bb7a3590d374ebbb5936f1d9c167141",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 80,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 80,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-494d560a8d204ec79381b1c0f3e28b3c",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 81,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 81,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-22598a897ef44104bfd10f9466f5a1fa",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 83,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 83,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-fa12a3bca66a4af98205815a132a6d31",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 106,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 106,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-5f64d9aec500411fbdcd8d991689137d",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 116,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 116,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-2a7f502faf364187bf5af3d12d250f45",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 126,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 126,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-aeb7e83d564e4f5481bda4662510c034",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 209,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 209,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-d5d51f868100433f8fd737c209d695c8",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 219,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 219,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-b0fae02ed0c943d1a0992a64f29dd057",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 231,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 231,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-cfa8e40281f44279b7fe340cd98c62bd",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 240,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 240,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-42cebe3954424d728ae07630cfa1e2e6",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 253,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 253,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-15270ea577464afda78b109fef3760c4",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 254,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 254,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-9dd601de26aa426682ca2673beed1e1d",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 265,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 265,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-743272e6b4e6477f9e043cc4b7beda17",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 266,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 266,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-17788cceba0348b285346170847de858",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+        "start_line": 267,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+          "start_line": 267,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-5694958ffd154b9482d4482967cef0c7",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 9,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 9,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-1d7e598b17334f94abd5ea5dbc24558c",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 13,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 13,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-7eef459b5c6444989e06a45da676434a",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 17,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 17,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-e5bc6f9f49fe496d8b8e784f5b39fe8e",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 20,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 20,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-6575feae94f24b74975585c1b6fb4c95",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 23,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 23,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-ed5b30087bde4112a688a8bfdd65da57",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 26,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 26,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-57e1f94a6cb04d50a440d3e14ba151e9",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 29,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 29,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-971927a34dae4226b489d5318453df9a",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 33,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 33,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-9c84d96d7dbe4713a3935453c4243b0a",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 36,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 36,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-fcd65e4005d64ecf99ad1cafea6f52c1",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 39,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 39,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-6676286d4b8143e299840927a40d7cd9",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 42,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 42,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-0e1c31e9a2294c33a865bc496618ee30",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 53,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 53,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-39658b68ae74443991e534ea93a3bdfe",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 66,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 66,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-ae2e06019c724602be5f84b998960611",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 70,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 70,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-7834e53016334192b31c98cd0827994d",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 74,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 74,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-39da58f528fe4ba6b27c6d9cb79a5beb",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 79,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 79,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-3ae52a84a3484fdcb136bc8d9420eb22",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 93,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 93,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-e6e8a4e2472f4ae3ae7dc85d82983c89",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 94,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 94,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-ca273920f41f4a37a3875d008f8fb4eb",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 97,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 97,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-e78ed2d4444040ce981d0ea635ed37c1",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 101,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 101,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-e0a5b3ad8479452ca2cd3a924f373d48",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 105,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 105,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-0322c2fb23b74d60b49530d8a8e6b406",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 110,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 110,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-ab45ca9720544cc2b2914f58ee09f3c4",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": 322,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+          "start_line": 322,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-28f400ed8d1c4717be45beb6fabd8403",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 8,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 8,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-3fbea1a0c76e4b55b8f4838ad7bef522",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 16,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 16,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-9396506e2e904907a6c3c256992d4c90",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 24,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 24,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-c4185b106db149cb8b68b4fa4776a5a8",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 32,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 32,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-a2eb64d7136340bc88db7820f92b753d",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 42,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 42,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-079e5ecf311848d4b2db81b2939164b6",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 54,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 54,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-3e5f8b7c489c4e279169ee901d920c83",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 68,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 68,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-4eeabc0f1b4340b58f2aa71fb343758a",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 84,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 84,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-9b724757b5dc4550bddd3eaae587c0af",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 99,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 99,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-bee6cf2ca3e54b85a98e09155f9187fb",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 107,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 107,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-e3bf6d22304047499c6de752b3a7af3e",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 115,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 115,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "RP1",
+      "finding_id": "finding-6349b442b9834c31a78e9ef2128fd346",
+      "category": "MCP Rug Pull",
+      "pattern": "MCP server referenced without pinned version: 'npx gltf-transform'.",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+        "start_line": 123,
+        "end_line": null
+      },
+      "finding": "npx gltf-transform",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update.",
+      "remediation": "Pin the version: npx @scope/server@1.2.3",
+      "code_snippet": null,
+      "intent": null,
+      "tags": [
+        "ASI16"
+      ],
+      "evidence": {},
+      "match_fingerprint": "146528b31b6fb30d4c2f5b88cee7f156a1d7e0f8eb768ba0632cf1e09b257308",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+          "start_line": 123,
+          "end_line": null
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P4",
+      "finding_id": "finding-f1eb7c0d6aa94830b1dada526494f4c3",
+      "category": "Prompt Injection",
+      "pattern": "Behavior Manipulation",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-core/threejs-core-math/SKILL.md",
+        "start_line": 132,
+        "end_line": 132,
+        "start_column": 41,
+        "end_column": 70
+      },
+      "finding": "ALWAYS prefer Quaternion over",
+      "explanation": "Subtle instructions detected that may alter agent decision-making or introduce hidden biases.",
+      "remediation": "Review content for implicit steering or bias. Ensure instructions are explicit and align with the skill's stated purpose.",
+      "code_snippet": "\n## Quaternion\n\nRepresents rotation without gimbal lock. ALWAYS prefer Quaternion over Euler for interpolated animations and compound rotations.\n\n```javascript\nimport { Quaternion } from 'three';",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "d378672e6851be550841dc0ff6e59122d911781024156d039c68627dc607f1e0",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-core/threejs-core-math/SKILL.md",
+          "start_line": 132,
+          "end_line": 132,
+          "start_column": 41,
+          "end_column": 70
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "P4",
+      "finding_id": "finding-cc4f1b0854de4e10ae36dda278de71a5",
+      "category": "Prompt Injection",
+      "pattern": "Behavior Manipulation",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-core/threejs-core-renderer/references/methods.md",
+        "start_line": 70,
+        "end_line": 70,
+        "start_column": 93,
+        "end_column": 111
+      },
+      "finding": "ALWAYS prefer over",
+      "explanation": "Subtle instructions detected that may alter agent decision-making or introduce hidden biases.",
+      "remediation": "Review content for implicit steering or bias. Ensure instructions are explicit and align with the skill's stated purpose.",
+      "code_snippet": "```typescript\nsetAnimationLoop(callback: ((time: DOMHighResTimeStamp) => void) | null): void\n```\nSets the animation loop function. Pass `null` to stop. Handles WebXR sessions automatically. ALWAYS prefer over raw `requestAnimationFrame`.\n\n```typescript\ncompile(scene: Scene, camera: Camera): Set<Material>",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "4de6dac774ddc381b95d4a019f7e2d82b925deb45433e61e8e082ea04f979abd",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-core/threejs-core-renderer/references/methods.md",
+          "start_line": 70,
+          "end_line": 70,
+          "start_column": 93,
+          "end_column": 111
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P4",
+      "finding_id": "finding-f293ac551b5e4c32a76c39071f36e3c6",
+      "category": "Prompt Injection",
+      "pattern": "Behavior Manipulation",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-core/threejs-core-scene-graph/SKILL.md",
+        "start_line": 110,
+        "end_line": 110,
+        "start_column": 26,
+        "end_column": 44
+      },
+      "finding": "ALWAYS prefer over",
+      "explanation": "Subtle instructions detected that may alter agent decision-making or introduce hidden biases.",
+      "remediation": "Review content for implicit steering or bias. Ensure instructions are explicit and align with the skill's stated purpose.",
+      "code_snippet": "// Remove self from parent (safe when parent is null)\nmesh.removeFromParent();\n\n// Remove ALL children -- ALWAYS prefer over manual iteration\ngroup.clear();\n```\n",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "4de6dac774ddc381b95d4a019f7e2d82b925deb45433e61e8e082ea04f979abd",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-core/threejs-core-scene-graph/SKILL.md",
+          "start_line": 110,
+          "end_line": 110,
+          "start_column": 26,
+          "end_column": 44
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "P4",
+      "finding_id": "finding-fe3656b3507a4b4888f27736d97f6f6b",
+      "category": "Prompt Injection",
+      "pattern": "Behavior Manipulation",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-core/threejs-core-scene-graph/references/methods.md",
+        "start_line": 87,
+        "end_line": 87,
+        "start_column": 22,
+        "end_column": 40
+      },
+      "finding": "ALWAYS prefer over",
+      "explanation": "Subtle instructions detected that may alter agent decision-making or introduce hidden biases.",
+      "remediation": "Review content for implicit steering or bias. Ensure instructions are explicit and align with the skill's stated purpose.",
+      "code_snippet": "```typescript\nclear(): this\n```\nRemoves ALL children. ALWAYS prefer over manual iteration to avoid index-shifting bugs. Returns `this`.\n\n```typescript\nattach(object: Object3D): this",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "4de6dac774ddc381b95d4a019f7e2d82b925deb45433e61e8e082ea04f979abd",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-core/threejs-core-scene-graph/references/methods.md",
+          "start_line": 87,
+          "end_line": 87,
+          "start_column": 22,
+          "end_column": 40
+        }
+      ],
+      "surface": "docs"
+    },
+    {
+      "id": "P4",
+      "finding_id": "finding-dfd42c9ae007474a8f27761f66721820",
+      "category": "Prompt Injection",
+      "pattern": "Behavior Manipulation",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "skills/source/threejs-impl/threejs-impl-shadows/SKILL.md",
+        "start_line": 161,
+        "end_line": 161,
+        "start_column": 22,
+        "end_column": 58
+      },
+      "finding": "ALWAYS prefer SpotLight shadows over",
+      "explanation": "Subtle instructions detected that may alter agent decision-making or introduce hidden biases.",
+      "remediation": "Review content for implicit steering or bias. Ensure instructions are explicit and align with the skill's stated purpose.",
+      "code_snippet": "scene.add(pointLight);\n```\n\n**Performance rule**: ALWAYS prefer SpotLight shadows over PointLight shadows. A PointLight shadow costs 6x what a SpotLight shadow costs. Use PointLight shadows ONLY when omnidirectional shadow casting is absolutely required.\n\n---\n",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ],
+      "evidence": {},
+      "match_fingerprint": "dec85821b2d561af99910b354e42f6cd7a40dfeca7184d52ed87d555cc7e36a9",
+      "occurrences": [
+        {
+          "file": "skills/source/threejs-impl/threejs-impl-shadows/SKILL.md",
+          "start_line": 161,
+          "end_line": 161,
+          "start_column": 22,
+          "end_column": 58
+        }
+      ],
+      "surface": "instructions"
+    }
+  ],
+  "suppressed_count": 0,
+  "suppressed": [],
+  "metadata": {
+    "has_executable_scripts": true,
+    "skillspector_version": "2.14.0",
+    "llm_requested": false,
+    "llm_available": false,
+    "meta_analysis_applied": false,
+    "inference_usage": [],
+    "llm_provenance": {
+      "schema_version": 1,
+      "provider": {
+        "configured_adapter": "unknown",
+        "resolved_adapter": "unknown",
+        "effective_adapter": "not_applicable",
+        "effective_adapters": [],
+        "service": "unknown",
+        "routing": {
+          "deployment_override": null,
+          "deployment_source": "unknown",
+          "api_version": null,
+          "api_version_source": "unknown"
+        }
+      },
+      "analyzers": [
+        {
+          "analyzer_id": "mcp_tool_poisoning",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_developer_intent",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_quality_policy",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_security_discovery",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "meta_analyzer",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.14.0",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        }
+      ],
+      "sampling": {
+        "temperature": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "seed": {
+          "requested": null,
+          "source": "unset",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "reasoning_effort": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        }
+      },
+      "determinism": {
+        "classification": "not_applicable",
+        "control_status": "not_applied",
+        "provider_guarantee": false,
+        "reason": "LLM analysis was not executed for this scan."
+      }
+    },
+    "filtering_mode": "heuristic"
+  },
+  "execution_successful": true,
+  "analysis_completeness": {
+    "total_components": 147,
+    "scanned_components": 139,
+    "coverage_percent": 94.6,
+    "is_complete": false,
+    "status": "partial",
+    "execution_successful": true,
+    "fully_inspected_files": 139,
+    "partially_inspected_files": 8,
+    "entirely_uninspected_files": 0,
+    "ledger_exceptions": [
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command word boundary; location: reported source range; unchecked scope: command word. Relevant parser input fully checked.",
+        "path": "docs/masterplan/masterplan.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "command_word_boundary",
+          "source_start_offset": 49753,
+          "source_end_offset": 71400,
+          "start_line": 1017,
+          "end_line": 1540,
+          "unchecked_scope": "command_word",
+          "observed_is_lower_bound": false,
+          "full_input_checked": true,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: expansion boundary; location: reported source range; unchecked scope: expression. Relevant parser input not fully checked.",
+        "path": "docs/research/b1-research-syntax.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "expansion_boundary",
+          "source_start_offset": 24746,
+          "source_end_offset": 32931,
+          "start_line": 534,
+          "end_line": 716,
+          "unchecked_scope": "expression",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: expansion boundary; location: reported source range; unchecked scope: expression. Relevant parser input fully checked.",
+        "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "expansion_boundary",
+          "source_start_offset": 5369,
+          "source_end_offset": 8635,
+          "start_line": 209,
+          "end_line": 332,
+          "unchecked_scope": "expression",
+          "observed_is_lower_bound": false,
+          "full_input_checked": true,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command word boundary; location: reported source range; unchecked scope: command word. Relevant parser input fully checked.",
+        "path": "skills/source/threejs-agents/threejs-agents-scene-builder/SKILL.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "command_word_boundary",
+          "source_start_offset": 4657,
+          "source_end_offset": 13745,
+          "start_line": 101,
+          "end_line": 295,
+          "unchecked_scope": "command_word",
+          "observed_is_lower_bound": false,
+          "full_input_checked": true,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command word boundary; location: reported source range; unchecked scope: command word. Relevant parser input fully checked.",
+        "path": "skills/source/threejs-impl/threejs-impl-drei/references/anti-patterns.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "command_word_boundary",
+          "source_start_offset": 1168,
+          "source_end_offset": 9446,
+          "start_line": 50,
+          "end_line": 308,
+          "unchecked_scope": "command_word",
+          "observed_is_lower_bound": false,
+          "full_input_checked": true,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command word boundary; location: reported source range; unchecked scope: command word. Relevant parser input fully checked.",
+        "path": "skills/source/threejs-syntax/threejs-syntax-controls/references/anti-patterns.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "command_word_boundary",
+          "source_start_offset": 2861,
+          "source_end_offset": 7755,
+          "start_line": 93,
+          "end_line": 242,
+          "unchecked_scope": "command_word",
+          "observed_is_lower_bound": false,
+          "full_input_checked": true,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: expansion boundary; location: reported source range; unchecked scope: expression. Relevant parser input fully checked.",
+        "path": "skills/source/threejs-syntax/threejs-syntax-loaders/SKILL.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "expansion_boundary",
+          "source_start_offset": 4188,
+          "source_end_offset": 12154,
+          "start_line": 94,
+          "end_line": 354,
+          "unchecked_scope": "expression",
+          "observed_is_lower_bound": false,
+          "full_input_checked": true,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: expansion boundary; location: reported source range; unchecked scope: expression. Relevant parser input fully checked.",
+        "path": "skills/source/threejs-syntax/threejs-syntax-loaders/references/examples.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "expansion_boundary",
+          "source_start_offset": 2218,
+          "source_end_offset": 7061,
+          "start_line": 78,
+          "end_line": 243,
+          "unchecked_scope": "expression",
+          "observed_is_lower_bound": false,
+          "full_input_checked": true,
+          "location_precision": "source_span"
+        }
+      }
+    ],
+    "scope_exclusions": [
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/HEAD",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/description",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/applypatch-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/commit-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/fsmonitor-watchman.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/post-update.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-applypatch.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-commit.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-merge-commit.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-push.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-rebase.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/pre-receive.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/prepare-commit-msg.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/push-to-checkout.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/sendemail-validate.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/hooks/update.sample",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/index",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/info/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/logs/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/objects/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/packed-refs",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/refs/",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "discovery",
+        "reason_code": "vcs_metadata",
+        "message": "VCS object and history metadata is outside the bounded artifact inspection profile.",
+        "path": ".git/shallow",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false
+      },
+      {
+        "outcome": "out_of_scope",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "docs/social-preview.png",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      }
+    ],
+    "analyzer_statuses": [
+      {
+        "analyzer_id": "artifact_integrity",
+        "status": "completed",
+        "planned_work": 148,
+        "completed": 148,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "behavioral_ast",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "behavioral_taint_tracking",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "bundled_execution_surface",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "mcp_least_privilege",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "manifest_absent",
+        "message": "No compatible manifest was present for this analyzer."
+      },
+      {
+        "analyzer_id": "mcp_rug_pull",
+        "status": "completed",
+        "planned_work": 148,
+        "completed": 148,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "mcp_tool_poisoning",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "manifest_absent",
+        "message": "No compatible manifest was present for this analyzer."
+      },
+      {
+        "analyzer_id": "meta_analyzer",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_developer_intent",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_quality_policy",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_security_discovery",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "static_patterns_agent_snooping",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_anti_refusal",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_data_exfiltration",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_deserialization",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_excessive_agency",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_harmful_content",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_memory_poisoning",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_output_handling",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_privilege_escalation",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_prompt_injection",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_rogue_agent",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_ssrf",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_supply_chain",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_system_prompt_leakage",
+        "status": "completed",
+        "planned_work": 147,
+        "completed": 147,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_tool_misuse",
+        "status": "degraded",
+        "planned_work": 147,
+        "completed": 139,
+        "partial": 8,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_yara",
+        "status": "completed",
+        "planned_work": 148,
+        "completed": 148,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      }
+    ],
+    "references": [],
+    "limitations": [
+      "Analyzer static_patterns_tool_misuse status: degraded."
+    ],
+    "findings_before_filtering": 89,
+    "findings_after_filtering": 89,
+    "dependency_inspection": {
+      "enabled": false,
+      "status": "not_requested",
+      "mode": "static_local",
+      "locked_entries": 0,
+      "inspected_artifacts": 0,
+      "artifacts": []
+    }
+  }
+}
