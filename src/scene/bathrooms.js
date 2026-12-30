@@ -44,26 +44,42 @@ function wallTap(parent, mat, x, y, z, faceDir) {
 function toilet(parent, mat, x, y, dir) {
   // dir: the way the bowl faces (away from the wall)
   const g = pgroup(parent, x, y, 0, rotFor[dir]);
-  // local: +Y is forward (away from wall), wall at -Y
+  // local: +Y is up, +Z is forward (away from wall); wall face at z = -0.24
   const backWall = -0.32;
-  // concealed cistern cabinet
-  const cist = new THREE.Mesh(RoundedBox(0.46, 0.42, 0.15, 0.02, 2), mat.ceramicWhite);
-  cist.position.set(0, 0.98, backWall + 0.02);
+  // concealed cistern cabinet, floor to ledge
+  const cist = new THREE.Mesh(RoundedBox(0.46, 0.62, 0.16, 0.02, 2), mat.ceramicWhite);
+  cist.position.set(0, 0.83, backWall + 0.03);
   g.add(cist);
-  // flush plate
-  const fp = new THREE.Mesh(RoundedBox(0.16, 0.02, 0.11, 0.008, 2), mat.brass);
-  fp.position.set(0, 1.02, backWall + 0.1);
+  // slim stone ledge on top of the cistern
+  const ledge = new THREE.Mesh(RoundedBox(0.5, 0.035, 0.2, 0.012, 2), mat.travertine);
+  ledge.position.set(0, 1.157, backWall + 0.035);
+  g.add(ledge);
+  // brass dual-flush plate on the cistern face
+  const fp = new THREE.Mesh(RoundedBox(0.17, 0.115, 0.016, 0.012, 3), mat.brass);
+  fp.position.set(0, 0.99, backWall + 0.115);
   g.add(fp);
-  // pan (soft rounded block) + bowl
-  const pan = new THREE.Mesh(RoundedBox(0.37, 0.2, 0.52, 0.09, 5), mat.ceramicWhite);
-  pan.position.set(0, 0.36, 0.0);
-  g.add(pan);
-  const pan2 = new THREE.Mesh(RoundedBox(0.36, 0.14, 0.3, 0.06, 5), mat.ceramicWhite);
-  pan2.position.set(0, 0.43, -0.2);
-  g.add(pan2);
-  // seat + lid
-  const lid = new THREE.Mesh(RoundedBox(0.375, 0.035, 0.5, 0.03, 5), mat.ceramicWhite);
-  lid.position.set(0, 0.478, 0.02);
+  const fp2 = new THREE.Mesh(RoundedBox(0.07, 0.011, 0.02, 0.004, 2), mat.bronzeFrame);
+  fp2.position.set(-0.035, 1.02, backWall + 0.124);
+  g.add(fp2);
+  const fp3 = new THREE.Mesh(RoundedBox(0.07, 0.011, 0.02, 0.004, 2), mat.bronzeFrame);
+  fp3.position.set(0.035, 1.02, backWall + 0.124);
+  g.add(fp3);
+  // wall-hung ceramic bowl: ellipsoid body tapering into the wall + moulded collar
+  const bowl = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 20), mat.ceramicWhite);
+  bowl.scale.set(0.185, 0.135, 0.27);
+  bowl.position.set(0, 0.36, 0.0);
+  g.add(bowl);
+  const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.115, 0.14, 0.16, 24), mat.ceramicWhite);
+  neck.rotation.x = Math.PI / 2;
+  neck.scale.set(1.25, 1, 0.82);
+  neck.position.set(0, 0.4, -0.2);
+  g.add(neck);
+  // seat ring and closed lid
+  const seat = new THREE.Mesh(RoundedBox(0.385, 0.03, 0.53, 0.03, 5), mat.ceramicWhite);
+  seat.position.set(0, 0.5, 0.01);
+  g.add(seat);
+  const lid = new THREE.Mesh(RoundedBox(0.37, 0.032, 0.495, 0.03, 5), mat.ceramicWhite);
+  lid.position.set(0, 0.528, 0.012);
   g.add(lid);
   return g;
 }
